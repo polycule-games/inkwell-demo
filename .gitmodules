@@ -1,4 +1,3 @@
 [submodule "spritemare"]
 	path = spritemare
 	url = git@github.com:polycule-games/spritemare.git
-	branch = puzzle-kit-spike
