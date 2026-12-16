@@ -1,0 +1,24 @@
+{
+ "id": "scn_title",
+ "kind": "2d",
+ "bgm_asset": "bgm_title",
+ "clear_rgb": [
+  0.04,
+  0.05,
+  0.16
+ ],
+ "bounds": {
+  "min": [
+   0,
+   0
+  ],
+  "max": [
+   320,
+   240
+  ]
+ },
+ "props": {
+  "puzzle_title": 1
+ },
+ "entities": []
+}

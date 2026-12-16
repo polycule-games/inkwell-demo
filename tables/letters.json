@@ -1,0 +1,139 @@
+{
+ "name": "letters",
+ "columns": {
+  "weight": "int",
+  "points": "int"
+ },
+ "rows": [
+  {
+   "id": "a",
+   "weight": 9,
+   "points": 1
+  },
+  {
+   "id": "b",
+   "weight": 2,
+   "points": 3
+  },
+  {
+   "id": "c",
+   "weight": 3,
+   "points": 3
+  },
+  {
+   "id": "d",
+   "weight": 4,
+   "points": 2
+  },
+  {
+   "id": "e",
+   "weight": 12,
+   "points": 1
+  },
+  {
+   "id": "f",
+   "weight": 2,
+   "points": 4
+  },
+  {
+   "id": "g",
+   "weight": 3,
+   "points": 2
+  },
+  {
+   "id": "h",
+   "weight": 2,
+   "points": 4
+  },
+  {
+   "id": "i",
+   "weight": 8,
+   "points": 1
+  },
+  {
+   "id": "j",
+   "weight": 1,
+   "points": 8
+  },
+  {
+   "id": "k",
+   "weight": 1,
+   "points": 5
+  },
+  {
+   "id": "l",
+   "weight": 4,
+   "points": 1
+  },
+  {
+   "id": "m",
+   "weight": 3,
+   "points": 3
+  },
+  {
+   "id": "n",
+   "weight": 6,
+   "points": 1
+  },
+  {
+   "id": "o",
+   "weight": 8,
+   "points": 1
+  },
+  {
+   "id": "p",
+   "weight": 3,
+   "points": 3
+  },
+  {
+   "id": "q",
+   "weight": 1,
+   "points": 10
+  },
+  {
+   "id": "r",
+   "weight": 6,
+   "points": 1
+  },
+  {
+   "id": "s",
+   "weight": 6,
+   "points": 1
+  },
+  {
+   "id": "t",
+   "weight": 6,
+   "points": 1
+  },
+  {
+   "id": "u",
+   "weight": 4,
+   "points": 1
+  },
+  {
+   "id": "v",
+   "weight": 2,
+   "points": 4
+  },
+  {
+   "id": "w",
+   "weight": 2,
+   "points": 4
+  },
+  {
+   "id": "x",
+   "weight": 1,
+   "points": 8
+  },
+  {
+   "id": "y",
+   "weight": 2,
+   "points": 4
+  },
+  {
+   "id": "z",
+   "weight": 1,
+   "points": 10
+  }
+ ]
+}

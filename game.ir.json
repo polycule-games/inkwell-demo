@@ -1,0 +1,239 @@
+{
+ "ir_version": "1.0.0",
+ "game": {
+  "id": "inkwell",
+  "title": "INKWELL",
+  "fixed_hz": 60,
+  "initial_scene": "scn_title",
+  "max_entities_per_scene": 4,
+  "kits": [
+   "puzzle"
+  ],
+  "default_font": "fnt_main",
+  "display": {
+   "virtual_width": 320,
+   "virtual_height": 240,
+   "pixel_perfect": true
+  },
+  "input_map": {
+   "move_x": {
+    "type": "axis",
+    "sources": [
+     "left_stick_x",
+     "dpad_lr"
+    ]
+   },
+   "move_y": {
+    "type": "axis",
+    "sources": [
+     "left_stick_y",
+     "dpad_ud"
+    ]
+   },
+   "shuffle": {
+    "type": "button",
+    "sources": [
+     "face_west"
+    ]
+   },
+   "hint": {
+    "type": "button",
+    "sources": [
+     "shoulder_r"
+    ]
+   },
+   "confirm": {
+    "type": "button",
+    "sources": [
+     "face_south"
+    ]
+   },
+   "cancel": {
+    "type": "button",
+    "sources": [
+     "face_east"
+    ]
+   },
+   "menu": {
+    "type": "button",
+    "sources": [
+     "start",
+     "face_north"
+    ]
+   }
+  }
+ },
+ "state": {
+  "flags": [],
+  "vars": {}
+ },
+ "targets": {
+  "dreamcast": {
+   "endianness": "little",
+   "budgets": {
+    "total_ram_mb": 16,
+    "sdk_reserved_kb": 2048,
+    "arena_persistent_kb": 1536,
+    "arena_level_kb": 7168,
+    "arena_frame_kb": 512,
+    "vram_total_kb": 8192,
+    "vram_textures_kb": 4096,
+    "sound_ram_kb": 2048,
+    "max_scene_tris": 18000,
+    "max_draw_calls": 180,
+    "target_fps": 60
+   },
+   "texture_policy": {
+    "max_dim": 512,
+    "power_of_two": true,
+    "format": "PVR_TWIDDLED_RGB565",
+    "mipmaps": true
+   },
+   "mesh_policy": {
+    "max_tris_per_mesh": 3000,
+    "index_bits": 16,
+    "vertex_layout": "POS3_NRM3_UV2_COL4"
+   },
+   "audio_policy": {
+    "sfx_sample_rate_hz": 22050,
+    "sfx_format": "ADPCM_4BIT",
+    "bgm_stream": true
+   }
+  },
+  "ps3": {
+   "endianness": "big",
+   "budgets": {
+    "total_ram_mb": 256,
+    "sdk_reserved_kb": 32768,
+    "arena_persistent_kb": 16384,
+    "arena_level_kb": 98304,
+    "arena_frame_kb": 4096,
+    "vram_total_kb": 262144,
+    "vram_textures_kb": 131072,
+    "max_scene_tris": 250000,
+    "max_draw_calls": 1200,
+    "target_fps": 60
+   },
+   "texture_policy": {
+    "max_dim": 1024,
+    "power_of_two": true,
+    "format": "DXT5_SWIZZLED",
+    "mipmaps": true
+   },
+   "mesh_policy": {
+    "max_tris_per_mesh": 40000,
+    "index_bits": 32,
+    "vertex_layout": "POS3_NRM3_TAN3_UV2_COL4"
+   },
+   "audio_policy": {
+    "sfx_sample_rate_hz": 48000,
+    "sfx_format": "PCM16_BE",
+    "bgm_stream": true
+   }
+  }
+ },
+ "assets": [
+  {
+   "id": "fnt_main",
+   "kind": "font",
+   "source": "builtin",
+   "size": 10,
+   "antialias": false
+  },
+  {
+   "id": "sfx_pick",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_pick.wav"
+  },
+  {
+   "id": "sfx_back",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_back.wav"
+  },
+  {
+   "id": "sfx_word",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_word.wav"
+  },
+  {
+   "id": "sfx_bad",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_bad.wav"
+  },
+  {
+   "id": "sfx_gold",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_gold.wav"
+  },
+  {
+   "id": "sfx_bomb",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_bomb.wav"
+  },
+  {
+   "id": "sfx_scrub",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_scrub.wav"
+  },
+  {
+   "id": "sfx_blot",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_blot.wav"
+  },
+  {
+   "id": "sfx_warn",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_warn.wav"
+  },
+  {
+   "id": "sfx_clear",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_clear.wav"
+  },
+  {
+   "id": "sfx_fail",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_fail.wav"
+  },
+  {
+   "id": "sfx_shuffle",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_shuffle.wav"
+  },
+  {
+   "id": "sfx_hint",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_hint.wav"
+  },
+  {
+   "id": "sfx_select",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_select.wav"
+  },
+  {
+   "id": "sfx_pause",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_pause.wav"
+  },
+  {
+   "id": "sfx_star",
+   "kind": "audio_sfx",
+   "source": "assets_raw/sfx_star.wav"
+  },
+  {
+   "id": "bgm_title",
+   "kind": "audio_bgm",
+   "source": "assets_raw/bgm_title.wav",
+   "loop": true,
+   "sample_rate_hz": 22050
+  },
+  {
+   "id": "bgm_play",
+   "kind": "audio_bgm",
+   "source": "assets_raw/bgm_play.wav",
+   "loop": true,
+   "sample_rate_hz": 22050
+  }
+ ],
+ "archetypes": []
+}

@@ -1,0 +1,36 @@
+{
+ "name": "specials",
+ "columns": {
+  "kind": "enum:gold|bomb|wild",
+  "weight": "int",
+  "r": "int",
+  "g": "int",
+  "b": "int"
+ },
+ "rows": [
+  {
+   "id": "gold",
+   "kind": "gold",
+   "weight": 5,
+   "r": 255,
+   "g": 209,
+   "b": 64
+  },
+  {
+   "id": "bomb",
+   "kind": "bomb",
+   "weight": 3,
+   "r": 255,
+   "g": 128,
+   "b": 77
+  },
+  {
+   "id": "wild",
+   "kind": "wild",
+   "weight": 3,
+   "r": 199,
+   "g": 158,
+   "b": 250
+  }
+ ]
+}

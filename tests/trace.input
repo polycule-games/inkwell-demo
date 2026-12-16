@@ -1,0 +1,9 @@
+# let the intro finish, then trace by hand: confirm adds the tile under the cursor
+100 tap confirm
++10 tap right
++10 tap confirm
++10 tap right
++10 tap confirm
++10 tap cancel
++10 tap action_a
++10 tap rb

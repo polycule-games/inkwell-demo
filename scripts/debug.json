@@ -1,0 +1,166 @@
+{
+ "scripts": {
+  "scr_dbg_play": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   }
+  ],
+  "scr_dbg_r1": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     0
+    ]
+   }
+  ],
+  "scr_dbg_r2": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     1
+    ]
+   }
+  ],
+  "scr_dbg_r3": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     2
+    ]
+   }
+  ],
+  "scr_dbg_r4": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     3
+    ]
+   }
+  ],
+  "scr_dbg_r5": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     4
+    ]
+   }
+  ],
+  "scr_dbg_r6": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     5
+    ]
+   }
+  ],
+  "scr_dbg_r7": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     6
+    ]
+   }
+  ],
+  "scr_dbg_lose": [
+   {
+    "set_var": [
+     "puzzle_start_round",
+     3
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "tests": [
+  {
+   "name": "title_to_round1",
+   "scene": "scn_title",
+   "input": "title_start.input",
+   "frames": 240,
+   "expect": {
+    "scene": "scn_play",
+    "vars": {
+     "puzzle_round": 0
+    },
+    "min": {
+     "vars.puzzle_state": 2
+    }
+   }
+  },
+  {
+   "name": "trace_and_cast",
+   "scene": "scn_play",
+   "script": "scr_dbg_play",
+   "input": "trace.input",
+   "frames": 600,
+   "expect": {
+    "min": {
+     "vars.puzzle_words": 1,
+     "vars.puzzle_score": 10,
+     "vars.puzzle_available": 1
+    }
+   }
+  },
+  {
+   "name": "round1_warm_ink_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r1",
+   "frames": 2400,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round2_chain_gang_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r2",
+   "frames": 2400,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round3_silent_e_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r3",
+   "frames": 2400,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round4_blot_out_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r4",
+   "frames": 4800,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round5_no_a_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r5",
+   "frames": 4800,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round6_ladder_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r6",
+   "frames": 4800,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "round7_tides_turn_autoplay",
+   "scene": "scn_play",
+   "script": "scr_dbg_r7",
+   "frames": 3600,
+   "expect": {
+    "min": {
+     "vars.puzzle_total_stars": 1
+    }
+   }
+  },
+  {
+   "name": "ink_loses_without_words",
+   "scene": "scn_play",
+   "script": "scr_dbg_lose",
+   "input": "idle.input",
+   "frames": 6000,
+   "expect": {
+    "vars": {
+     "puzzle_state": 5
+    },
+    "min": {
+     "vars.puzzle_blots": 1
+    }
+   }
+  },
+  {
+   "name": "full_run_to_ending",
+   "scene": "scn_play",
+   "script": "scr_dbg_play",
+   "frames": 24000,
+   "expect": {
+    "vars": {
+     "puzzle_state": 7
+    },
+    "min": {
+     "vars.puzzle_total_stars": 7,
+     "vars.puzzle_score": 3000
+    }
+   }
+  },
+  {
+   "name": "board_renders",
+   "scene": "scn_play",
+   "script": "scr_dbg_play",
+   "frames": 200,
+   "visual": {
+    "min_lit_fraction": 0.2
+   },
+   "expect": {
+    "min": {
+     "vars.puzzle_available": 1
+    }
+   }
+  }
+ ]
+}

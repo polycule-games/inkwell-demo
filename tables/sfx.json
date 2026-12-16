@@ -1,0 +1,89 @@
+{
+ "name": "sfx",
+ "columns": {
+  "sound": "asset",
+  "volume": "float"
+ },
+ "rows": [
+  {
+   "id": "pick",
+   "sound": "sfx_pick",
+   "volume": 0.5
+  },
+  {
+   "id": "back",
+   "sound": "sfx_back",
+   "volume": 0.5
+  },
+  {
+   "id": "word",
+   "sound": "sfx_word",
+   "volume": 0.5
+  },
+  {
+   "id": "bad",
+   "sound": "sfx_bad",
+   "volume": 0.5
+  },
+  {
+   "id": "gold",
+   "sound": "sfx_gold",
+   "volume": 0.5
+  },
+  {
+   "id": "bomb",
+   "sound": "sfx_bomb",
+   "volume": 0.5
+  },
+  {
+   "id": "scrub",
+   "sound": "sfx_scrub",
+   "volume": 0.5
+  },
+  {
+   "id": "blot",
+   "sound": "sfx_blot",
+   "volume": 0.5
+  },
+  {
+   "id": "warn",
+   "sound": "sfx_warn",
+   "volume": 0.5
+  },
+  {
+   "id": "clear",
+   "sound": "sfx_clear",
+   "volume": 0.5
+  },
+  {
+   "id": "fail",
+   "sound": "sfx_fail",
+   "volume": 0.5
+  },
+  {
+   "id": "shuffle",
+   "sound": "sfx_shuffle",
+   "volume": 0.5
+  },
+  {
+   "id": "hint",
+   "sound": "sfx_hint",
+   "volume": 0.5
+  },
+  {
+   "id": "select",
+   "sound": "sfx_select",
+   "volume": 0.5
+  },
+  {
+   "id": "pause",
+   "sound": "sfx_pause",
+   "volume": 0.5
+  },
+  {
+   "id": "star",
+   "sound": "sfx_star",
+   "volume": 0.5
+  }
+ ]
+}

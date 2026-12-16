@@ -1,0 +1,16592 @@
+{
+ "name": "words",
+ "columns": {
+  "bonus": "int"
+ },
+ "rows": [
+  {
+   "id": "ability",
+   "bonus": 30
+  },
+  {
+   "id": "able",
+   "bonus": 0
+  },
+  {
+   "id": "abord",
+   "bonus": 0
+  },
+  {
+   "id": "about",
+   "bonus": 0
+  },
+  {
+   "id": "above",
+   "bonus": 0
+  },
+  {
+   "id": "absence",
+   "bonus": 30
+  },
+  {
+   "id": "absent",
+   "bonus": 10
+  },
+  {
+   "id": "absinthe",
+   "bonus": 60
+  },
+  {
+   "id": "absolute",
+   "bonus": 60
+  },
+  {
+   "id": "absorbed",
+   "bonus": 60
+  },
+  {
+   "id": "abstract",
+   "bonus": 60
+  },
+  {
+   "id": "accent",
+   "bonus": 10
+  },
+  {
+   "id": "accept",
+   "bonus": 10
+  },
+  {
+   "id": "accepted",
+   "bonus": 60
+  },
+  {
+   "id": "access",
+   "bonus": 10
+  },
+  {
+   "id": "accident",
+   "bonus": 60
+  },
+  {
+   "id": "account",
+   "bonus": 30
+  },
+  {
+   "id": "accrual",
+   "bonus": 30
+  },
+  {
+   "id": "accuracy",
+   "bonus": 60
+  },
+  {
+   "id": "accurate",
+   "bonus": 60
+  },
+  {
+   "id": "ace",
+   "bonus": 0
+  },
+  {
+   "id": "ach",
+   "bonus": 0
+  },
+  {
+   "id": "achieve",
+   "bonus": 30
+  },
+  {
+   "id": "acolyte",
+   "bonus": 30
+  },
+  {
+   "id": "acquire",
+   "bonus": 30
+  },
+  {
+   "id": "across",
+   "bonus": 10
+  },
+  {
+   "id": "act",
+   "bonus": 0
+  },
+  {
+   "id": "acting",
+   "bonus": 10
+  },
+  {
+   "id": "action",
+   "bonus": 10
+  },
+  {
+   "id": "activate",
+   "bonus": 60
+  },
+  {
+   "id": "active",
+   "bonus": 10
+  },
+  {
+   "id": "actively",
+   "bonus": 60
+  },
+  {
+   "id": "activity",
+   "bonus": 60
+  },
+  {
+   "id": "actor",
+   "bonus": 0
+  },
+  {
+   "id": "actual",
+   "bonus": 10
+  },
+  {
+   "id": "actually",
+   "bonus": 60
+  },
+  {
+   "id": "adapt",
+   "bonus": 0
+  },
+  {
+   "id": "adapter",
+   "bonus": 30
+  },
+  {
+   "id": "adaptive",
+   "bonus": 60
+  },
+  {
+   "id": "add",
+   "bonus": 0
+  },
+  {
+   "id": "added",
+   "bonus": 0
+  },
+  {
+   "id": "addendum",
+   "bonus": 60
+  },
+  {
+   "id": "adder",
+   "bonus": 0
+  },
+  {
+   "id": "addition",
+   "bonus": 60
+  },
+  {
+   "id": "additive",
+   "bonus": 60
+  },
+  {
+   "id": "address",
+   "bonus": 30
+  },
+  {
+   "id": "ade",
+   "bonus": 0
+  },
+  {
+   "id": "adjacent",
+   "bonus": 60
+  },
+  {
+   "id": "adjust",
+   "bonus": 10
+  },
+  {
+   "id": "admin",
+   "bonus": 0
+  },
+  {
+   "id": "admitted",
+   "bonus": 60
+  },
+  {
+   "id": "ado",
+   "bonus": 0
+  },
+  {
+   "id": "adopt",
+   "bonus": 0
+  },
+  {
+   "id": "adopted",
+   "bonus": 30
+  },
+  {
+   "id": "advance",
+   "bonus": 30
+  },
+  {
+   "id": "advanced",
+   "bonus": 60
+  },
+  {
+   "id": "advice",
+   "bonus": 10
+  },
+  {
+   "id": "advised",
+   "bonus": 30
+  },
+  {
+   "id": "advisor",
+   "bonus": 30
+  },
+  {
+   "id": "advisory",
+   "bonus": 60
+  },
+  {
+   "id": "aes",
+   "bonus": 0
+  },
+  {
+   "id": "affect",
+   "bonus": 10
+  },
+  {
+   "id": "affected",
+   "bonus": 60
+  },
+  {
+   "id": "afford",
+   "bonus": 10
+  },
+  {
+   "id": "afraid",
+   "bonus": 10
+  },
+  {
+   "id": "after",
+   "bonus": 0
+  },
+  {
+   "id": "again",
+   "bonus": 0
+  },
+  {
+   "id": "against",
+   "bonus": 30
+  },
+  {
+   "id": "age",
+   "bonus": 0
+  },
+  {
+   "id": "aged",
+   "bonus": 0
+  },
+  {
+   "id": "agent",
+   "bonus": 0
+  },
+  {
+   "id": "aging",
+   "bonus": 0
+  },
+  {
+   "id": "agnostic",
+   "bonus": 60
+  },
+  {
+   "id": "ago",
+   "bonus": 0
+  },
+  {
+   "id": "agree",
+   "bonus": 0
+  },
+  {
+   "id": "agreed",
+   "bonus": 10
+  },
+  {
+   "id": "ahead",
+   "bonus": 0
+  },
+  {
+   "id": "aide",
+   "bonus": 0
+  },
+  {
+   "id": "aim",
+   "bonus": 0
+  },
+  {
+   "id": "air",
+   "bonus": 0
+  },
+  {
+   "id": "alan",
+   "bonus": 0
+  },
+  {
+   "id": "alarm",
+   "bonus": 0
+  },
+  {
+   "id": "alarmed",
+   "bonus": 30
+  },
+  {
+   "id": "albedo",
+   "bonus": 10
+  },
+  {
+   "id": "alco",
+   "bonus": 0
+  },
+  {
+   "id": "ale",
+   "bonus": 0
+  },
+  {
+   "id": "alert",
+   "bonus": 0
+  },
+  {
+   "id": "algum",
+   "bonus": 0
+  },
+  {
+   "id": "alias",
+   "bonus": 0
+  },
+  {
+   "id": "align",
+   "bonus": 0
+  },
+  {
+   "id": "alike",
+   "bonus": 0
+  },
+  {
+   "id": "alist",
+   "bonus": 0
+  },
+  {
+   "id": "alive",
+   "bonus": 0
+  },
+  {
+   "id": "all",
+   "bonus": 0
+  },
+  {
+   "id": "allegate",
+   "bonus": 60
+  },
+  {
+   "id": "allocate",
+   "bonus": 60
+  },
+  {
+   "id": "allow",
+   "bonus": 0
+  },
+  {
+   "id": "alma",
+   "bonus": 0
+  },
+  {
+   "id": "almost",
+   "bonus": 10
+  },
+  {
+   "id": "alone",
+   "bonus": 0
+  },
+  {
+   "id": "along",
+   "bonus": 0
+  },
+  {
+   "id": "aloud",
+   "bonus": 0
+  },
+  {
+   "id": "alpha",
+   "bonus": 0
+  },
+  {
+   "id": "alpine",
+   "bonus": 10
+  },
+  {
+   "id": "already",
+   "bonus": 30
+  },
+  {
+   "id": "also",
+   "bonus": 0
+  },
+  {
+   "id": "alt",
+   "bonus": 0
+  },
+  {
+   "id": "alter",
+   "bonus": 0
+  },
+  {
+   "id": "although",
+   "bonus": 60
+  },
+  {
+   "id": "alto",
+   "bonus": 0
+  },
+  {
+   "id": "alum",
+   "bonus": 0
+  },
+  {
+   "id": "alumni",
+   "bonus": 10
+  },
+  {
+   "id": "always",
+   "bonus": 10
+  },
+  {
+   "id": "amazing",
+   "bonus": 30
+  },
+  {
+   "id": "amber",
+   "bonus": 0
+  },
+  {
+   "id": "ambient",
+   "bonus": 30
+  },
+  {
+   "id": "ambos",
+   "bonus": 0
+  },
+  {
+   "id": "ambush",
+   "bonus": 10
+  },
+  {
+   "id": "among",
+   "bonus": 0
+  },
+  {
+   "id": "amongst",
+   "bonus": 30
+  },
+  {
+   "id": "amount",
+   "bonus": 10
+  },
+  {
+   "id": "amplify",
+   "bonus": 30
+  },
+  {
+   "id": "amy",
+   "bonus": 0
+  },
+  {
+   "id": "ana",
+   "bonus": 0
+  },
+  {
+   "id": "analysis",
+   "bonus": 60
+  },
+  {
+   "id": "analyze",
+   "bonus": 30
+  },
+  {
+   "id": "ancestor",
+   "bonus": 60
+  },
+  {
+   "id": "anchor",
+   "bonus": 10
+  },
+  {
+   "id": "anchored",
+   "bonus": 60
+  },
+  {
+   "id": "and",
+   "bonus": 0
+  },
+  {
+   "id": "anecdote",
+   "bonus": 60
+  },
+  {
+   "id": "angel",
+   "bonus": 0
+  },
+  {
+   "id": "anger",
+   "bonus": 0
+  },
+  {
+   "id": "angle",
+   "bonus": 0
+  },
+  {
+   "id": "angry",
+   "bonus": 0
+  },
+  {
+   "id": "anima",
+   "bonus": 0
+  },
+  {
+   "id": "animate",
+   "bonus": 30
+  },
+  {
+   "id": "animated",
+   "bonus": 60
+  },
+  {
+   "id": "anime",
+   "bonus": 0
+  },
+  {
+   "id": "annex",
+   "bonus": 0
+  },
+  {
+   "id": "annotate",
+   "bonus": 60
+  },
+  {
+   "id": "announce",
+   "bonus": 60
+  },
+  {
+   "id": "annual",
+   "bonus": 10
+  },
+  {
+   "id": "anon",
+   "bonus": 0
+  },
+  {
+   "id": "another",
+   "bonus": 30
+  },
+  {
+   "id": "answer",
+   "bonus": 10
+  },
+  {
+   "id": "ant",
+   "bonus": 0
+  },
+  {
+   "id": "anterior",
+   "bonus": 60
+  },
+  {
+   "id": "antes",
+   "bonus": 0
+  },
+  {
+   "id": "anti",
+   "bonus": 0
+  },
+  {
+   "id": "any",
+   "bonus": 0
+  },
+  {
+   "id": "anyone",
+   "bonus": 10
+  },
+  {
+   "id": "anything",
+   "bonus": 60
+  },
+  {
+   "id": "anyway",
+   "bonus": 10
+  },
+  {
+   "id": "anywhere",
+   "bonus": 60
+  },
+  {
+   "id": "apa",
+   "bonus": 0
+  },
+  {
+   "id": "apache",
+   "bonus": 10
+  },
+  {
+   "id": "apart",
+   "bonus": 0
+  },
+  {
+   "id": "apex",
+   "bonus": 0
+  },
+  {
+   "id": "aphorism",
+   "bonus": 60
+  },
+  {
+   "id": "appear",
+   "bonus": 10
+  },
+  {
+   "id": "append",
+   "bonus": 10
+  },
+  {
+   "id": "appendix",
+   "bonus": 60
+  },
+  {
+   "id": "apple",
+   "bonus": 0
+  },
+  {
+   "id": "applied",
+   "bonus": 30
+  },
+  {
+   "id": "applique",
+   "bonus": 60
+  },
+  {
+   "id": "apply",
+   "bonus": 0
+  },
+  {
+   "id": "approach",
+   "bonus": 60
+  },
+  {
+   "id": "approval",
+   "bonus": 60
+  },
+  {
+   "id": "approve",
+   "bonus": 30
+  },
+  {
+   "id": "apt",
+   "bonus": 0
+  },
+  {
+   "id": "arc",
+   "bonus": 0
+  },
+  {
+   "id": "archival",
+   "bonus": 60
+  },
+  {
+   "id": "archive",
+   "bonus": 30
+  },
+  {
+   "id": "are",
+   "bonus": 0
+  },
+  {
+   "id": "area",
+   "bonus": 0
+  },
+  {
+   "id": "arena",
+   "bonus": 0
+  },
+  {
+   "id": "argon",
+   "bonus": 0
+  },
+  {
+   "id": "argue",
+   "bonus": 0
+  },
+  {
+   "id": "argument",
+   "bonus": 60
+  },
+  {
+   "id": "aria",
+   "bonus": 0
+  },
+  {
+   "id": "arm",
+   "bonus": 0
+  },
+  {
+   "id": "armed",
+   "bonus": 0
+  },
+  {
+   "id": "arming",
+   "bonus": 10
+  },
+  {
+   "id": "armor",
+   "bonus": 0
+  },
+  {
+   "id": "arms",
+   "bonus": 0
+  },
+  {
+   "id": "around",
+   "bonus": 10
+  },
+  {
+   "id": "array",
+   "bonus": 0
+  },
+  {
+   "id": "arrival",
+   "bonus": 30
+  },
+  {
+   "id": "arrive",
+   "bonus": 10
+  },
+  {
+   "id": "arrow",
+   "bonus": 0
+  },
+  {
+   "id": "art",
+   "bonus": 0
+  },
+  {
+   "id": "article",
+   "bonus": 30
+  },
+  {
+   "id": "artifact",
+   "bonus": 60
+  },
+  {
+   "id": "ascend",
+   "bonus": 10
+  },
+  {
+   "id": "ascii",
+   "bonus": 0
+  },
+  {
+   "id": "ash",
+   "bonus": 0
+  },
+  {
+   "id": "ask",
+   "bonus": 0
+  },
+  {
+   "id": "aspect",
+   "bonus": 10
+  },
+  {
+   "id": "ass",
+   "bonus": 0
+  },
+  {
+   "id": "assemble",
+   "bonus": 60
+  },
+  {
+   "id": "assembly",
+   "bonus": 60
+  },
+  {
+   "id": "assert",
+   "bonus": 10
+  },
+  {
+   "id": "asset",
+   "bonus": 0
+  },
+  {
+   "id": "assets",
+   "bonus": 10
+  },
+  {
+   "id": "assign",
+   "bonus": 10
+  },
+  {
+   "id": "assigned",
+   "bonus": 60
+  },
+  {
+   "id": "assist",
+   "bonus": 10
+  },
+  {
+   "id": "assume",
+   "bonus": 10
+  },
+  {
+   "id": "assumed",
+   "bonus": 30
+  },
+  {
+   "id": "assuming",
+   "bonus": 60
+  },
+  {
+   "id": "aster",
+   "bonus": 0
+  },
+  {
+   "id": "asterisk",
+   "bonus": 60
+  },
+  {
+   "id": "atlas",
+   "bonus": 0
+  },
+  {
+   "id": "atom",
+   "bonus": 0
+  },
+  {
+   "id": "atomic",
+   "bonus": 10
+  },
+  {
+   "id": "attached",
+   "bonus": 60
+  },
+  {
+   "id": "attack",
+   "bonus": 10
+  },
+  {
+   "id": "attempt",
+   "bonus": 30
+  },
+  {
+   "id": "attend",
+   "bonus": 10
+  },
+  {
+   "id": "attune",
+   "bonus": 10
+  },
+  {
+   "id": "audience",
+   "bonus": 60
+  },
+  {
+   "id": "audio",
+   "bonus": 0
+  },
+  {
+   "id": "audit",
+   "bonus": 0
+  },
+  {
+   "id": "auditor",
+   "bonus": 30
+  },
+  {
+   "id": "august",
+   "bonus": 10
+  },
+  {
+   "id": "author",
+   "bonus": 10
+  },
+  {
+   "id": "average",
+   "bonus": 30
+  },
+  {
+   "id": "avoid",
+   "bonus": 0
+  },
+  {
+   "id": "await",
+   "bonus": 0
+  },
+  {
+   "id": "aware",
+   "bonus": 0
+  },
+  {
+   "id": "away",
+   "bonus": 0
+  },
+  {
+   "id": "awesome",
+   "bonus": 30
+  },
+  {
+   "id": "axe",
+   "bonus": 0
+  },
+  {
+   "id": "axed",
+   "bonus": 0
+  },
+  {
+   "id": "axes",
+   "bonus": 0
+  },
+  {
+   "id": "axis",
+   "bonus": 0
+  },
+  {
+   "id": "azure",
+   "bonus": 0
+  },
+  {
+   "id": "baa",
+   "bonus": 0
+  },
+  {
+   "id": "baby",
+   "bonus": 0
+  },
+  {
+   "id": "bac",
+   "bonus": 0
+  },
+  {
+   "id": "back",
+   "bonus": 0
+  },
+  {
+   "id": "backed",
+   "bonus": 10
+  },
+  {
+   "id": "backer",
+   "bonus": 10
+  },
+  {
+   "id": "backfill",
+   "bonus": 60
+  },
+  {
+   "id": "backing",
+   "bonus": 30
+  },
+  {
+   "id": "backlog",
+   "bonus": 30
+  },
+  {
+   "id": "backstop",
+   "bonus": 60
+  },
+  {
+   "id": "backup",
+   "bonus": 10
+  },
+  {
+   "id": "backward",
+   "bonus": 60
+  },
+  {
+   "id": "bacon",
+   "bonus": 0
+  },
+  {
+   "id": "bad",
+   "bonus": 0
+  },
+  {
+   "id": "badge",
+   "bonus": 0
+  },
+  {
+   "id": "badly",
+   "bonus": 0
+  },
+  {
+   "id": "bag",
+   "bonus": 0
+  },
+  {
+   "id": "bait",
+   "bonus": 0
+  },
+  {
+   "id": "bake",
+   "bonus": 0
+  },
+  {
+   "id": "baked",
+   "bonus": 0
+  },
+  {
+   "id": "balance",
+   "bonus": 30
+  },
+  {
+   "id": "balanced",
+   "bonus": 60
+  },
+  {
+   "id": "ball",
+   "bonus": 0
+  },
+  {
+   "id": "bamboo",
+   "bonus": 10
+  },
+  {
+   "id": "ban",
+   "bonus": 0
+  },
+  {
+   "id": "banana",
+   "bonus": 10
+  },
+  {
+   "id": "band",
+   "bonus": 0
+  },
+  {
+   "id": "banding",
+   "bonus": 30
+  },
+  {
+   "id": "bandit",
+   "bonus": 10
+  },
+  {
+   "id": "bang",
+   "bonus": 0
+  },
+  {
+   "id": "bank",
+   "bonus": 0
+  },
+  {
+   "id": "banking",
+   "bonus": 30
+  },
+  {
+   "id": "banner",
+   "bonus": 10
+  },
+  {
+   "id": "banning",
+   "bonus": 30
+  },
+  {
+   "id": "banter",
+   "bonus": 10
+  },
+  {
+   "id": "bar",
+   "bonus": 0
+  },
+  {
+   "id": "bare",
+   "bonus": 0
+  },
+  {
+   "id": "barely",
+   "bonus": 10
+  },
+  {
+   "id": "bargain",
+   "bonus": 30
+  },
+  {
+   "id": "bark",
+   "bonus": 0
+  },
+  {
+   "id": "barn",
+   "bonus": 0
+  },
+  {
+   "id": "baron",
+   "bonus": 0
+  },
+  {
+   "id": "barras",
+   "bonus": 10
+  },
+  {
+   "id": "barrier",
+   "bonus": 30
+  },
+  {
+   "id": "barter",
+   "bonus": 10
+  },
+  {
+   "id": "bas",
+   "bonus": 0
+  },
+  {
+   "id": "base",
+   "bonus": 0
+  },
+  {
+   "id": "based",
+   "bonus": 0
+  },
+  {
+   "id": "bases",
+   "bonus": 0
+  },
+  {
+   "id": "bash",
+   "bonus": 0
+  },
+  {
+   "id": "basic",
+   "bonus": 0
+  },
+  {
+   "id": "basis",
+   "bonus": 0
+  },
+  {
+   "id": "basket",
+   "bonus": 10
+  },
+  {
+   "id": "basso",
+   "bonus": 0
+  },
+  {
+   "id": "bat",
+   "bonus": 0
+  },
+  {
+   "id": "batch",
+   "bonus": 0
+  },
+  {
+   "id": "battery",
+   "bonus": 30
+  },
+  {
+   "id": "battle",
+   "bonus": 10
+  },
+  {
+   "id": "bay",
+   "bonus": 0
+  },
+  {
+   "id": "beach",
+   "bonus": 0
+  },
+  {
+   "id": "beached",
+   "bonus": 30
+  },
+  {
+   "id": "beam",
+   "bonus": 0
+  },
+  {
+   "id": "bean",
+   "bonus": 0
+  },
+  {
+   "id": "bear",
+   "bonus": 0
+  },
+  {
+   "id": "bearer",
+   "bonus": 10
+  },
+  {
+   "id": "bearing",
+   "bonus": 30
+  },
+  {
+   "id": "beast",
+   "bonus": 0
+  },
+  {
+   "id": "beat",
+   "bonus": 0
+  },
+  {
+   "id": "beatable",
+   "bonus": 60
+  },
+  {
+   "id": "beaten",
+   "bonus": 10
+  },
+  {
+   "id": "beating",
+   "bonus": 30
+  },
+  {
+   "id": "because",
+   "bonus": 30
+  },
+  {
+   "id": "become",
+   "bonus": 10
+  },
+  {
+   "id": "becomes",
+   "bonus": 30
+  },
+  {
+   "id": "becoming",
+   "bonus": 60
+  },
+  {
+   "id": "bed",
+   "bonus": 0
+  },
+  {
+   "id": "bee",
+   "bonus": 0
+  },
+  {
+   "id": "been",
+   "bonus": 0
+  },
+  {
+   "id": "beet",
+   "bonus": 0
+  },
+  {
+   "id": "before",
+   "bonus": 10
+  },
+  {
+   "id": "begin",
+   "bonus": 0
+  },
+  {
+   "id": "behave",
+   "bonus": 10
+  },
+  {
+   "id": "behavior",
+   "bonus": 60
+  },
+  {
+   "id": "behind",
+   "bonus": 10
+  },
+  {
+   "id": "being",
+   "bonus": 0
+  },
+  {
+   "id": "believe",
+   "bonus": 30
+  },
+  {
+   "id": "bell",
+   "bonus": 0
+  },
+  {
+   "id": "belong",
+   "bonus": 10
+  },
+  {
+   "id": "below",
+   "bonus": 0
+  },
+  {
+   "id": "belt",
+   "bonus": 0
+  },
+  {
+   "id": "ben",
+   "bonus": 0
+  },
+  {
+   "id": "bench",
+   "bonus": 0
+  },
+  {
+   "id": "beneath",
+   "bonus": 30
+  },
+  {
+   "id": "benefit",
+   "bonus": 30
+  },
+  {
+   "id": "benjamin",
+   "bonus": 60
+  },
+  {
+   "id": "ber",
+   "bonus": 0
+  },
+  {
+   "id": "berry",
+   "bonus": 0
+  },
+  {
+   "id": "beside",
+   "bonus": 10
+  },
+  {
+   "id": "besides",
+   "bonus": 30
+  },
+  {
+   "id": "bespoke",
+   "bonus": 30
+  },
+  {
+   "id": "best",
+   "bonus": 0
+  },
+  {
+   "id": "bet",
+   "bonus": 0
+  },
+  {
+   "id": "beta",
+   "bonus": 0
+  },
+  {
+   "id": "better",
+   "bonus": 10
+  },
+  {
+   "id": "between",
+   "bonus": 30
+  },
+  {
+   "id": "beyond",
+   "bonus": 10
+  },
+  {
+   "id": "bianco",
+   "bonus": 10
+  },
+  {
+   "id": "bias",
+   "bonus": 0
+  },
+  {
+   "id": "bien",
+   "bonus": 0
+  },
+  {
+   "id": "big",
+   "bonus": 0
+  },
+  {
+   "id": "bigger",
+   "bonus": 10
+  },
+  {
+   "id": "biggest",
+   "bonus": 30
+  },
+  {
+   "id": "bilge",
+   "bonus": 0
+  },
+  {
+   "id": "bill",
+   "bonus": 0
+  },
+  {
+   "id": "billed",
+   "bonus": 10
+  },
+  {
+   "id": "billing",
+   "bonus": 30
+  },
+  {
+   "id": "bin",
+   "bonus": 0
+  },
+  {
+   "id": "binary",
+   "bonus": 10
+  },
+  {
+   "id": "bind",
+   "bonus": 0
+  },
+  {
+   "id": "binding",
+   "bonus": 30
+  },
+  {
+   "id": "biped",
+   "bonus": 0
+  },
+  {
+   "id": "birch",
+   "bonus": 0
+  },
+  {
+   "id": "bird",
+   "bonus": 0
+  },
+  {
+   "id": "biri",
+   "bonus": 0
+  },
+  {
+   "id": "birle",
+   "bonus": 0
+  },
+  {
+   "id": "birth",
+   "bonus": 0
+  },
+  {
+   "id": "bis",
+   "bonus": 0
+  },
+  {
+   "id": "bit",
+   "bonus": 0
+  },
+  {
+   "id": "bite",
+   "bonus": 0
+  },
+  {
+   "id": "biti",
+   "bonus": 0
+  },
+  {
+   "id": "bitwise",
+   "bonus": 30
+  },
+  {
+   "id": "biweekly",
+   "bonus": 60
+  },
+  {
+   "id": "black",
+   "bonus": 0
+  },
+  {
+   "id": "blade",
+   "bonus": 0
+  },
+  {
+   "id": "blake",
+   "bonus": 0
+  },
+  {
+   "id": "blanc",
+   "bonus": 0
+  },
+  {
+   "id": "blanco",
+   "bonus": 10
+  },
+  {
+   "id": "blank",
+   "bonus": 0
+  },
+  {
+   "id": "blanket",
+   "bonus": 30
+  },
+  {
+   "id": "blast",
+   "bonus": 0
+  },
+  {
+   "id": "blended",
+   "bonus": 30
+  },
+  {
+   "id": "blending",
+   "bonus": 60
+  },
+  {
+   "id": "blessing",
+   "bonus": 60
+  },
+  {
+   "id": "blind",
+   "bonus": 0
+  },
+  {
+   "id": "blip",
+   "bonus": 0
+  },
+  {
+   "id": "block",
+   "bonus": 0
+  },
+  {
+   "id": "blocker",
+   "bonus": 30
+  },
+  {
+   "id": "blocking",
+   "bonus": 60
+  },
+  {
+   "id": "blood",
+   "bonus": 0
+  },
+  {
+   "id": "bloom",
+   "bonus": 0
+  },
+  {
+   "id": "blow",
+   "bonus": 0
+  },
+  {
+   "id": "blue",
+   "bonus": 0
+  },
+  {
+   "id": "blunt",
+   "bonus": 0
+  },
+  {
+   "id": "blur",
+   "bonus": 0
+  },
+  {
+   "id": "board",
+   "bonus": 0
+  },
+  {
+   "id": "boat",
+   "bonus": 0
+  },
+  {
+   "id": "bob",
+   "bonus": 0
+  },
+  {
+   "id": "body",
+   "bonus": 0
+  },
+  {
+   "id": "bog",
+   "bonus": 0
+  },
+  {
+   "id": "boil",
+   "bonus": 0
+  },
+  {
+   "id": "bold",
+   "bonus": 0
+  },
+  {
+   "id": "bolt",
+   "bonus": 0
+  },
+  {
+   "id": "bomb",
+   "bonus": 0
+  },
+  {
+   "id": "bone",
+   "bonus": 0
+  },
+  {
+   "id": "book",
+   "bonus": 0
+  },
+  {
+   "id": "booked",
+   "bonus": 10
+  },
+  {
+   "id": "booking",
+   "bonus": 30
+  },
+  {
+   "id": "bool",
+   "bonus": 0
+  },
+  {
+   "id": "boost",
+   "bonus": 0
+  },
+  {
+   "id": "boot",
+   "bonus": 0
+  },
+  {
+   "id": "booted",
+   "bonus": 10
+  },
+  {
+   "id": "boots",
+   "bonus": 0
+  },
+  {
+   "id": "border",
+   "bonus": 10
+  },
+  {
+   "id": "born",
+   "bonus": 0
+  },
+  {
+   "id": "boss",
+   "bonus": 0
+  },
+  {
+   "id": "bot",
+   "bonus": 0
+  },
+  {
+   "id": "both",
+   "bonus": 0
+  },
+  {
+   "id": "bottom",
+   "bonus": 10
+  },
+  {
+   "id": "bough",
+   "bonus": 0
+  },
+  {
+   "id": "bought",
+   "bonus": 10
+  },
+  {
+   "id": "bound",
+   "bonus": 0
+  },
+  {
+   "id": "boundary",
+   "bonus": 60
+  },
+  {
+   "id": "bounded",
+   "bonus": 30
+  },
+  {
+   "id": "bounding",
+   "bonus": 60
+  },
+  {
+   "id": "bounty",
+   "bonus": 10
+  },
+  {
+   "id": "bow",
+   "bonus": 0
+  },
+  {
+   "id": "bowl",
+   "bonus": 0
+  },
+  {
+   "id": "boxen",
+   "bonus": 0
+  },
+  {
+   "id": "boy",
+   "bonus": 0
+  },
+  {
+   "id": "brace",
+   "bonus": 0
+  },
+  {
+   "id": "braces",
+   "bonus": 10
+  },
+  {
+   "id": "bracket",
+   "bonus": 30
+  },
+  {
+   "id": "branch",
+   "bonus": 10
+  },
+  {
+   "id": "brand",
+   "bonus": 0
+  },
+  {
+   "id": "branded",
+   "bonus": 30
+  },
+  {
+   "id": "brave",
+   "bonus": 0
+  },
+  {
+   "id": "brazier",
+   "bonus": 30
+  },
+  {
+   "id": "breach",
+   "bonus": 10
+  },
+  {
+   "id": "bread",
+   "bonus": 0
+  },
+  {
+   "id": "break",
+   "bonus": 0
+  },
+  {
+   "id": "breakage",
+   "bonus": 60
+  },
+  {
+   "id": "breaking",
+   "bonus": 60
+  },
+  {
+   "id": "breakout",
+   "bonus": 60
+  },
+  {
+   "id": "breath",
+   "bonus": 10
+  },
+  {
+   "id": "breeze",
+   "bonus": 10
+  },
+  {
+   "id": "brett",
+   "bonus": 0
+  },
+  {
+   "id": "brevity",
+   "bonus": 30
+  },
+  {
+   "id": "brew",
+   "bonus": 0
+  },
+  {
+   "id": "bridge",
+   "bonus": 10
+  },
+  {
+   "id": "brief",
+   "bonus": 0
+  },
+  {
+   "id": "briefing",
+   "bonus": 60
+  },
+  {
+   "id": "briefs",
+   "bonus": 10
+  },
+  {
+   "id": "bring",
+   "bonus": 0
+  },
+  {
+   "id": "broad",
+   "bonus": 0
+  },
+  {
+   "id": "broke",
+   "bonus": 0
+  },
+  {
+   "id": "broken",
+   "bonus": 10
+  },
+  {
+   "id": "bronze",
+   "bonus": 10
+  },
+  {
+   "id": "brook",
+   "bonus": 0
+  },
+  {
+   "id": "brother",
+   "bonus": 30
+  },
+  {
+   "id": "brought",
+   "bonus": 30
+  },
+  {
+   "id": "brown",
+   "bonus": 0
+  },
+  {
+   "id": "browse",
+   "bonus": 10
+  },
+  {
+   "id": "browser",
+   "bonus": 30
+  },
+  {
+   "id": "browsing",
+   "bonus": 60
+  },
+  {
+   "id": "bruit",
+   "bonus": 0
+  },
+  {
+   "id": "brunch",
+   "bonus": 10
+  },
+  {
+   "id": "brush",
+   "bonus": 0
+  },
+  {
+   "id": "bucket",
+   "bonus": 10
+  },
+  {
+   "id": "bud",
+   "bonus": 0
+  },
+  {
+   "id": "budget",
+   "bonus": 10
+  },
+  {
+   "id": "buffer",
+   "bonus": 10
+  },
+  {
+   "id": "bug",
+   "bonus": 0
+  },
+  {
+   "id": "build",
+   "bonus": 0
+  },
+  {
+   "id": "builder",
+   "bonus": 30
+  },
+  {
+   "id": "building",
+   "bonus": 60
+  },
+  {
+   "id": "built",
+   "bonus": 0
+  },
+  {
+   "id": "bulk",
+   "bonus": 0
+  },
+  {
+   "id": "bullet",
+   "bonus": 10
+  },
+  {
+   "id": "bump",
+   "bonus": 0
+  },
+  {
+   "id": "bunch",
+   "bonus": 0
+  },
+  {
+   "id": "bundle",
+   "bonus": 10
+  },
+  {
+   "id": "buried",
+   "bonus": 10
+  },
+  {
+   "id": "burn",
+   "bonus": 0
+  },
+  {
+   "id": "burned",
+   "bonus": 10
+  },
+  {
+   "id": "burst",
+   "bonus": 0
+  },
+  {
+   "id": "bury",
+   "bonus": 0
+  },
+  {
+   "id": "business",
+   "bonus": 60
+  },
+  {
+   "id": "busy",
+   "bonus": 0
+  },
+  {
+   "id": "but",
+   "bonus": 0
+  },
+  {
+   "id": "butter",
+   "bonus": 10
+  },
+  {
+   "id": "button",
+   "bonus": 10
+  },
+  {
+   "id": "buttons",
+   "bonus": 30
+  },
+  {
+   "id": "buy",
+   "bonus": 0
+  },
+  {
+   "id": "buyer",
+   "bonus": 0
+  },
+  {
+   "id": "bypass",
+   "bonus": 10
+  },
+  {
+   "id": "cab",
+   "bonus": 0
+  },
+  {
+   "id": "cabin",
+   "bonus": 0
+  },
+  {
+   "id": "cache",
+   "bonus": 0
+  },
+  {
+   "id": "caddy",
+   "bonus": 0
+  },
+  {
+   "id": "cadence",
+   "bonus": 30
+  },
+  {
+   "id": "cake",
+   "bonus": 0
+  },
+  {
+   "id": "calendar",
+   "bonus": 60
+  },
+  {
+   "id": "call",
+   "bonus": 0
+  },
+  {
+   "id": "callable",
+   "bonus": 60
+  },
+  {
+   "id": "caller",
+   "bonus": 10
+  },
+  {
+   "id": "calling",
+   "bonus": 30
+  },
+  {
+   "id": "calm",
+   "bonus": 0
+  },
+  {
+   "id": "cam",
+   "bonus": 0
+  },
+  {
+   "id": "came",
+   "bonus": 0
+  },
+  {
+   "id": "camel",
+   "bonus": 0
+  },
+  {
+   "id": "camera",
+   "bonus": 10
+  },
+  {
+   "id": "camp",
+   "bonus": 0
+  },
+  {
+   "id": "campaign",
+   "bonus": 60
+  },
+  {
+   "id": "campo",
+   "bonus": 0
+  },
+  {
+   "id": "can",
+   "bonus": 0
+  },
+  {
+   "id": "canal",
+   "bonus": 0
+  },
+  {
+   "id": "canary",
+   "bonus": 10
+  },
+  {
+   "id": "cancel",
+   "bonus": 10
+  },
+  {
+   "id": "candle",
+   "bonus": 10
+  },
+  {
+   "id": "canister",
+   "bonus": 60
+  },
+  {
+   "id": "cannot",
+   "bonus": 10
+  },
+  {
+   "id": "canvas",
+   "bonus": 10
+  },
+  {
+   "id": "cap",
+   "bonus": 0
+  },
+  {
+   "id": "capable",
+   "bonus": 30
+  },
+  {
+   "id": "capacity",
+   "bonus": 60
+  },
+  {
+   "id": "capital",
+   "bonus": 30
+  },
+  {
+   "id": "capped",
+   "bonus": 10
+  },
+  {
+   "id": "capsula",
+   "bonus": 30
+  },
+  {
+   "id": "capsule",
+   "bonus": 30
+  },
+  {
+   "id": "captain",
+   "bonus": 30
+  },
+  {
+   "id": "capture",
+   "bonus": 30
+  },
+  {
+   "id": "car",
+   "bonus": 0
+  },
+  {
+   "id": "caract",
+   "bonus": 10
+  },
+  {
+   "id": "caracter",
+   "bonus": 60
+  },
+  {
+   "id": "caravan",
+   "bonus": 30
+  },
+  {
+   "id": "carbon",
+   "bonus": 10
+  },
+  {
+   "id": "card",
+   "bonus": 0
+  },
+  {
+   "id": "care",
+   "bonus": 0
+  },
+  {
+   "id": "cargo",
+   "bonus": 0
+  },
+  {
+   "id": "carriage",
+   "bonus": 60
+  },
+  {
+   "id": "carried",
+   "bonus": 30
+  },
+  {
+   "id": "carrot",
+   "bonus": 10
+  },
+  {
+   "id": "carry",
+   "bonus": 0
+  },
+  {
+   "id": "carrying",
+   "bonus": 60
+  },
+  {
+   "id": "cart",
+   "bonus": 0
+  },
+  {
+   "id": "carve",
+   "bonus": 0
+  },
+  {
+   "id": "cascade",
+   "bonus": 30
+  },
+  {
+   "id": "case",
+   "bonus": 0
+  },
+  {
+   "id": "cased",
+   "bonus": 0
+  },
+  {
+   "id": "cast",
+   "bonus": 0
+  },
+  {
+   "id": "casting",
+   "bonus": 30
+  },
+  {
+   "id": "castle",
+   "bonus": 10
+  },
+  {
+   "id": "cat",
+   "bonus": 0
+  },
+  {
+   "id": "catalyst",
+   "bonus": 60
+  },
+  {
+   "id": "catch",
+   "bonus": 0
+  },
+  {
+   "id": "catching",
+   "bonus": 60
+  },
+  {
+   "id": "category",
+   "bonus": 60
+  },
+  {
+   "id": "caught",
+   "bonus": 10
+  },
+  {
+   "id": "causal",
+   "bonus": 10
+  },
+  {
+   "id": "cause",
+   "bonus": 0
+  },
+  {
+   "id": "causing",
+   "bonus": 30
+  },
+  {
+   "id": "caution",
+   "bonus": 30
+  },
+  {
+   "id": "cave",
+   "bonus": 0
+  },
+  {
+   "id": "caveat",
+   "bonus": 10
+  },
+  {
+   "id": "cavern",
+   "bonus": 10
+  },
+  {
+   "id": "cedar",
+   "bonus": 0
+  },
+  {
+   "id": "cedilla",
+   "bonus": 30
+  },
+  {
+   "id": "ceil",
+   "bonus": 0
+  },
+  {
+   "id": "ceiling",
+   "bonus": 30
+  },
+  {
+   "id": "cell",
+   "bonus": 0
+  },
+  {
+   "id": "center",
+   "bonus": 10
+  },
+  {
+   "id": "centered",
+   "bonus": 60
+  },
+  {
+   "id": "central",
+   "bonus": 30
+  },
+  {
+   "id": "ceremony",
+   "bonus": 60
+  },
+  {
+   "id": "certain",
+   "bonus": 30
+  },
+  {
+   "id": "certify",
+   "bonus": 30
+  },
+  {
+   "id": "cha",
+   "bonus": 0
+  },
+  {
+   "id": "chai",
+   "bonus": 0
+  },
+  {
+   "id": "chain",
+   "bonus": 0
+  },
+  {
+   "id": "chained",
+   "bonus": 30
+  },
+  {
+   "id": "chair",
+   "bonus": 0
+  },
+  {
+   "id": "chamber",
+   "bonus": 30
+  },
+  {
+   "id": "champ",
+   "bonus": 0
+  },
+  {
+   "id": "chance",
+   "bonus": 10
+  },
+  {
+   "id": "change",
+   "bonus": 10
+  },
+  {
+   "id": "channel",
+   "bonus": 30
+  },
+  {
+   "id": "chapel",
+   "bonus": 10
+  },
+  {
+   "id": "chapter",
+   "bonus": 30
+  },
+  {
+   "id": "char",
+   "bonus": 0
+  },
+  {
+   "id": "charge",
+   "bonus": 10
+  },
+  {
+   "id": "charger",
+   "bonus": 30
+  },
+  {
+   "id": "charging",
+   "bonus": 60
+  },
+  {
+   "id": "charm",
+   "bonus": 0
+  },
+  {
+   "id": "chart",
+   "bonus": 0
+  },
+  {
+   "id": "charter",
+   "bonus": 30
+  },
+  {
+   "id": "chase",
+   "bonus": 0
+  },
+  {
+   "id": "chasing",
+   "bonus": 30
+  },
+  {
+   "id": "chat",
+   "bonus": 0
+  },
+  {
+   "id": "che",
+   "bonus": 0
+  },
+  {
+   "id": "cheap",
+   "bonus": 0
+  },
+  {
+   "id": "cheat",
+   "bonus": 0
+  },
+  {
+   "id": "check",
+   "bonus": 0
+  },
+  {
+   "id": "checked",
+   "bonus": 30
+  },
+  {
+   "id": "checker",
+   "bonus": 30
+  },
+  {
+   "id": "checkers",
+   "bonus": 60
+  },
+  {
+   "id": "checkout",
+   "bonus": 60
+  },
+  {
+   "id": "cheese",
+   "bonus": 10
+  },
+  {
+   "id": "cherry",
+   "bonus": 10
+  },
+  {
+   "id": "chess",
+   "bonus": 0
+  },
+  {
+   "id": "chest",
+   "bonus": 0
+  },
+  {
+   "id": "chevron",
+   "bonus": 30
+  },
+  {
+   "id": "chief",
+   "bonus": 0
+  },
+  {
+   "id": "child",
+   "bonus": 0
+  },
+  {
+   "id": "children",
+   "bonus": 60
+  },
+  {
+   "id": "chip",
+   "bonus": 0
+  },
+  {
+   "id": "chips",
+   "bonus": 0
+  },
+  {
+   "id": "choice",
+   "bonus": 10
+  },
+  {
+   "id": "choir",
+   "bonus": 0
+  },
+  {
+   "id": "choose",
+   "bonus": 10
+  },
+  {
+   "id": "chooser",
+   "bonus": 30
+  },
+  {
+   "id": "choosing",
+   "bonus": 60
+  },
+  {
+   "id": "chord",
+   "bonus": 0
+  },
+  {
+   "id": "chore",
+   "bonus": 0
+  },
+  {
+   "id": "chose",
+   "bonus": 0
+  },
+  {
+   "id": "chosen",
+   "bonus": 10
+  },
+  {
+   "id": "chrome",
+   "bonus": 10
+  },
+  {
+   "id": "chunk",
+   "bonus": 0
+  },
+  {
+   "id": "churn",
+   "bonus": 0
+  },
+  {
+   "id": "cipher",
+   "bonus": 10
+  },
+  {
+   "id": "circa",
+   "bonus": 0
+  },
+  {
+   "id": "circle",
+   "bonus": 10
+  },
+  {
+   "id": "circular",
+   "bonus": 60
+  },
+  {
+   "id": "circus",
+   "bonus": 10
+  },
+  {
+   "id": "citation",
+   "bonus": 60
+  },
+  {
+   "id": "cite",
+   "bonus": 0
+  },
+  {
+   "id": "city",
+   "bonus": 0
+  },
+  {
+   "id": "claim",
+   "bonus": 0
+  },
+  {
+   "id": "clamp",
+   "bonus": 0
+  },
+  {
+   "id": "clang",
+   "bonus": 0
+  },
+  {
+   "id": "clarify",
+   "bonus": 30
+  },
+  {
+   "id": "clarity",
+   "bonus": 30
+  },
+  {
+   "id": "clark",
+   "bonus": 0
+  },
+  {
+   "id": "clash",
+   "bonus": 0
+  },
+  {
+   "id": "class",
+   "bonus": 0
+  },
+  {
+   "id": "classes",
+   "bonus": 30
+  },
+  {
+   "id": "classic",
+   "bonus": 30
+  },
+  {
+   "id": "clause",
+   "bonus": 10
+  },
+  {
+   "id": "clave",
+   "bonus": 0
+  },
+  {
+   "id": "clean",
+   "bonus": 0
+  },
+  {
+   "id": "cleaner",
+   "bonus": 30
+  },
+  {
+   "id": "cleaning",
+   "bonus": 60
+  },
+  {
+   "id": "cleanly",
+   "bonus": 30
+  },
+  {
+   "id": "cleanup",
+   "bonus": 30
+  },
+  {
+   "id": "clear",
+   "bonus": 0
+  },
+  {
+   "id": "clearer",
+   "bonus": 30
+  },
+  {
+   "id": "clearing",
+   "bonus": 60
+  },
+  {
+   "id": "clearly",
+   "bonus": 30
+  },
+  {
+   "id": "clever",
+   "bonus": 10
+  },
+  {
+   "id": "click",
+   "bonus": 0
+  },
+  {
+   "id": "client",
+   "bonus": 10
+  },
+  {
+   "id": "cliff",
+   "bonus": 0
+  },
+  {
+   "id": "climb",
+   "bonus": 0
+  },
+  {
+   "id": "clinic",
+   "bonus": 10
+  },
+  {
+   "id": "clip",
+   "bonus": 0
+  },
+  {
+   "id": "clips",
+   "bonus": 0
+  },
+  {
+   "id": "cloak",
+   "bonus": 0
+  },
+  {
+   "id": "clock",
+   "bonus": 0
+  },
+  {
+   "id": "clone",
+   "bonus": 0
+  },
+  {
+   "id": "close",
+   "bonus": 0
+  },
+  {
+   "id": "closed",
+   "bonus": 10
+  },
+  {
+   "id": "closer",
+   "bonus": 10
+  },
+  {
+   "id": "closure",
+   "bonus": 30
+  },
+  {
+   "id": "cloud",
+   "bonus": 0
+  },
+  {
+   "id": "clue",
+   "bonus": 0
+  },
+  {
+   "id": "cluster",
+   "bonus": 30
+  },
+  {
+   "id": "coach",
+   "bonus": 0
+  },
+  {
+   "id": "coaching",
+   "bonus": 60
+  },
+  {
+   "id": "coalesce",
+   "bonus": 60
+  },
+  {
+   "id": "coarse",
+   "bonus": 10
+  },
+  {
+   "id": "coast",
+   "bonus": 0
+  },
+  {
+   "id": "coat",
+   "bonus": 0
+  },
+  {
+   "id": "cock",
+   "bonus": 0
+  },
+  {
+   "id": "cockpit",
+   "bonus": 30
+  },
+  {
+   "id": "cocoa",
+   "bonus": 0
+  },
+  {
+   "id": "code",
+   "bonus": 0
+  },
+  {
+   "id": "coder",
+   "bonus": 0
+  },
+  {
+   "id": "cogwheel",
+   "bonus": 60
+  },
+  {
+   "id": "coherent",
+   "bonus": 60
+  },
+  {
+   "id": "cohort",
+   "bonus": 10
+  },
+  {
+   "id": "coin",
+   "bonus": 0
+  },
+  {
+   "id": "coincide",
+   "bonus": 60
+  },
+  {
+   "id": "col",
+   "bonus": 0
+  },
+  {
+   "id": "cold",
+   "bonus": 0
+  },
+  {
+   "id": "cole",
+   "bonus": 0
+  },
+  {
+   "id": "colima",
+   "bonus": 10
+  },
+  {
+   "id": "collapse",
+   "bonus": 60
+  },
+  {
+   "id": "collect",
+   "bonus": 30
+  },
+  {
+   "id": "collide",
+   "bonus": 30
+  },
+  {
+   "id": "colon",
+   "bonus": 0
+  },
+  {
+   "id": "color",
+   "bonus": 0
+  },
+  {
+   "id": "colorado",
+   "bonus": 60
+  },
+  {
+   "id": "colorize",
+   "bonus": 60
+  },
+  {
+   "id": "colors",
+   "bonus": 10
+  },
+  {
+   "id": "column",
+   "bonus": 10
+  },
+  {
+   "id": "combine",
+   "bonus": 30
+  },
+  {
+   "id": "combined",
+   "bonus": 60
+  },
+  {
+   "id": "combiner",
+   "bonus": 60
+  },
+  {
+   "id": "come",
+   "bonus": 0
+  },
+  {
+   "id": "comes",
+   "bonus": 0
+  },
+  {
+   "id": "coming",
+   "bonus": 10
+  },
+  {
+   "id": "comma",
+   "bonus": 0
+  },
+  {
+   "id": "command",
+   "bonus": 30
+  },
+  {
+   "id": "commence",
+   "bonus": 60
+  },
+  {
+   "id": "comment",
+   "bonus": 30
+  },
+  {
+   "id": "commit",
+   "bonus": 10
+  },
+  {
+   "id": "common",
+   "bonus": 10
+  },
+  {
+   "id": "commonly",
+   "bonus": 60
+  },
+  {
+   "id": "compact",
+   "bonus": 30
+  },
+  {
+   "id": "company",
+   "bonus": 30
+  },
+  {
+   "id": "compare",
+   "bonus": 30
+  },
+  {
+   "id": "compass",
+   "bonus": 30
+  },
+  {
+   "id": "compete",
+   "bonus": 30
+  },
+  {
+   "id": "compile",
+   "bonus": 30
+  },
+  {
+   "id": "compiler",
+   "bonus": 60
+  },
+  {
+   "id": "complete",
+   "bonus": 60
+  },
+  {
+   "id": "complex",
+   "bonus": 30
+  },
+  {
+   "id": "comply",
+   "bonus": 10
+  },
+  {
+   "id": "compose",
+   "bonus": 30
+  },
+  {
+   "id": "composed",
+   "bonus": 60
+  },
+  {
+   "id": "composer",
+   "bonus": 60
+  },
+  {
+   "id": "compound",
+   "bonus": 60
+  },
+  {
+   "id": "compute",
+   "bonus": 30
+  },
+  {
+   "id": "con",
+   "bonus": 0
+  },
+  {
+   "id": "concept",
+   "bonus": 30
+  },
+  {
+   "id": "concern",
+   "bonus": 30
+  },
+  {
+   "id": "concise",
+   "bonus": 30
+  },
+  {
+   "id": "concord",
+   "bonus": 30
+  },
+  {
+   "id": "concrete",
+   "bonus": 60
+  },
+  {
+   "id": "cond",
+   "bonus": 0
+  },
+  {
+   "id": "conduct",
+   "bonus": 30
+  },
+  {
+   "id": "confirm",
+   "bonus": 30
+  },
+  {
+   "id": "conflict",
+   "bonus": 60
+  },
+  {
+   "id": "conform",
+   "bonus": 30
+  },
+  {
+   "id": "confuse",
+   "bonus": 30
+  },
+  {
+   "id": "confused",
+   "bonus": 60
+  },
+  {
+   "id": "conn",
+   "bonus": 0
+  },
+  {
+   "id": "connect",
+   "bonus": 30
+  },
+  {
+   "id": "consent",
+   "bonus": 30
+  },
+  {
+   "id": "conserve",
+   "bonus": 60
+  },
+  {
+   "id": "consider",
+   "bonus": 60
+  },
+  {
+   "id": "consist",
+   "bonus": 30
+  },
+  {
+   "id": "console",
+   "bonus": 30
+  },
+  {
+   "id": "consomme",
+   "bonus": 60
+  },
+  {
+   "id": "constant",
+   "bonus": 60
+  },
+  {
+   "id": "consult",
+   "bonus": 30
+  },
+  {
+   "id": "consume",
+   "bonus": 30
+  },
+  {
+   "id": "consumer",
+   "bonus": 60
+  },
+  {
+   "id": "contact",
+   "bonus": 30
+  },
+  {
+   "id": "contain",
+   "bonus": 30
+  },
+  {
+   "id": "conte",
+   "bonus": 0
+  },
+  {
+   "id": "content",
+   "bonus": 30
+  },
+  {
+   "id": "contents",
+   "bonus": 60
+  },
+  {
+   "id": "conter",
+   "bonus": 10
+  },
+  {
+   "id": "context",
+   "bonus": 30
+  },
+  {
+   "id": "continue",
+   "bonus": 60
+  },
+  {
+   "id": "contra",
+   "bonus": 10
+  },
+  {
+   "id": "contract",
+   "bonus": 60
+  },
+  {
+   "id": "contrast",
+   "bonus": 60
+  },
+  {
+   "id": "control",
+   "bonus": 30
+  },
+  {
+   "id": "converge",
+   "bonus": 60
+  },
+  {
+   "id": "convert",
+   "bonus": 30
+  },
+  {
+   "id": "convey",
+   "bonus": 10
+  },
+  {
+   "id": "cook",
+   "bonus": 0
+  },
+  {
+   "id": "cookbook",
+   "bonus": 60
+  },
+  {
+   "id": "cool",
+   "bonus": 0
+  },
+  {
+   "id": "coolant",
+   "bonus": 30
+  },
+  {
+   "id": "copied",
+   "bonus": 10
+  },
+  {
+   "id": "copper",
+   "bonus": 10
+  },
+  {
+   "id": "copy",
+   "bonus": 0
+  },
+  {
+   "id": "cor",
+   "bonus": 0
+  },
+  {
+   "id": "coral",
+   "bonus": 0
+  },
+  {
+   "id": "cordon",
+   "bonus": 10
+  },
+  {
+   "id": "core",
+   "bonus": 0
+  },
+  {
+   "id": "corn",
+   "bonus": 0
+  },
+  {
+   "id": "corner",
+   "bonus": 10
+  },
+  {
+   "id": "corporal",
+   "bonus": 60
+  },
+  {
+   "id": "corpus",
+   "bonus": 10
+  },
+  {
+   "id": "correct",
+   "bonus": 30
+  },
+  {
+   "id": "cos",
+   "bonus": 0
+  },
+  {
+   "id": "cosine",
+   "bonus": 10
+  },
+  {
+   "id": "cosmetic",
+   "bonus": 60
+  },
+  {
+   "id": "cosmos",
+   "bonus": 10
+  },
+  {
+   "id": "cost",
+   "bonus": 0
+  },
+  {
+   "id": "could",
+   "bonus": 0
+  },
+  {
+   "id": "council",
+   "bonus": 30
+  },
+  {
+   "id": "count",
+   "bonus": 0
+  },
+  {
+   "id": "counter",
+   "bonus": 30
+  },
+  {
+   "id": "counting",
+   "bonus": 60
+  },
+  {
+   "id": "country",
+   "bonus": 30
+  },
+  {
+   "id": "couper",
+   "bonus": 10
+  },
+  {
+   "id": "couple",
+   "bonus": 10
+  },
+  {
+   "id": "courier",
+   "bonus": 30
+  },
+  {
+   "id": "course",
+   "bonus": 10
+  },
+  {
+   "id": "cove",
+   "bonus": 0
+  },
+  {
+   "id": "covenant",
+   "bonus": 60
+  },
+  {
+   "id": "cover",
+   "bonus": 0
+  },
+  {
+   "id": "coverage",
+   "bonus": 60
+  },
+  {
+   "id": "covered",
+   "bonus": 30
+  },
+  {
+   "id": "covering",
+   "bonus": 60
+  },
+  {
+   "id": "cow",
+   "bonus": 0
+  },
+  {
+   "id": "cowboy",
+   "bonus": 10
+  },
+  {
+   "id": "crab",
+   "bonus": 0
+  },
+  {
+   "id": "craft",
+   "bonus": 0
+  },
+  {
+   "id": "crash",
+   "bonus": 0
+  },
+  {
+   "id": "crate",
+   "bonus": 0
+  },
+  {
+   "id": "crawl",
+   "bonus": 0
+  },
+  {
+   "id": "crawler",
+   "bonus": 30
+  },
+  {
+   "id": "crea",
+   "bonus": 0
+  },
+  {
+   "id": "create",
+   "bonus": 10
+  },
+  {
+   "id": "creation",
+   "bonus": 60
+  },
+  {
+   "id": "creative",
+   "bonus": 60
+  },
+  {
+   "id": "creator",
+   "bonus": 30
+  },
+  {
+   "id": "credit",
+   "bonus": 10
+  },
+  {
+   "id": "creek",
+   "bonus": 0
+  },
+  {
+   "id": "crew",
+   "bonus": 0
+  },
+  {
+   "id": "crisis",
+   "bonus": 10
+  },
+  {
+   "id": "criteria",
+   "bonus": 60
+  },
+  {
+   "id": "critical",
+   "bonus": 60
+  },
+  {
+   "id": "critique",
+   "bonus": 60
+  },
+  {
+   "id": "cross",
+   "bonus": 0
+  },
+  {
+   "id": "crossing",
+   "bonus": 60
+  },
+  {
+   "id": "crow",
+   "bonus": 0
+  },
+  {
+   "id": "crown",
+   "bonus": 0
+  },
+  {
+   "id": "crucial",
+   "bonus": 30
+  },
+  {
+   "id": "crutch",
+   "bonus": 10
+  },
+  {
+   "id": "crystal",
+   "bonus": 30
+  },
+  {
+   "id": "cuesta",
+   "bonus": 10
+  },
+  {
+   "id": "cull",
+   "bonus": 0
+  },
+  {
+   "id": "cup",
+   "bonus": 0
+  },
+  {
+   "id": "curation",
+   "bonus": 60
+  },
+  {
+   "id": "curator",
+   "bonus": 30
+  },
+  {
+   "id": "curl",
+   "bonus": 0
+  },
+  {
+   "id": "curly",
+   "bonus": 0
+  },
+  {
+   "id": "current",
+   "bonus": 30
+  },
+  {
+   "id": "curse",
+   "bonus": 0
+  },
+  {
+   "id": "cursor",
+   "bonus": 10
+  },
+  {
+   "id": "curtain",
+   "bonus": 30
+  },
+  {
+   "id": "curve",
+   "bonus": 0
+  },
+  {
+   "id": "custom",
+   "bonus": 10
+  },
+  {
+   "id": "customer",
+   "bonus": 60
+  },
+  {
+   "id": "cut",
+   "bonus": 0
+  },
+  {
+   "id": "cute",
+   "bonus": 0
+  },
+  {
+   "id": "cutoff",
+   "bonus": 10
+  },
+  {
+   "id": "cutover",
+   "bonus": 30
+  },
+  {
+   "id": "cutting",
+   "bonus": 30
+  },
+  {
+   "id": "cuya",
+   "bonus": 0
+  },
+  {
+   "id": "cycle",
+   "bonus": 0
+  },
+  {
+   "id": "cyclic",
+   "bonus": 10
+  },
+  {
+   "id": "dad",
+   "bonus": 0
+  },
+  {
+   "id": "dado",
+   "bonus": 0
+  },
+  {
+   "id": "daemon",
+   "bonus": 10
+  },
+  {
+   "id": "dagger",
+   "bonus": 10
+  },
+  {
+   "id": "daily",
+   "bonus": 0
+  },
+  {
+   "id": "daisy",
+   "bonus": 0
+  },
+  {
+   "id": "dal",
+   "bonus": 0
+  },
+  {
+   "id": "dale",
+   "bonus": 0
+  },
+  {
+   "id": "damage",
+   "bonus": 10
+  },
+  {
+   "id": "damages",
+   "bonus": 30
+  },
+  {
+   "id": "dan",
+   "bonus": 0
+  },
+  {
+   "id": "dance",
+   "bonus": 0
+  },
+  {
+   "id": "dangling",
+   "bonus": 60
+  },
+  {
+   "id": "dark",
+   "bonus": 0
+  },
+  {
+   "id": "das",
+   "bonus": 0
+  },
+  {
+   "id": "dash",
+   "bonus": 0
+  },
+  {
+   "id": "dashed",
+   "bonus": 10
+  },
+  {
+   "id": "data",
+   "bonus": 0
+  },
+  {
+   "id": "date",
+   "bonus": 0
+  },
+  {
+   "id": "daughter",
+   "bonus": 60
+  },
+  {
+   "id": "daven",
+   "bonus": 0
+  },
+  {
+   "id": "dawn",
+   "bonus": 0
+  },
+  {
+   "id": "day",
+   "bonus": 0
+  },
+  {
+   "id": "days",
+   "bonus": 0
+  },
+  {
+   "id": "daytime",
+   "bonus": 30
+  },
+  {
+   "id": "dead",
+   "bonus": 0
+  },
+  {
+   "id": "deadline",
+   "bonus": 60
+  },
+  {
+   "id": "deadlock",
+   "bonus": 60
+  },
+  {
+   "id": "deal",
+   "bonus": 0
+  },
+  {
+   "id": "dealing",
+   "bonus": 30
+  },
+  {
+   "id": "death",
+   "bonus": 0
+  },
+  {
+   "id": "deben",
+   "bonus": 0
+  },
+  {
+   "id": "debt",
+   "bonus": 0
+  },
+  {
+   "id": "decade",
+   "bonus": 10
+  },
+  {
+   "id": "decay",
+   "bonus": 0
+  },
+  {
+   "id": "decayed",
+   "bonus": 30
+  },
+  {
+   "id": "decide",
+   "bonus": 10
+  },
+  {
+   "id": "decided",
+   "bonus": 30
+  },
+  {
+   "id": "decimal",
+   "bonus": 30
+  },
+  {
+   "id": "decision",
+   "bonus": 60
+  },
+  {
+   "id": "deck",
+   "bonus": 0
+  },
+  {
+   "id": "declare",
+   "bonus": 30
+  },
+  {
+   "id": "declared",
+   "bonus": 60
+  },
+  {
+   "id": "declined",
+   "bonus": 60
+  },
+  {
+   "id": "decode",
+   "bonus": 10
+  },
+  {
+   "id": "deep",
+   "bonus": 0
+  },
+  {
+   "id": "deepen",
+   "bonus": 10
+  },
+  {
+   "id": "deeply",
+   "bonus": 10
+  },
+  {
+   "id": "deer",
+   "bonus": 0
+  },
+  {
+   "id": "default",
+   "bonus": 30
+  },
+  {
+   "id": "defeat",
+   "bonus": 10
+  },
+  {
+   "id": "defect",
+   "bonus": 10
+  },
+  {
+   "id": "defend",
+   "bonus": 10
+  },
+  {
+   "id": "defense",
+   "bonus": 30
+  },
+  {
+   "id": "defer",
+   "bonus": 0
+  },
+  {
+   "id": "deferral",
+   "bonus": 60
+  },
+  {
+   "id": "deferred",
+   "bonus": 60
+  },
+  {
+   "id": "define",
+   "bonus": 10
+  },
+  {
+   "id": "defined",
+   "bonus": 30
+  },
+  {
+   "id": "defunct",
+   "bonus": 30
+  },
+  {
+   "id": "deg",
+   "bonus": 0
+  },
+  {
+   "id": "degraded",
+   "bonus": 60
+  },
+  {
+   "id": "degree",
+   "bonus": 10
+  },
+  {
+   "id": "delay",
+   "bonus": 0
+  },
+  {
+   "id": "delegate",
+   "bonus": 60
+  },
+  {
+   "id": "delete",
+   "bonus": 10
+  },
+  {
+   "id": "deletion",
+   "bonus": 60
+  },
+  {
+   "id": "deliver",
+   "bonus": 30
+  },
+  {
+   "id": "delivery",
+   "bonus": 60
+  },
+  {
+   "id": "dell",
+   "bonus": 0
+  },
+  {
+   "id": "delta",
+   "bonus": 0
+  },
+  {
+   "id": "demand",
+   "bonus": 10
+  },
+  {
+   "id": "demos",
+   "bonus": 0
+  },
+  {
+   "id": "demote",
+   "bonus": 10
+  },
+  {
+   "id": "demotion",
+   "bonus": 60
+  },
+  {
+   "id": "den",
+   "bonus": 0
+  },
+  {
+   "id": "denote",
+   "bonus": 10
+  },
+  {
+   "id": "dense",
+   "bonus": 0
+  },
+  {
+   "id": "density",
+   "bonus": 30
+  },
+  {
+   "id": "deny",
+   "bonus": 0
+  },
+  {
+   "id": "depend",
+   "bonus": 10
+  },
+  {
+   "id": "deploy",
+   "bonus": 10
+  },
+  {
+   "id": "depth",
+   "bonus": 0
+  },
+  {
+   "id": "derive",
+   "bonus": 10
+  },
+  {
+   "id": "derived",
+   "bonus": 30
+  },
+  {
+   "id": "describe",
+   "bonus": 60
+  },
+  {
+   "id": "descrive",
+   "bonus": 60
+  },
+  {
+   "id": "desert",
+   "bonus": 10
+  },
+  {
+   "id": "design",
+   "bonus": 10
+  },
+  {
+   "id": "designed",
+   "bonus": 60
+  },
+  {
+   "id": "desired",
+   "bonus": 30
+  },
+  {
+   "id": "desk",
+   "bonus": 0
+  },
+  {
+   "id": "despite",
+   "bonus": 30
+  },
+  {
+   "id": "dessa",
+   "bonus": 0
+  },
+  {
+   "id": "destroy",
+   "bonus": 30
+  },
+  {
+   "id": "detail",
+   "bonus": 10
+  },
+  {
+   "id": "detailed",
+   "bonus": 60
+  },
+  {
+   "id": "detect",
+   "bonus": 10
+  },
+  {
+   "id": "detector",
+   "bonus": 60
+  },
+  {
+   "id": "detour",
+   "bonus": 10
+  },
+  {
+   "id": "dev",
+   "bonus": 0
+  },
+  {
+   "id": "develop",
+   "bonus": 30
+  },
+  {
+   "id": "device",
+   "bonus": 10
+  },
+  {
+   "id": "dew",
+   "bonus": 0
+  },
+  {
+   "id": "dha",
+   "bonus": 0
+  },
+  {
+   "id": "dial",
+   "bonus": 0
+  },
+  {
+   "id": "dialogue",
+   "bonus": 60
+  },
+  {
+   "id": "dialyzer",
+   "bonus": 60
+  },
+  {
+   "id": "dice",
+   "bonus": 0
+  },
+  {
+   "id": "dictate",
+   "bonus": 30
+  },
+  {
+   "id": "did",
+   "bonus": 0
+  },
+  {
+   "id": "die",
+   "bonus": 0
+  },
+  {
+   "id": "differ",
+   "bonus": 10
+  },
+  {
+   "id": "dig",
+   "bonus": 0
+  },
+  {
+   "id": "digest",
+   "bonus": 10
+  },
+  {
+   "id": "digit",
+   "bonus": 0
+  },
+  {
+   "id": "digital",
+   "bonus": 30
+  },
+  {
+   "id": "dim",
+   "bonus": 0
+  },
+  {
+   "id": "dimmed",
+   "bonus": 10
+  },
+  {
+   "id": "dinner",
+   "bonus": 10
+  },
+  {
+   "id": "dire",
+   "bonus": 0
+  },
+  {
+   "id": "direct",
+   "bonus": 10
+  },
+  {
+   "id": "directed",
+   "bonus": 60
+  },
+  {
+   "id": "directly",
+   "bonus": 60
+  },
+  {
+   "id": "disable",
+   "bonus": 30
+  },
+  {
+   "id": "disabled",
+   "bonus": 60
+  },
+  {
+   "id": "disagree",
+   "bonus": 60
+  },
+  {
+   "id": "discard",
+   "bonus": 30
+  },
+  {
+   "id": "discord",
+   "bonus": 30
+  },
+  {
+   "id": "discount",
+   "bonus": 60
+  },
+  {
+   "id": "discover",
+   "bonus": 60
+  },
+  {
+   "id": "discrete",
+   "bonus": 60
+  },
+  {
+   "id": "discuss",
+   "bonus": 30
+  },
+  {
+   "id": "dish",
+   "bonus": 0
+  },
+  {
+   "id": "disjoint",
+   "bonus": 60
+  },
+  {
+   "id": "disk",
+   "bonus": 0
+  },
+  {
+   "id": "dismiss",
+   "bonus": 30
+  },
+  {
+   "id": "dispatch",
+   "bonus": 60
+  },
+  {
+   "id": "display",
+   "bonus": 30
+  },
+  {
+   "id": "distance",
+   "bonus": 60
+  },
+  {
+   "id": "distinct",
+   "bonus": 60
+  },
+  {
+   "id": "district",
+   "bonus": 60
+  },
+  {
+   "id": "dither",
+   "bonus": 10
+  },
+  {
+   "id": "ditto",
+   "bonus": 0
+  },
+  {
+   "id": "diverse",
+   "bonus": 30
+  },
+  {
+   "id": "divide",
+   "bonus": 10
+  },
+  {
+   "id": "division",
+   "bonus": 60
+  },
+  {
+   "id": "doc",
+   "bonus": 0
+  },
+  {
+   "id": "dock",
+   "bonus": 0
+  },
+  {
+   "id": "docker",
+   "bonus": 10
+  },
+  {
+   "id": "docket",
+   "bonus": 10
+  },
+  {
+   "id": "doctor",
+   "bonus": 10
+  },
+  {
+   "id": "doctrine",
+   "bonus": 60
+  },
+  {
+   "id": "document",
+   "bonus": 60
+  },
+  {
+   "id": "dodge",
+   "bonus": 0
+  },
+  {
+   "id": "doe",
+   "bonus": 0
+  },
+  {
+   "id": "does",
+   "bonus": 0
+  },
+  {
+   "id": "dog",
+   "bonus": 0
+  },
+  {
+   "id": "doing",
+   "bonus": 0
+  },
+  {
+   "id": "doit",
+   "bonus": 0
+  },
+  {
+   "id": "doll",
+   "bonus": 0
+  },
+  {
+   "id": "dollar",
+   "bonus": 10
+  },
+  {
+   "id": "dom",
+   "bonus": 0
+  },
+  {
+   "id": "domain",
+   "bonus": 10
+  },
+  {
+   "id": "don",
+   "bonus": 0
+  },
+  {
+   "id": "donate",
+   "bonus": 10
+  },
+  {
+   "id": "done",
+   "bonus": 0
+  },
+  {
+   "id": "dont",
+   "bonus": 0
+  },
+  {
+   "id": "door",
+   "bonus": 0
+  },
+  {
+   "id": "dormant",
+   "bonus": 30
+  },
+  {
+   "id": "dos",
+   "bonus": 0
+  },
+  {
+   "id": "dot",
+   "bonus": 0
+  },
+  {
+   "id": "dotted",
+   "bonus": 10
+  },
+  {
+   "id": "double",
+   "bonus": 10
+  },
+  {
+   "id": "doubled",
+   "bonus": 30
+  },
+  {
+   "id": "doubling",
+   "bonus": 60
+  },
+  {
+   "id": "doubt",
+   "bonus": 0
+  },
+  {
+   "id": "dove",
+   "bonus": 0
+  },
+  {
+   "id": "down",
+   "bonus": 0
+  },
+  {
+   "id": "dozen",
+   "bonus": 0
+  },
+  {
+   "id": "draft",
+   "bonus": 0
+  },
+  {
+   "id": "drafter",
+   "bonus": 30
+  },
+  {
+   "id": "drafting",
+   "bonus": 60
+  },
+  {
+   "id": "drag",
+   "bonus": 0
+  },
+  {
+   "id": "dragged",
+   "bonus": 30
+  },
+  {
+   "id": "dragging",
+   "bonus": 60
+  },
+  {
+   "id": "dragon",
+   "bonus": 10
+  },
+  {
+   "id": "drain",
+   "bonus": 0
+  },
+  {
+   "id": "drained",
+   "bonus": 30
+  },
+  {
+   "id": "draw",
+   "bonus": 0
+  },
+  {
+   "id": "drawer",
+   "bonus": 10
+  },
+  {
+   "id": "drawers",
+   "bonus": 30
+  },
+  {
+   "id": "drawing",
+   "bonus": 30
+  },
+  {
+   "id": "drawn",
+   "bonus": 0
+  },
+  {
+   "id": "dread",
+   "bonus": 0
+  },
+  {
+   "id": "dream",
+   "bonus": 0
+  },
+  {
+   "id": "dress",
+   "bonus": 0
+  },
+  {
+   "id": "drift",
+   "bonus": 0
+  },
+  {
+   "id": "drive",
+   "bonus": 0
+  },
+  {
+   "id": "driven",
+   "bonus": 10
+  },
+  {
+   "id": "driver",
+   "bonus": 10
+  },
+  {
+   "id": "driving",
+   "bonus": 30
+  },
+  {
+   "id": "drop",
+   "bonus": 0
+  },
+  {
+   "id": "dropping",
+   "bonus": 60
+  },
+  {
+   "id": "drug",
+   "bonus": 0
+  },
+  {
+   "id": "drum",
+   "bonus": 0
+  },
+  {
+   "id": "dry",
+   "bonus": 0
+  },
+  {
+   "id": "dual",
+   "bonus": 0
+  },
+  {
+   "id": "duck",
+   "bonus": 0
+  },
+  {
+   "id": "dude",
+   "bonus": 0
+  },
+  {
+   "id": "due",
+   "bonus": 0
+  },
+  {
+   "id": "duke",
+   "bonus": 0
+  },
+  {
+   "id": "dummy",
+   "bonus": 0
+  },
+  {
+   "id": "dump",
+   "bonus": 0
+  },
+  {
+   "id": "dumping",
+   "bonus": 30
+  },
+  {
+   "id": "dune",
+   "bonus": 0
+  },
+  {
+   "id": "dungeon",
+   "bonus": 30
+  },
+  {
+   "id": "dup",
+   "bonus": 0
+  },
+  {
+   "id": "dura",
+   "bonus": 0
+  },
+  {
+   "id": "durable",
+   "bonus": 30
+  },
+  {
+   "id": "duration",
+   "bonus": 60
+  },
+  {
+   "id": "during",
+   "bonus": 10
+  },
+  {
+   "id": "dusk",
+   "bonus": 0
+  },
+  {
+   "id": "dying",
+   "bonus": 0
+  },
+  {
+   "id": "dynamic",
+   "bonus": 30
+  },
+  {
+   "id": "each",
+   "bonus": 0
+  },
+  {
+   "id": "eager",
+   "bonus": 0
+  },
+  {
+   "id": "eagerly",
+   "bonus": 30
+  },
+  {
+   "id": "eagle",
+   "bonus": 0
+  },
+  {
+   "id": "earl",
+   "bonus": 0
+  },
+  {
+   "id": "early",
+   "bonus": 0
+  },
+  {
+   "id": "earn",
+   "bonus": 0
+  },
+  {
+   "id": "earth",
+   "bonus": 0
+  },
+  {
+   "id": "earthly",
+   "bonus": 30
+  },
+  {
+   "id": "ease",
+   "bonus": 0
+  },
+  {
+   "id": "easier",
+   "bonus": 10
+  },
+  {
+   "id": "easiest",
+   "bonus": 30
+  },
+  {
+   "id": "easily",
+   "bonus": 10
+  },
+  {
+   "id": "east",
+   "bonus": 0
+  },
+  {
+   "id": "easy",
+   "bonus": 0
+  },
+  {
+   "id": "eat",
+   "bonus": 0
+  },
+  {
+   "id": "ebony",
+   "bonus": 0
+  },
+  {
+   "id": "echo",
+   "bonus": 0
+  },
+  {
+   "id": "economy",
+   "bonus": 30
+  },
+  {
+   "id": "edge",
+   "bonus": 0
+  },
+  {
+   "id": "edit",
+   "bonus": 0
+  },
+  {
+   "id": "editor",
+   "bonus": 10
+  },
+  {
+   "id": "eel",
+   "bonus": 0
+  },
+  {
+   "id": "effect",
+   "bonus": 10
+  },
+  {
+   "id": "effects",
+   "bonus": 30
+  },
+  {
+   "id": "effort",
+   "bonus": 10
+  },
+  {
+   "id": "egg",
+   "bonus": 0
+  },
+  {
+   "id": "ego",
+   "bonus": 0
+  },
+  {
+   "id": "eight",
+   "bonus": 0
+  },
+  {
+   "id": "either",
+   "bonus": 10
+  },
+  {
+   "id": "elastic",
+   "bonus": 30
+  },
+  {
+   "id": "elegant",
+   "bonus": 30
+  },
+  {
+   "id": "element",
+   "bonus": 30
+  },
+  {
+   "id": "eleven",
+   "bonus": 10
+  },
+  {
+   "id": "eligible",
+   "bonus": 60
+  },
+  {
+   "id": "elk",
+   "bonus": 0
+  },
+  {
+   "id": "elle",
+   "bonus": 0
+  },
+  {
+   "id": "ellipse",
+   "bonus": 30
+  },
+  {
+   "id": "ellipsis",
+   "bonus": 60
+  },
+  {
+   "id": "elliptic",
+   "bonus": 60
+  },
+  {
+   "id": "elm",
+   "bonus": 0
+  },
+  {
+   "id": "else",
+   "bonus": 0
+  },
+  {
+   "id": "embed",
+   "bonus": 0
+  },
+  {
+   "id": "ember",
+   "bonus": 0
+  },
+  {
+   "id": "emerald",
+   "bonus": 30
+  },
+  {
+   "id": "emission",
+   "bonus": 60
+  },
+  {
+   "id": "emit",
+   "bonus": 0
+  },
+  {
+   "id": "employer",
+   "bonus": 60
+  },
+  {
+   "id": "empower",
+   "bonus": 30
+  },
+  {
+   "id": "empty",
+   "bonus": 0
+  },
+  {
+   "id": "emulate",
+   "bonus": 30
+  },
+  {
+   "id": "emulator",
+   "bonus": 60
+  },
+  {
+   "id": "enable",
+   "bonus": 10
+  },
+  {
+   "id": "encode",
+   "bonus": 10
+  },
+  {
+   "id": "encrypt",
+   "bonus": 30
+  },
+  {
+   "id": "end",
+   "bonus": 0
+  },
+  {
+   "id": "ended",
+   "bonus": 0
+  },
+  {
+   "id": "ending",
+   "bonus": 10
+  },
+  {
+   "id": "endless",
+   "bonus": 30
+  },
+  {
+   "id": "endorse",
+   "bonus": 30
+  },
+  {
+   "id": "enemy",
+   "bonus": 0
+  },
+  {
+   "id": "energy",
+   "bonus": 10
+  },
+  {
+   "id": "enforce",
+   "bonus": 30
+  },
+  {
+   "id": "enforced",
+   "bonus": 60
+  },
+  {
+   "id": "engage",
+   "bonus": 10
+  },
+  {
+   "id": "engaged",
+   "bonus": 30
+  },
+  {
+   "id": "engaging",
+   "bonus": 60
+  },
+  {
+   "id": "engine",
+   "bonus": 10
+  },
+  {
+   "id": "enhance",
+   "bonus": 30
+  },
+  {
+   "id": "enjoy",
+   "bonus": 0
+  },
+  {
+   "id": "enough",
+   "bonus": 10
+  },
+  {
+   "id": "enrich",
+   "bonus": 10
+  },
+  {
+   "id": "enroll",
+   "bonus": 10
+  },
+  {
+   "id": "ensemble",
+   "bonus": 60
+  },
+  {
+   "id": "ensure",
+   "bonus": 10
+  },
+  {
+   "id": "enter",
+   "bonus": 0
+  },
+  {
+   "id": "entering",
+   "bonus": 60
+  },
+  {
+   "id": "entire",
+   "bonus": 10
+  },
+  {
+   "id": "entirely",
+   "bonus": 60
+  },
+  {
+   "id": "entity",
+   "bonus": 10
+  },
+  {
+   "id": "entrance",
+   "bonus": 60
+  },
+  {
+   "id": "entry",
+   "bonus": 0
+  },
+  {
+   "id": "environ",
+   "bonus": 30
+  },
+  {
+   "id": "epic",
+   "bonus": 0
+  },
+  {
+   "id": "epilogue",
+   "bonus": 60
+  },
+  {
+   "id": "episode",
+   "bonus": 30
+  },
+  {
+   "id": "epoch",
+   "bonus": 0
+  },
+  {
+   "id": "equal",
+   "bonus": 0
+  },
+  {
+   "id": "equality",
+   "bonus": 60
+  },
+  {
+   "id": "equally",
+   "bonus": 30
+  },
+  {
+   "id": "equip",
+   "bonus": 0
+  },
+  {
+   "id": "equity",
+   "bonus": 10
+  },
+  {
+   "id": "era",
+   "bonus": 0
+  },
+  {
+   "id": "erase",
+   "bonus": 0
+  },
+  {
+   "id": "erased",
+   "bonus": 10
+  },
+  {
+   "id": "ere",
+   "bonus": 0
+  },
+  {
+   "id": "err",
+   "bonus": 0
+  },
+  {
+   "id": "error",
+   "bonus": 0
+  },
+  {
+   "id": "escape",
+   "bonus": 10
+  },
+  {
+   "id": "estimate",
+   "bonus": 60
+  },
+  {
+   "id": "evaluate",
+   "bonus": 60
+  },
+  {
+   "id": "eve",
+   "bonus": 0
+  },
+  {
+   "id": "even",
+   "bonus": 0
+  },
+  {
+   "id": "evening",
+   "bonus": 30
+  },
+  {
+   "id": "event",
+   "bonus": 0
+  },
+  {
+   "id": "ever",
+   "bonus": 0
+  },
+  {
+   "id": "every",
+   "bonus": 0
+  },
+  {
+   "id": "everyone",
+   "bonus": 60
+  },
+  {
+   "id": "eviction",
+   "bonus": 60
+  },
+  {
+   "id": "evidence",
+   "bonus": 60
+  },
+  {
+   "id": "exact",
+   "bonus": 0
+  },
+  {
+   "id": "exactly",
+   "bonus": 30
+  },
+  {
+   "id": "example",
+   "bonus": 30
+  },
+  {
+   "id": "exceed",
+   "bonus": 10
+  },
+  {
+   "id": "except",
+   "bonus": 10
+  },
+  {
+   "id": "excerpt",
+   "bonus": 30
+  },
+  {
+   "id": "excess",
+   "bonus": 10
+  },
+  {
+   "id": "exchange",
+   "bonus": 60
+  },
+  {
+   "id": "excited",
+   "bonus": 30
+  },
+  {
+   "id": "exciting",
+   "bonus": 60
+  },
+  {
+   "id": "exclude",
+   "bonus": 30
+  },
+  {
+   "id": "execute",
+   "bonus": 30
+  },
+  {
+   "id": "executed",
+   "bonus": 60
+  },
+  {
+   "id": "executor",
+   "bonus": 60
+  },
+  {
+   "id": "exemplar",
+   "bonus": 60
+  },
+  {
+   "id": "exempt",
+   "bonus": 10
+  },
+  {
+   "id": "exercise",
+   "bonus": 60
+  },
+  {
+   "id": "exhaust",
+   "bonus": 30
+  },
+  {
+   "id": "exist",
+   "bonus": 0
+  },
+  {
+   "id": "exit",
+   "bonus": 0
+  },
+  {
+   "id": "expand",
+   "bonus": 10
+  },
+  {
+   "id": "expanded",
+   "bonus": 60
+  },
+  {
+   "id": "expander",
+   "bonus": 60
+  },
+  {
+   "id": "expect",
+   "bonus": 10
+  },
+  {
+   "id": "expert",
+   "bonus": 10
+  },
+  {
+   "id": "expire",
+   "bonus": 10
+  },
+  {
+   "id": "expiring",
+   "bonus": 60
+  },
+  {
+   "id": "expiry",
+   "bonus": 10
+  },
+  {
+   "id": "explain",
+   "bonus": 30
+  },
+  {
+   "id": "explicit",
+   "bonus": 60
+  },
+  {
+   "id": "explore",
+   "bonus": 30
+  },
+  {
+   "id": "explorer",
+   "bonus": 60
+  },
+  {
+   "id": "exponent",
+   "bonus": 60
+  },
+  {
+   "id": "export",
+   "bonus": 10
+  },
+  {
+   "id": "expose",
+   "bonus": 10
+  },
+  {
+   "id": "exposed",
+   "bonus": 30
+  },
+  {
+   "id": "exposure",
+   "bonus": 60
+  },
+  {
+   "id": "express",
+   "bonus": 30
+  },
+  {
+   "id": "extend",
+   "bonus": 10
+  },
+  {
+   "id": "extended",
+   "bonus": 60
+  },
+  {
+   "id": "extent",
+   "bonus": 10
+  },
+  {
+   "id": "exterior",
+   "bonus": 60
+  },
+  {
+   "id": "external",
+   "bonus": 60
+  },
+  {
+   "id": "externe",
+   "bonus": 30
+  },
+  {
+   "id": "extra",
+   "bonus": 0
+  },
+  {
+   "id": "extract",
+   "bonus": 30
+  },
+  {
+   "id": "eye",
+   "bonus": 0
+  },
+  {
+   "id": "fable",
+   "bonus": 0
+  },
+  {
+   "id": "face",
+   "bonus": 0
+  },
+  {
+   "id": "facing",
+   "bonus": 10
+  },
+  {
+   "id": "fact",
+   "bonus": 0
+  },
+  {
+   "id": "factor",
+   "bonus": 10
+  },
+  {
+   "id": "factory",
+   "bonus": 30
+  },
+  {
+   "id": "fade",
+   "bonus": 0
+  },
+  {
+   "id": "fail",
+   "bonus": 0
+  },
+  {
+   "id": "failing",
+   "bonus": 30
+  },
+  {
+   "id": "failure",
+   "bonus": 30
+  },
+  {
+   "id": "fair",
+   "bonus": 0
+  },
+  {
+   "id": "fake",
+   "bonus": 0
+  },
+  {
+   "id": "fall",
+   "bonus": 0
+  },
+  {
+   "id": "fallback",
+   "bonus": 60
+  },
+  {
+   "id": "falling",
+   "bonus": 30
+  },
+  {
+   "id": "false",
+   "bonus": 0
+  },
+  {
+   "id": "family",
+   "bonus": 10
+  },
+  {
+   "id": "fan",
+   "bonus": 0
+  },
+  {
+   "id": "fancy",
+   "bonus": 0
+  },
+  {
+   "id": "fantasy",
+   "bonus": 30
+  },
+  {
+   "id": "far",
+   "bonus": 0
+  },
+  {
+   "id": "fare",
+   "bonus": 0
+  },
+  {
+   "id": "farm",
+   "bonus": 0
+  },
+  {
+   "id": "fashion",
+   "bonus": 30
+  },
+  {
+   "id": "fast",
+   "bonus": 0
+  },
+  {
+   "id": "faster",
+   "bonus": 10
+  },
+  {
+   "id": "fatal",
+   "bonus": 0
+  },
+  {
+   "id": "father",
+   "bonus": 10
+  },
+  {
+   "id": "fathom",
+   "bonus": 10
+  },
+  {
+   "id": "fault",
+   "bonus": 0
+  },
+  {
+   "id": "favor",
+   "bonus": 0
+  },
+  {
+   "id": "favorite",
+   "bonus": 60
+  },
+  {
+   "id": "fear",
+   "bonus": 0
+  },
+  {
+   "id": "feast",
+   "bonus": 0
+  },
+  {
+   "id": "feat",
+   "bonus": 0
+  },
+  {
+   "id": "feature",
+   "bonus": 30
+  },
+  {
+   "id": "featured",
+   "bonus": 60
+  },
+  {
+   "id": "fed",
+   "bonus": 0
+  },
+  {
+   "id": "feed",
+   "bonus": 0
+  },
+  {
+   "id": "feedback",
+   "bonus": 60
+  },
+  {
+   "id": "feeding",
+   "bonus": 30
+  },
+  {
+   "id": "feel",
+   "bonus": 0
+  },
+  {
+   "id": "feeling",
+   "bonus": 30
+  },
+  {
+   "id": "fell",
+   "bonus": 0
+  },
+  {
+   "id": "fellow",
+   "bonus": 10
+  },
+  {
+   "id": "felt",
+   "bonus": 0
+  },
+  {
+   "id": "fen",
+   "bonus": 0
+  },
+  {
+   "id": "fern",
+   "bonus": 0
+  },
+  {
+   "id": "fest",
+   "bonus": 0
+  },
+  {
+   "id": "fetch",
+   "bonus": 0
+  },
+  {
+   "id": "fetched",
+   "bonus": 30
+  },
+  {
+   "id": "fetching",
+   "bonus": 60
+  },
+  {
+   "id": "fever",
+   "bonus": 0
+  },
+  {
+   "id": "few",
+   "bonus": 0
+  },
+  {
+   "id": "fico",
+   "bonus": 0
+  },
+  {
+   "id": "fidelity",
+   "bonus": 60
+  },
+  {
+   "id": "field",
+   "bonus": 0
+  },
+  {
+   "id": "fierce",
+   "bonus": 10
+  },
+  {
+   "id": "fifth",
+   "bonus": 0
+  },
+  {
+   "id": "fig",
+   "bonus": 0
+  },
+  {
+   "id": "fight",
+   "bonus": 0
+  },
+  {
+   "id": "figure",
+   "bonus": 10
+  },
+  {
+   "id": "figured",
+   "bonus": 30
+  },
+  {
+   "id": "file",
+   "bonus": 0
+  },
+  {
+   "id": "filing",
+   "bonus": 10
+  },
+  {
+   "id": "fill",
+   "bonus": 0
+  },
+  {
+   "id": "filled",
+   "bonus": 10
+  },
+  {
+   "id": "filler",
+   "bonus": 10
+  },
+  {
+   "id": "filling",
+   "bonus": 30
+  },
+  {
+   "id": "filter",
+   "bonus": 10
+  },
+  {
+   "id": "fin",
+   "bonus": 0
+  },
+  {
+   "id": "final",
+   "bonus": 0
+  },
+  {
+   "id": "finale",
+   "bonus": 10
+  },
+  {
+   "id": "finalize",
+   "bonus": 60
+  },
+  {
+   "id": "finally",
+   "bonus": 30
+  },
+  {
+   "id": "finance",
+   "bonus": 30
+  },
+  {
+   "id": "finch",
+   "bonus": 0
+  },
+  {
+   "id": "find",
+   "bonus": 0
+  },
+  {
+   "id": "finder",
+   "bonus": 10
+  },
+  {
+   "id": "finding",
+   "bonus": 30
+  },
+  {
+   "id": "fine",
+   "bonus": 0
+  },
+  {
+   "id": "finish",
+   "bonus": 10
+  },
+  {
+   "id": "finished",
+   "bonus": 60
+  },
+  {
+   "id": "finite",
+   "bonus": 10
+  },
+  {
+   "id": "fire",
+   "bonus": 0
+  },
+  {
+   "id": "fired",
+   "bonus": 0
+  },
+  {
+   "id": "firing",
+   "bonus": 10
+  },
+  {
+   "id": "firm",
+   "bonus": 0
+  },
+  {
+   "id": "first",
+   "bonus": 0
+  },
+  {
+   "id": "fish",
+   "bonus": 0
+  },
+  {
+   "id": "fishing",
+   "bonus": 30
+  },
+  {
+   "id": "fit",
+   "bonus": 0
+  },
+  {
+   "id": "fitness",
+   "bonus": 30
+  },
+  {
+   "id": "fitting",
+   "bonus": 30
+  },
+  {
+   "id": "five",
+   "bonus": 0
+  },
+  {
+   "id": "fix",
+   "bonus": 0
+  },
+  {
+   "id": "fixed",
+   "bonus": 0
+  },
+  {
+   "id": "fixing",
+   "bonus": 10
+  },
+  {
+   "id": "flag",
+   "bonus": 0
+  },
+  {
+   "id": "flaky",
+   "bonus": 0
+  },
+  {
+   "id": "flame",
+   "bonus": 0
+  },
+  {
+   "id": "flap",
+   "bonus": 0
+  },
+  {
+   "id": "flash",
+   "bonus": 0
+  },
+  {
+   "id": "flat",
+   "bonus": 0
+  },
+  {
+   "id": "flaw",
+   "bonus": 0
+  },
+  {
+   "id": "fled",
+   "bonus": 0
+  },
+  {
+   "id": "flee",
+   "bonus": 0
+  },
+  {
+   "id": "fleet",
+   "bonus": 0
+  },
+  {
+   "id": "flexible",
+   "bonus": 60
+  },
+  {
+   "id": "flexion",
+   "bonus": 30
+  },
+  {
+   "id": "flicker",
+   "bonus": 30
+  },
+  {
+   "id": "flight",
+   "bonus": 10
+  },
+  {
+   "id": "flip",
+   "bonus": 0
+  },
+  {
+   "id": "float",
+   "bonus": 0
+  },
+  {
+   "id": "floating",
+   "bonus": 60
+  },
+  {
+   "id": "flood",
+   "bonus": 0
+  },
+  {
+   "id": "flooded",
+   "bonus": 30
+  },
+  {
+   "id": "floor",
+   "bonus": 0
+  },
+  {
+   "id": "flow",
+   "bonus": 0
+  },
+  {
+   "id": "flower",
+   "bonus": 10
+  },
+  {
+   "id": "flush",
+   "bonus": 0
+  },
+  {
+   "id": "flute",
+   "bonus": 0
+  },
+  {
+   "id": "flux",
+   "bonus": 0
+  },
+  {
+   "id": "fly",
+   "bonus": 0
+  },
+  {
+   "id": "flying",
+   "bonus": 10
+  },
+  {
+   "id": "focus",
+   "bonus": 0
+  },
+  {
+   "id": "fog",
+   "bonus": 0
+  },
+  {
+   "id": "fold",
+   "bonus": 0
+  },
+  {
+   "id": "folded",
+   "bonus": 10
+  },
+  {
+   "id": "folder",
+   "bonus": 10
+  },
+  {
+   "id": "folding",
+   "bonus": 30
+  },
+  {
+   "id": "follow",
+   "bonus": 10
+  },
+  {
+   "id": "follower",
+   "bonus": 60
+  },
+  {
+   "id": "font",
+   "bonus": 0
+  },
+  {
+   "id": "foo",
+   "bonus": 0
+  },
+  {
+   "id": "food",
+   "bonus": 0
+  },
+  {
+   "id": "foot",
+   "bonus": 0
+  },
+  {
+   "id": "footage",
+   "bonus": 30
+  },
+  {
+   "id": "footer",
+   "bonus": 10
+  },
+  {
+   "id": "footnote",
+   "bonus": 60
+  },
+  {
+   "id": "for",
+   "bonus": 0
+  },
+  {
+   "id": "forage",
+   "bonus": 10
+  },
+  {
+   "id": "force",
+   "bonus": 0
+  },
+  {
+   "id": "forced",
+   "bonus": 10
+  },
+  {
+   "id": "forcing",
+   "bonus": 30
+  },
+  {
+   "id": "fore",
+   "bonus": 0
+  },
+  {
+   "id": "foreign",
+   "bonus": 30
+  },
+  {
+   "id": "forest",
+   "bonus": 10
+  },
+  {
+   "id": "forever",
+   "bonus": 30
+  },
+  {
+   "id": "forge",
+   "bonus": 0
+  },
+  {
+   "id": "forget",
+   "bonus": 10
+  },
+  {
+   "id": "forgot",
+   "bonus": 10
+  },
+  {
+   "id": "fork",
+   "bonus": 0
+  },
+  {
+   "id": "forked",
+   "bonus": 10
+  },
+  {
+   "id": "form",
+   "bonus": 0
+  },
+  {
+   "id": "formal",
+   "bonus": 10
+  },
+  {
+   "id": "formally",
+   "bonus": 60
+  },
+  {
+   "id": "format",
+   "bonus": 10
+  },
+  {
+   "id": "forme",
+   "bonus": 0
+  },
+  {
+   "id": "formed",
+   "bonus": 10
+  },
+  {
+   "id": "former",
+   "bonus": 10
+  },
+  {
+   "id": "formerly",
+   "bonus": 60
+  },
+  {
+   "id": "formula",
+   "bonus": 30
+  },
+  {
+   "id": "forth",
+   "bonus": 0
+  },
+  {
+   "id": "forty",
+   "bonus": 0
+  },
+  {
+   "id": "forum",
+   "bonus": 0
+  },
+  {
+   "id": "forward",
+   "bonus": 30
+  },
+  {
+   "id": "forwards",
+   "bonus": 60
+  },
+  {
+   "id": "found",
+   "bonus": 0
+  },
+  {
+   "id": "founder",
+   "bonus": 30
+  },
+  {
+   "id": "founding",
+   "bonus": 60
+  },
+  {
+   "id": "fountain",
+   "bonus": 60
+  },
+  {
+   "id": "four",
+   "bonus": 0
+  },
+  {
+   "id": "fourth",
+   "bonus": 10
+  },
+  {
+   "id": "fox",
+   "bonus": 0
+  },
+  {
+   "id": "fraction",
+   "bonus": 60
+  },
+  {
+   "id": "fragile",
+   "bonus": 30
+  },
+  {
+   "id": "fragment",
+   "bonus": 60
+  },
+  {
+   "id": "frame",
+   "bonus": 0
+  },
+  {
+   "id": "framed",
+   "bonus": 10
+  },
+  {
+   "id": "framing",
+   "bonus": 30
+  },
+  {
+   "id": "free",
+   "bonus": 0
+  },
+  {
+   "id": "freely",
+   "bonus": 10
+  },
+  {
+   "id": "freeze",
+   "bonus": 10
+  },
+  {
+   "id": "freezing",
+   "bonus": 60
+  },
+  {
+   "id": "frequent",
+   "bonus": 60
+  },
+  {
+   "id": "fresh",
+   "bonus": 0
+  },
+  {
+   "id": "freshly",
+   "bonus": 30
+  },
+  {
+   "id": "friction",
+   "bonus": 60
+  },
+  {
+   "id": "friend",
+   "bonus": 10
+  },
+  {
+   "id": "friendly",
+   "bonus": 60
+  },
+  {
+   "id": "frog",
+   "bonus": 0
+  },
+  {
+   "id": "from",
+   "bonus": 0
+  },
+  {
+   "id": "front",
+   "bonus": 0
+  },
+  {
+   "id": "frontier",
+   "bonus": 60
+  },
+  {
+   "id": "frost",
+   "bonus": 0
+  },
+  {
+   "id": "froze",
+   "bonus": 0
+  },
+  {
+   "id": "frozen",
+   "bonus": 10
+  },
+  {
+   "id": "fruit",
+   "bonus": 0
+  },
+  {
+   "id": "fry",
+   "bonus": 0
+  },
+  {
+   "id": "full",
+   "bonus": 0
+  },
+  {
+   "id": "fully",
+   "bonus": 0
+  },
+  {
+   "id": "fun",
+   "bonus": 0
+  },
+  {
+   "id": "function",
+   "bonus": 60
+  },
+  {
+   "id": "fund",
+   "bonus": 0
+  },
+  {
+   "id": "funded",
+   "bonus": 10
+  },
+  {
+   "id": "funnel",
+   "bonus": 10
+  },
+  {
+   "id": "funny",
+   "bonus": 0
+  },
+  {
+   "id": "further",
+   "bonus": 30
+  },
+  {
+   "id": "fuse",
+   "bonus": 0
+  },
+  {
+   "id": "fused",
+   "bonus": 0
+  },
+  {
+   "id": "fusion",
+   "bonus": 10
+  },
+  {
+   "id": "future",
+   "bonus": 10
+  },
+  {
+   "id": "fuzzy",
+   "bonus": 0
+  },
+  {
+   "id": "gain",
+   "bonus": 0
+  },
+  {
+   "id": "gains",
+   "bonus": 0
+  },
+  {
+   "id": "gale",
+   "bonus": 0
+  },
+  {
+   "id": "game",
+   "bonus": 0
+  },
+  {
+   "id": "gap",
+   "bonus": 0
+  },
+  {
+   "id": "garbage",
+   "bonus": 30
+  },
+  {
+   "id": "garden",
+   "bonus": 10
+  },
+  {
+   "id": "gardener",
+   "bonus": 60
+  },
+  {
+   "id": "gate",
+   "bonus": 0
+  },
+  {
+   "id": "gated",
+   "bonus": 0
+  },
+  {
+   "id": "gather",
+   "bonus": 10
+  },
+  {
+   "id": "gating",
+   "bonus": 10
+  },
+  {
+   "id": "gauge",
+   "bonus": 0
+  },
+  {
+   "id": "gave",
+   "bonus": 0
+  },
+  {
+   "id": "gear",
+   "bonus": 0
+  },
+  {
+   "id": "gem",
+   "bonus": 0
+  },
+  {
+   "id": "gen",
+   "bonus": 0
+  },
+  {
+   "id": "gender",
+   "bonus": 10
+  },
+  {
+   "id": "genera",
+   "bonus": 10
+  },
+  {
+   "id": "general",
+   "bonus": 30
+  },
+  {
+   "id": "generate",
+   "bonus": 60
+  },
+  {
+   "id": "generic",
+   "bonus": 30
+  },
+  {
+   "id": "genre",
+   "bonus": 0
+  },
+  {
+   "id": "gentle",
+   "bonus": 10
+  },
+  {
+   "id": "genuine",
+   "bonus": 30
+  },
+  {
+   "id": "geometry",
+   "bonus": 60
+  },
+  {
+   "id": "ger",
+   "bonus": 0
+  },
+  {
+   "id": "gesture",
+   "bonus": 30
+  },
+  {
+   "id": "get",
+   "bonus": 0
+  },
+  {
+   "id": "getting",
+   "bonus": 30
+  },
+  {
+   "id": "ghost",
+   "bonus": 0
+  },
+  {
+   "id": "giant",
+   "bonus": 0
+  },
+  {
+   "id": "gif",
+   "bonus": 0
+  },
+  {
+   "id": "gift",
+   "bonus": 0
+  },
+  {
+   "id": "gig",
+   "bonus": 0
+  },
+  {
+   "id": "girl",
+   "bonus": 0
+  },
+  {
+   "id": "gist",
+   "bonus": 0
+  },
+  {
+   "id": "git",
+   "bonus": 0
+  },
+  {
+   "id": "give",
+   "bonus": 0
+  },
+  {
+   "id": "given",
+   "bonus": 0
+  },
+  {
+   "id": "giving",
+   "bonus": 10
+  },
+  {
+   "id": "glade",
+   "bonus": 0
+  },
+  {
+   "id": "glance",
+   "bonus": 10
+  },
+  {
+   "id": "glass",
+   "bonus": 0
+  },
+  {
+   "id": "gleam",
+   "bonus": 0
+  },
+  {
+   "id": "glen",
+   "bonus": 0
+  },
+  {
+   "id": "glider",
+   "bonus": 10
+  },
+  {
+   "id": "gloaming",
+   "bonus": 60
+  },
+  {
+   "id": "global",
+   "bonus": 10
+  },
+  {
+   "id": "globally",
+   "bonus": 60
+  },
+  {
+   "id": "gloom",
+   "bonus": 0
+  },
+  {
+   "id": "glossary",
+   "bonus": 60
+  },
+  {
+   "id": "glove",
+   "bonus": 0
+  },
+  {
+   "id": "glow",
+   "bonus": 0
+  },
+  {
+   "id": "glowing",
+   "bonus": 30
+  },
+  {
+   "id": "glyph",
+   "bonus": 0
+  },
+  {
+   "id": "gnu",
+   "bonus": 0
+  },
+  {
+   "id": "goal",
+   "bonus": 0
+  },
+  {
+   "id": "goat",
+   "bonus": 0
+  },
+  {
+   "id": "god",
+   "bonus": 0
+  },
+  {
+   "id": "goes",
+   "bonus": 0
+  },
+  {
+   "id": "going",
+   "bonus": 0
+  },
+  {
+   "id": "gold",
+   "bonus": 0
+  },
+  {
+   "id": "golden",
+   "bonus": 10
+  },
+  {
+   "id": "gone",
+   "bonus": 0
+  },
+  {
+   "id": "good",
+   "bonus": 0
+  },
+  {
+   "id": "goods",
+   "bonus": 0
+  },
+  {
+   "id": "goon",
+   "bonus": 0
+  },
+  {
+   "id": "goose",
+   "bonus": 0
+  },
+  {
+   "id": "gorged",
+   "bonus": 10
+  },
+  {
+   "id": "got",
+   "bonus": 0
+  },
+  {
+   "id": "gown",
+   "bonus": 0
+  },
+  {
+   "id": "grab",
+   "bonus": 0
+  },
+  {
+   "id": "grace",
+   "bonus": 0
+  },
+  {
+   "id": "grade",
+   "bonus": 0
+  },
+  {
+   "id": "graded",
+   "bonus": 10
+  },
+  {
+   "id": "gradient",
+   "bonus": 60
+  },
+  {
+   "id": "grading",
+   "bonus": 30
+  },
+  {
+   "id": "graduate",
+   "bonus": 60
+  },
+  {
+   "id": "grained",
+   "bonus": 30
+  },
+  {
+   "id": "grammar",
+   "bonus": 30
+  },
+  {
+   "id": "grand",
+   "bonus": 0
+  },
+  {
+   "id": "grant",
+   "bonus": 0
+  },
+  {
+   "id": "grape",
+   "bonus": 0
+  },
+  {
+   "id": "graph",
+   "bonus": 0
+  },
+  {
+   "id": "graphics",
+   "bonus": 60
+  },
+  {
+   "id": "grass",
+   "bonus": 0
+  },
+  {
+   "id": "grateful",
+   "bonus": 60
+  },
+  {
+   "id": "gravity",
+   "bonus": 30
+  },
+  {
+   "id": "gray",
+   "bonus": 0
+  },
+  {
+   "id": "graze",
+   "bonus": 0
+  },
+  {
+   "id": "great",
+   "bonus": 0
+  },
+  {
+   "id": "greater",
+   "bonus": 30
+  },
+  {
+   "id": "green",
+   "bonus": 0
+  },
+  {
+   "id": "greeting",
+   "bonus": 60
+  },
+  {
+   "id": "grew",
+   "bonus": 0
+  },
+  {
+   "id": "grey",
+   "bonus": 0
+  },
+  {
+   "id": "grid",
+   "bonus": 0
+  },
+  {
+   "id": "grief",
+   "bonus": 0
+  },
+  {
+   "id": "grind",
+   "bonus": 0
+  },
+  {
+   "id": "gris",
+   "bonus": 0
+  },
+  {
+   "id": "grocery",
+   "bonus": 30
+  },
+  {
+   "id": "ground",
+   "bonus": 10
+  },
+  {
+   "id": "grounded",
+   "bonus": 60
+  },
+  {
+   "id": "grounds",
+   "bonus": 30
+  },
+  {
+   "id": "group",
+   "bonus": 0
+  },
+  {
+   "id": "grouped",
+   "bonus": 30
+  },
+  {
+   "id": "grouping",
+   "bonus": 60
+  },
+  {
+   "id": "grove",
+   "bonus": 0
+  },
+  {
+   "id": "grow",
+   "bonus": 0
+  },
+  {
+   "id": "growable",
+   "bonus": 60
+  },
+  {
+   "id": "growing",
+   "bonus": 30
+  },
+  {
+   "id": "grown",
+   "bonus": 0
+  },
+  {
+   "id": "growth",
+   "bonus": 10
+  },
+  {
+   "id": "guard",
+   "bonus": 0
+  },
+  {
+   "id": "guarded",
+   "bonus": 30
+  },
+  {
+   "id": "guess",
+   "bonus": 0
+  },
+  {
+   "id": "guessing",
+   "bonus": 60
+  },
+  {
+   "id": "guidage",
+   "bonus": 30
+  },
+  {
+   "id": "guidance",
+   "bonus": 60
+  },
+  {
+   "id": "guide",
+   "bonus": 0
+  },
+  {
+   "id": "guider",
+   "bonus": 10
+  },
+  {
+   "id": "guild",
+   "bonus": 0
+  },
+  {
+   "id": "guilt",
+   "bonus": 0
+  },
+  {
+   "id": "gull",
+   "bonus": 0
+  },
+  {
+   "id": "gun",
+   "bonus": 0
+  },
+  {
+   "id": "hackney",
+   "bonus": 30
+  },
+  {
+   "id": "had",
+   "bonus": 0
+  },
+  {
+   "id": "hail",
+   "bonus": 0
+  },
+  {
+   "id": "half",
+   "bonus": 0
+  },
+  {
+   "id": "hall",
+   "bonus": 0
+  },
+  {
+   "id": "halt",
+   "bonus": 0
+  },
+  {
+   "id": "halves",
+   "bonus": 10
+  },
+  {
+   "id": "hammer",
+   "bonus": 10
+  },
+  {
+   "id": "hand",
+   "bonus": 0
+  },
+  {
+   "id": "handed",
+   "bonus": 10
+  },
+  {
+   "id": "handful",
+   "bonus": 30
+  },
+  {
+   "id": "handle",
+   "bonus": 10
+  },
+  {
+   "id": "handled",
+   "bonus": 30
+  },
+  {
+   "id": "handler",
+   "bonus": 30
+  },
+  {
+   "id": "handling",
+   "bonus": 60
+  },
+  {
+   "id": "handy",
+   "bonus": 0
+  },
+  {
+   "id": "happen",
+   "bonus": 10
+  },
+  {
+   "id": "happy",
+   "bonus": 0
+  },
+  {
+   "id": "haptic",
+   "bonus": 10
+  },
+  {
+   "id": "harbor",
+   "bonus": 10
+  },
+  {
+   "id": "hard",
+   "bonus": 0
+  },
+  {
+   "id": "harder",
+   "bonus": 10
+  },
+  {
+   "id": "hardware",
+   "bonus": 60
+  },
+  {
+   "id": "hare",
+   "bonus": 0
+  },
+  {
+   "id": "harmless",
+   "bonus": 60
+  },
+  {
+   "id": "harness",
+   "bonus": 30
+  },
+  {
+   "id": "harp",
+   "bonus": 0
+  },
+  {
+   "id": "harpoon",
+   "bonus": 30
+  },
+  {
+   "id": "harvest",
+   "bonus": 30
+  },
+  {
+   "id": "hash",
+   "bonus": 0
+  },
+  {
+   "id": "hasta",
+   "bonus": 0
+  },
+  {
+   "id": "hat",
+   "bonus": 0
+  },
+  {
+   "id": "hatch",
+   "bonus": 0
+  },
+  {
+   "id": "hate",
+   "bonus": 0
+  },
+  {
+   "id": "hauler",
+   "bonus": 10
+  },
+  {
+   "id": "hauteur",
+   "bonus": 30
+  },
+  {
+   "id": "have",
+   "bonus": 0
+  },
+  {
+   "id": "haven",
+   "bonus": 0
+  },
+  {
+   "id": "hawk",
+   "bonus": 0
+  },
+  {
+   "id": "hay",
+   "bonus": 0
+  },
+  {
+   "id": "hazard",
+   "bonus": 10
+  },
+  {
+   "id": "head",
+   "bonus": 0
+  },
+  {
+   "id": "header",
+   "bonus": 10
+  },
+  {
+   "id": "headful",
+   "bonus": 30
+  },
+  {
+   "id": "heading",
+   "bonus": 30
+  },
+  {
+   "id": "headless",
+   "bonus": 60
+  },
+  {
+   "id": "headline",
+   "bonus": 60
+  },
+  {
+   "id": "headroom",
+   "bonus": 60
+  },
+  {
+   "id": "heal",
+   "bonus": 0
+  },
+  {
+   "id": "healing",
+   "bonus": 30
+  },
+  {
+   "id": "health",
+   "bonus": 10
+  },
+  {
+   "id": "healthy",
+   "bonus": 30
+  },
+  {
+   "id": "heap",
+   "bonus": 0
+  },
+  {
+   "id": "hear",
+   "bonus": 0
+  },
+  {
+   "id": "hearing",
+   "bonus": 30
+  },
+  {
+   "id": "heart",
+   "bonus": 0
+  },
+  {
+   "id": "hearts",
+   "bonus": 10
+  },
+  {
+   "id": "heat",
+   "bonus": 0
+  },
+  {
+   "id": "heavily",
+   "bonus": 30
+  },
+  {
+   "id": "heavy",
+   "bonus": 0
+  },
+  {
+   "id": "hedge",
+   "bonus": 0
+  },
+  {
+   "id": "height",
+   "bonus": 10
+  },
+  {
+   "id": "heir",
+   "bonus": 0
+  },
+  {
+   "id": "hell",
+   "bonus": 0
+  },
+  {
+   "id": "hello",
+   "bonus": 0
+  },
+  {
+   "id": "helm",
+   "bonus": 0
+  },
+  {
+   "id": "help",
+   "bonus": 0
+  },
+  {
+   "id": "helper",
+   "bonus": 10
+  },
+  {
+   "id": "helpful",
+   "bonus": 30
+  },
+  {
+   "id": "helping",
+   "bonus": 30
+  },
+  {
+   "id": "hem",
+   "bonus": 0
+  },
+  {
+   "id": "hen",
+   "bonus": 0
+  },
+  {
+   "id": "hence",
+   "bonus": 0
+  },
+  {
+   "id": "her",
+   "bonus": 0
+  },
+  {
+   "id": "herb",
+   "bonus": 0
+  },
+  {
+   "id": "here",
+   "bonus": 0
+  },
+  {
+   "id": "hereby",
+   "bonus": 10
+  },
+  {
+   "id": "hermit",
+   "bonus": 10
+  },
+  {
+   "id": "hero",
+   "bonus": 0
+  },
+  {
+   "id": "hex",
+   "bonus": 0
+  },
+  {
+   "id": "hey",
+   "bonus": 0
+  },
+  {
+   "id": "hiccup",
+   "bonus": 10
+  },
+  {
+   "id": "hid",
+   "bonus": 0
+  },
+  {
+   "id": "hidden",
+   "bonus": 10
+  },
+  {
+   "id": "hide",
+   "bonus": 0
+  },
+  {
+   "id": "high",
+   "bonus": 0
+  },
+  {
+   "id": "higher",
+   "bonus": 10
+  },
+  {
+   "id": "highest",
+   "bonus": 30
+  },
+  {
+   "id": "highly",
+   "bonus": 10
+  },
+  {
+   "id": "hill",
+   "bonus": 0
+  },
+  {
+   "id": "him",
+   "bonus": 0
+  },
+  {
+   "id": "himself",
+   "bonus": 30
+  },
+  {
+   "id": "hint",
+   "bonus": 0
+  },
+  {
+   "id": "hire",
+   "bonus": 0
+  },
+  {
+   "id": "hired",
+   "bonus": 0
+  },
+  {
+   "id": "his",
+   "bonus": 0
+  },
+  {
+   "id": "history",
+   "bonus": 30
+  },
+  {
+   "id": "hit",
+   "bonus": 0
+  },
+  {
+   "id": "hobby",
+   "bonus": 0
+  },
+  {
+   "id": "hold",
+   "bonus": 0
+  },
+  {
+   "id": "holder",
+   "bonus": 10
+  },
+  {
+   "id": "holding",
+   "bonus": 30
+  },
+  {
+   "id": "hole",
+   "bonus": 0
+  },
+  {
+   "id": "hollin",
+   "bonus": 10
+  },
+  {
+   "id": "hollow",
+   "bonus": 10
+  },
+  {
+   "id": "holy",
+   "bonus": 0
+  },
+  {
+   "id": "home",
+   "bonus": 0
+  },
+  {
+   "id": "homework",
+   "bonus": 60
+  },
+  {
+   "id": "honest",
+   "bonus": 10
+  },
+  {
+   "id": "honestly",
+   "bonus": 60
+  },
+  {
+   "id": "honesty",
+   "bonus": 30
+  },
+  {
+   "id": "honey",
+   "bonus": 0
+  },
+  {
+   "id": "honor",
+   "bonus": 0
+  },
+  {
+   "id": "hood",
+   "bonus": 0
+  },
+  {
+   "id": "hook",
+   "bonus": 0
+  },
+  {
+   "id": "hop",
+   "bonus": 0
+  },
+  {
+   "id": "hope",
+   "bonus": 0
+  },
+  {
+   "id": "horizon",
+   "bonus": 30
+  },
+  {
+   "id": "horn",
+   "bonus": 0
+  },
+  {
+   "id": "horse",
+   "bonus": 0
+  },
+  {
+   "id": "hospital",
+   "bonus": 60
+  },
+  {
+   "id": "host",
+   "bonus": 0
+  },
+  {
+   "id": "hosting",
+   "bonus": 30
+  },
+  {
+   "id": "hot",
+   "bonus": 0
+  },
+  {
+   "id": "hound",
+   "bonus": 0
+  },
+  {
+   "id": "hour",
+   "bonus": 0
+  },
+  {
+   "id": "hourly",
+   "bonus": 10
+  },
+  {
+   "id": "house",
+   "bonus": 0
+  },
+  {
+   "id": "hover",
+   "bonus": 0
+  },
+  {
+   "id": "how",
+   "bonus": 0
+  },
+  {
+   "id": "however",
+   "bonus": 30
+  },
+  {
+   "id": "hub",
+   "bonus": 0
+  },
+  {
+   "id": "huge",
+   "bonus": 0
+  },
+  {
+   "id": "hull",
+   "bonus": 0
+  },
+  {
+   "id": "human",
+   "bonus": 0
+  },
+  {
+   "id": "humble",
+   "bonus": 10
+  },
+  {
+   "id": "humor",
+   "bonus": 0
+  },
+  {
+   "id": "hung",
+   "bonus": 0
+  },
+  {
+   "id": "hunger",
+   "bonus": 10
+  },
+  {
+   "id": "hunt",
+   "bonus": 0
+  },
+  {
+   "id": "hurt",
+   "bonus": 0
+  },
+  {
+   "id": "hut",
+   "bonus": 0
+  },
+  {
+   "id": "hydrate",
+   "bonus": 30
+  },
+  {
+   "id": "hydrogen",
+   "bonus": 60
+  },
+  {
+   "id": "hygiene",
+   "bonus": 30
+  },
+  {
+   "id": "ice",
+   "bonus": 0
+  },
+  {
+   "id": "icebox",
+   "bonus": 10
+  },
+  {
+   "id": "icon",
+   "bonus": 0
+  },
+  {
+   "id": "idea",
+   "bonus": 0
+  },
+  {
+   "id": "ideal",
+   "bonus": 0
+  },
+  {
+   "id": "ideally",
+   "bonus": 30
+  },
+  {
+   "id": "identify",
+   "bonus": 60
+  },
+  {
+   "id": "identity",
+   "bonus": 60
+  },
+  {
+   "id": "ideogram",
+   "bonus": 60
+  },
+  {
+   "id": "idle",
+   "bonus": 0
+  },
+  {
+   "id": "ignore",
+   "bonus": 10
+  },
+  {
+   "id": "ilk",
+   "bonus": 0
+  },
+  {
+   "id": "illegal",
+   "bonus": 30
+  },
+  {
+   "id": "image",
+   "bonus": 0
+  },
+  {
+   "id": "imagine",
+   "bonus": 30
+  },
+  {
+   "id": "immune",
+   "bonus": 10
+  },
+  {
+   "id": "impact",
+   "bonus": 10
+  },
+  {
+   "id": "implicit",
+   "bonus": 60
+  },
+  {
+   "id": "imply",
+   "bonus": 0
+  },
+  {
+   "id": "import",
+   "bonus": 10
+  },
+  {
+   "id": "improper",
+   "bonus": 60
+  },
+  {
+   "id": "improve",
+   "bonus": 30
+  },
+  {
+   "id": "inactive",
+   "bonus": 60
+  },
+  {
+   "id": "inbound",
+   "bonus": 30
+  },
+  {
+   "id": "inch",
+   "bonus": 0
+  },
+  {
+   "id": "incident",
+   "bonus": 60
+  },
+  {
+   "id": "include",
+   "bonus": 30
+  },
+  {
+   "id": "included",
+   "bonus": 60
+  },
+  {
+   "id": "income",
+   "bonus": 10
+  },
+  {
+   "id": "incoming",
+   "bonus": 60
+  },
+  {
+   "id": "increase",
+   "bonus": 60
+  },
+  {
+   "id": "inde",
+   "bonus": 0
+  },
+  {
+   "id": "indent",
+   "bonus": 10
+  },
+  {
+   "id": "indented",
+   "bonus": 60
+  },
+  {
+   "id": "index",
+   "bonus": 0
+  },
+  {
+   "id": "indexed",
+   "bonus": 30
+  },
+  {
+   "id": "indexing",
+   "bonus": 60
+  },
+  {
+   "id": "indic",
+   "bonus": 0
+  },
+  {
+   "id": "indicate",
+   "bonus": 60
+  },
+  {
+   "id": "indices",
+   "bonus": 30
+  },
+  {
+   "id": "indigo",
+   "bonus": 10
+  },
+  {
+   "id": "indirect",
+   "bonus": 60
+  },
+  {
+   "id": "industry",
+   "bonus": 60
+  },
+  {
+   "id": "inert",
+   "bonus": 0
+  },
+  {
+   "id": "inexact",
+   "bonus": 30
+  },
+  {
+   "id": "infer",
+   "bonus": 0
+  },
+  {
+   "id": "infinite",
+   "bonus": 60
+  },
+  {
+   "id": "infinity",
+   "bonus": 60
+  },
+  {
+   "id": "inflect",
+   "bonus": 30
+  },
+  {
+   "id": "inflex",
+   "bonus": 10
+  },
+  {
+   "id": "inform",
+   "bonus": 10
+  },
+  {
+   "id": "informal",
+   "bonus": 60
+  },
+  {
+   "id": "ingest",
+   "bonus": 10
+  },
+  {
+   "id": "inherit",
+   "bonus": 30
+  },
+  {
+   "id": "initial",
+   "bonus": 30
+  },
+  {
+   "id": "inject",
+   "bonus": 10
+  },
+  {
+   "id": "ink",
+   "bonus": 0
+  },
+  {
+   "id": "inn",
+   "bonus": 0
+  },
+  {
+   "id": "inner",
+   "bonus": 0
+  },
+  {
+   "id": "input",
+   "bonus": 0
+  },
+  {
+   "id": "inquire",
+   "bonus": 30
+  },
+  {
+   "id": "insane",
+   "bonus": 10
+  },
+  {
+   "id": "insert",
+   "bonus": 10
+  },
+  {
+   "id": "inserted",
+   "bonus": 60
+  },
+  {
+   "id": "inside",
+   "bonus": 10
+  },
+  {
+   "id": "insight",
+   "bonus": 30
+  },
+  {
+   "id": "inspect",
+   "bonus": 30
+  },
+  {
+   "id": "inspired",
+   "bonus": 60
+  },
+  {
+   "id": "install",
+   "bonus": 30
+  },
+  {
+   "id": "instance",
+   "bonus": 60
+  },
+  {
+   "id": "instant",
+   "bonus": 30
+  },
+  {
+   "id": "instead",
+   "bonus": 30
+  },
+  {
+   "id": "instruct",
+   "bonus": 60
+  },
+  {
+   "id": "intact",
+   "bonus": 10
+  },
+  {
+   "id": "intake",
+   "bonus": 10
+  },
+  {
+   "id": "integer",
+   "bonus": 30
+  },
+  {
+   "id": "integral",
+   "bonus": 60
+  },
+  {
+   "id": "intended",
+   "bonus": 60
+  },
+  {
+   "id": "intent",
+   "bonus": 10
+  },
+  {
+   "id": "interact",
+   "bonus": 60
+  },
+  {
+   "id": "intercom",
+   "bonus": 60
+  },
+  {
+   "id": "interest",
+   "bonus": 60
+  },
+  {
+   "id": "interior",
+   "bonus": 60
+  },
+  {
+   "id": "intern",
+   "bonus": 10
+  },
+  {
+   "id": "internal",
+   "bonus": 60
+  },
+  {
+   "id": "interval",
+   "bonus": 60
+  },
+  {
+   "id": "into",
+   "bonus": 0
+  },
+  {
+   "id": "invalid",
+   "bonus": 30
+  },
+  {
+   "id": "inverse",
+   "bonus": 30
+  },
+  {
+   "id": "invert",
+   "bonus": 10
+  },
+  {
+   "id": "inverted",
+   "bonus": 60
+  },
+  {
+   "id": "investor",
+   "bonus": 60
+  },
+  {
+   "id": "invite",
+   "bonus": 10
+  },
+  {
+   "id": "invitee",
+   "bonus": 30
+  },
+  {
+   "id": "invoice",
+   "bonus": 30
+  },
+  {
+   "id": "invoke",
+   "bonus": 10
+  },
+  {
+   "id": "involved",
+   "bonus": 60
+  },
+  {
+   "id": "iron",
+   "bonus": 0
+  },
+  {
+   "id": "island",
+   "bonus": 10
+  },
+  {
+   "id": "isle",
+   "bonus": 0
+  },
+  {
+   "id": "ism",
+   "bonus": 0
+  },
+  {
+   "id": "iso",
+   "bonus": 0
+  },
+  {
+   "id": "isolated",
+   "bonus": 60
+  },
+  {
+   "id": "issue",
+   "bonus": 0
+  },
+  {
+   "id": "issuer",
+   "bonus": 10
+  },
+  {
+   "id": "ist",
+   "bonus": 0
+  },
+  {
+   "id": "item",
+   "bonus": 0
+  },
+  {
+   "id": "iter",
+   "bonus": 0
+  },
+  {
+   "id": "iterable",
+   "bonus": 60
+  },
+  {
+   "id": "iterate",
+   "bonus": 30
+  },
+  {
+   "id": "its",
+   "bonus": 0
+  },
+  {
+   "id": "itself",
+   "bonus": 10
+  },
+  {
+   "id": "ivory",
+   "bonus": 0
+  },
+  {
+   "id": "ivy",
+   "bonus": 0
+  },
+  {
+   "id": "jack",
+   "bonus": 0
+  },
+  {
+   "id": "jake",
+   "bonus": 0
+  },
+  {
+   "id": "jam",
+   "bonus": 0
+  },
+  {
+   "id": "jane",
+   "bonus": 0
+  },
+  {
+   "id": "jar",
+   "bonus": 0
+  },
+  {
+   "id": "jazz",
+   "bonus": 0
+  },
+  {
+   "id": "jeff",
+   "bonus": 0
+  },
+  {
+   "id": "jet",
+   "bonus": 0
+  },
+  {
+   "id": "jettison",
+   "bonus": 60
+  },
+  {
+   "id": "jewel",
+   "bonus": 0
+  },
+  {
+   "id": "jiffy",
+   "bonus": 0
+  },
+  {
+   "id": "jitter",
+   "bonus": 10
+  },
+  {
+   "id": "job",
+   "bonus": 0
+  },
+  {
+   "id": "joe",
+   "bonus": 0
+  },
+  {
+   "id": "join",
+   "bonus": 0
+  },
+  {
+   "id": "joining",
+   "bonus": 30
+  },
+  {
+   "id": "jolt",
+   "bonus": 0
+  },
+  {
+   "id": "josh",
+   "bonus": 0
+  },
+  {
+   "id": "journey",
+   "bonus": 30
+  },
+  {
+   "id": "joy",
+   "bonus": 0
+  },
+  {
+   "id": "judge",
+   "bonus": 0
+  },
+  {
+   "id": "judgment",
+   "bonus": 60
+  },
+  {
+   "id": "jug",
+   "bonus": 0
+  },
+  {
+   "id": "juice",
+   "bonus": 0
+  },
+  {
+   "id": "jump",
+   "bonus": 0
+  },
+  {
+   "id": "june",
+   "bonus": 0
+  },
+  {
+   "id": "junk",
+   "bonus": 0
+  },
+  {
+   "id": "junto",
+   "bonus": 0
+  },
+  {
+   "id": "just",
+   "bonus": 0
+  },
+  {
+   "id": "justify",
+   "bonus": 30
+  },
+  {
+   "id": "kale",
+   "bonus": 0
+  },
+  {
+   "id": "kan",
+   "bonus": 0
+  },
+  {
+   "id": "kat",
+   "bonus": 0
+  },
+  {
+   "id": "keel",
+   "bonus": 0
+  },
+  {
+   "id": "keep",
+   "bonus": 0
+  },
+  {
+   "id": "keeper",
+   "bonus": 10
+  },
+  {
+   "id": "keeping",
+   "bonus": 30
+  },
+  {
+   "id": "kelp",
+   "bonus": 0
+  },
+  {
+   "id": "ken",
+   "bonus": 0
+  },
+  {
+   "id": "kept",
+   "bonus": 0
+  },
+  {
+   "id": "kernel",
+   "bonus": 10
+  },
+  {
+   "id": "kettle",
+   "bonus": 10
+  },
+  {
+   "id": "key",
+   "bonus": 0
+  },
+  {
+   "id": "keyboard",
+   "bonus": 60
+  },
+  {
+   "id": "keyed",
+   "bonus": 0
+  },
+  {
+   "id": "keystone",
+   "bonus": 60
+  },
+  {
+   "id": "kick",
+   "bonus": 0
+  },
+  {
+   "id": "kickoff",
+   "bonus": 30
+  },
+  {
+   "id": "kill",
+   "bonus": 0
+  },
+  {
+   "id": "killing",
+   "bonus": 30
+  },
+  {
+   "id": "kim",
+   "bonus": 0
+  },
+  {
+   "id": "kind",
+   "bonus": 0
+  },
+  {
+   "id": "king",
+   "bonus": 0
+  },
+  {
+   "id": "kit",
+   "bonus": 0
+  },
+  {
+   "id": "kitchen",
+   "bonus": 30
+  },
+  {
+   "id": "kite",
+   "bonus": 0
+  },
+  {
+   "id": "klip",
+   "bonus": 0
+  },
+  {
+   "id": "knew",
+   "bonus": 0
+  },
+  {
+   "id": "knife",
+   "bonus": 0
+  },
+  {
+   "id": "knight",
+   "bonus": 10
+  },
+  {
+   "id": "knob",
+   "bonus": 0
+  },
+  {
+   "id": "knock",
+   "bonus": 0
+  },
+  {
+   "id": "knot",
+   "bonus": 0
+  },
+  {
+   "id": "know",
+   "bonus": 0
+  },
+  {
+   "id": "knowing",
+   "bonus": 30
+  },
+  {
+   "id": "known",
+   "bonus": 0
+  },
+  {
+   "id": "kos",
+   "bonus": 0
+  },
+  {
+   "id": "lab",
+   "bonus": 0
+  },
+  {
+   "id": "label",
+   "bonus": 0
+  },
+  {
+   "id": "labour",
+   "bonus": 10
+  },
+  {
+   "id": "lack",
+   "bonus": 0
+  },
+  {
+   "id": "lad",
+   "bonus": 0
+  },
+  {
+   "id": "ladder",
+   "bonus": 10
+  },
+  {
+   "id": "laden",
+   "bonus": 0
+  },
+  {
+   "id": "lady",
+   "bonus": 0
+  },
+  {
+   "id": "lag",
+   "bonus": 0
+  },
+  {
+   "id": "lagging",
+   "bonus": 30
+  },
+  {
+   "id": "laid",
+   "bonus": 0
+  },
+  {
+   "id": "lake",
+   "bonus": 0
+  },
+  {
+   "id": "lam",
+   "bonus": 0
+  },
+  {
+   "id": "lama",
+   "bonus": 0
+  },
+  {
+   "id": "lambda",
+   "bonus": 10
+  },
+  {
+   "id": "lamp",
+   "bonus": 0
+  },
+  {
+   "id": "lan",
+   "bonus": 0
+  },
+  {
+   "id": "lance",
+   "bonus": 0
+  },
+  {
+   "id": "land",
+   "bonus": 0
+  },
+  {
+   "id": "landed",
+   "bonus": 10
+  },
+  {
+   "id": "landing",
+   "bonus": 30
+  },
+  {
+   "id": "lane",
+   "bonus": 0
+  },
+  {
+   "id": "language",
+   "bonus": 60
+  },
+  {
+   "id": "lantern",
+   "bonus": 30
+  },
+  {
+   "id": "lar",
+   "bonus": 0
+  },
+  {
+   "id": "large",
+   "bonus": 0
+  },
+  {
+   "id": "largely",
+   "bonus": 30
+  },
+  {
+   "id": "largo",
+   "bonus": 0
+  },
+  {
+   "id": "lark",
+   "bonus": 0
+  },
+  {
+   "id": "las",
+   "bonus": 0
+  },
+  {
+   "id": "last",
+   "bonus": 0
+  },
+  {
+   "id": "lastly",
+   "bonus": 10
+  },
+  {
+   "id": "late",
+   "bonus": 0
+  },
+  {
+   "id": "lately",
+   "bonus": 10
+  },
+  {
+   "id": "latency",
+   "bonus": 30
+  },
+  {
+   "id": "latent",
+   "bonus": 10
+  },
+  {
+   "id": "later",
+   "bonus": 0
+  },
+  {
+   "id": "lateral",
+   "bonus": 30
+  },
+  {
+   "id": "latest",
+   "bonus": 10
+  },
+  {
+   "id": "latitude",
+   "bonus": 60
+  },
+  {
+   "id": "latter",
+   "bonus": 10
+  },
+  {
+   "id": "launch",
+   "bonus": 10
+  },
+  {
+   "id": "lava",
+   "bonus": 0
+  },
+  {
+   "id": "law",
+   "bonus": 0
+  },
+  {
+   "id": "lay",
+   "bonus": 0
+  },
+  {
+   "id": "layer",
+   "bonus": 0
+  },
+  {
+   "id": "layout",
+   "bonus": 10
+  },
+  {
+   "id": "lazily",
+   "bonus": 10
+  },
+  {
+   "id": "laziness",
+   "bonus": 60
+  },
+  {
+   "id": "lazy",
+   "bonus": 0
+  },
+  {
+   "id": "leader",
+   "bonus": 10
+  },
+  {
+   "id": "leading",
+   "bonus": 30
+  },
+  {
+   "id": "leaf",
+   "bonus": 0
+  },
+  {
+   "id": "league",
+   "bonus": 10
+  },
+  {
+   "id": "leak",
+   "bonus": 0
+  },
+  {
+   "id": "lean",
+   "bonus": 0
+  },
+  {
+   "id": "leaning",
+   "bonus": 30
+  },
+  {
+   "id": "learn",
+   "bonus": 0
+  },
+  {
+   "id": "learned",
+   "bonus": 30
+  },
+  {
+   "id": "learning",
+   "bonus": 60
+  },
+  {
+   "id": "least",
+   "bonus": 0
+  },
+  {
+   "id": "leave",
+   "bonus": 0
+  },
+  {
+   "id": "leaves",
+   "bonus": 10
+  },
+  {
+   "id": "leaving",
+   "bonus": 30
+  },
+  {
+   "id": "lection",
+   "bonus": 30
+  },
+  {
+   "id": "led",
+   "bonus": 0
+  },
+  {
+   "id": "lede",
+   "bonus": 0
+  },
+  {
+   "id": "ledger",
+   "bonus": 10
+  },
+  {
+   "id": "lee",
+   "bonus": 0
+  },
+  {
+   "id": "leeches",
+   "bonus": 30
+  },
+  {
+   "id": "leek",
+   "bonus": 0
+  },
+  {
+   "id": "leer",
+   "bonus": 0
+  },
+  {
+   "id": "left",
+   "bonus": 0
+  },
+  {
+   "id": "leftover",
+   "bonus": 60
+  },
+  {
+   "id": "legacy",
+   "bonus": 10
+  },
+  {
+   "id": "legal",
+   "bonus": 0
+  },
+  {
+   "id": "legend",
+   "bonus": 10
+  },
+  {
+   "id": "legible",
+   "bonus": 30
+  },
+  {
+   "id": "legit",
+   "bonus": 0
+  },
+  {
+   "id": "lei",
+   "bonus": 0
+  },
+  {
+   "id": "lemon",
+   "bonus": 0
+  },
+  {
+   "id": "length",
+   "bonus": 10
+  },
+  {
+   "id": "lens",
+   "bonus": 0
+  },
+  {
+   "id": "lent",
+   "bonus": 0
+  },
+  {
+   "id": "lento",
+   "bonus": 0
+  },
+  {
+   "id": "less",
+   "bonus": 0
+  },
+  {
+   "id": "lesson",
+   "bonus": 10
+  },
+  {
+   "id": "let",
+   "bonus": 0
+  },
+  {
+   "id": "letter",
+   "bonus": 10
+  },
+  {
+   "id": "lev",
+   "bonus": 0
+  },
+  {
+   "id": "level",
+   "bonus": 0
+  },
+  {
+   "id": "lever",
+   "bonus": 0
+  },
+  {
+   "id": "leverage",
+   "bonus": 60
+  },
+  {
+   "id": "levers",
+   "bonus": 10
+  },
+  {
+   "id": "lewis",
+   "bonus": 0
+  },
+  {
+   "id": "lexical",
+   "bonus": 30
+  },
+  {
+   "id": "liable",
+   "bonus": 10
+  },
+  {
+   "id": "library",
+   "bonus": 30
+  },
+  {
+   "id": "license",
+   "bonus": 30
+  },
+  {
+   "id": "licensed",
+   "bonus": 60
+  },
+  {
+   "id": "lich",
+   "bonus": 0
+  },
+  {
+   "id": "lido",
+   "bonus": 0
+  },
+  {
+   "id": "lie",
+   "bonus": 0
+  },
+  {
+   "id": "lieu",
+   "bonus": 0
+  },
+  {
+   "id": "life",
+   "bonus": 0
+  },
+  {
+   "id": "lifetime",
+   "bonus": 60
+  },
+  {
+   "id": "lift",
+   "bonus": 0
+  },
+  {
+   "id": "light",
+   "bonus": 0
+  },
+  {
+   "id": "lighting",
+   "bonus": 60
+  },
+  {
+   "id": "ligne",
+   "bonus": 0
+  },
+  {
+   "id": "like",
+   "bonus": 0
+  },
+  {
+   "id": "likely",
+   "bonus": 10
+  },
+  {
+   "id": "likewise",
+   "bonus": 60
+  },
+  {
+   "id": "liking",
+   "bonus": 10
+  },
+  {
+   "id": "lily",
+   "bonus": 0
+  },
+  {
+   "id": "limb",
+   "bonus": 0
+  },
+  {
+   "id": "lime",
+   "bonus": 0
+  },
+  {
+   "id": "limit",
+   "bonus": 0
+  },
+  {
+   "id": "limited",
+   "bonus": 30
+  },
+  {
+   "id": "limiting",
+   "bonus": 60
+  },
+  {
+   "id": "line",
+   "bonus": 0
+  },
+  {
+   "id": "linear",
+   "bonus": 10
+  },
+  {
+   "id": "liner",
+   "bonus": 0
+  },
+  {
+   "id": "linha",
+   "bonus": 0
+  },
+  {
+   "id": "link",
+   "bonus": 0
+  },
+  {
+   "id": "linked",
+   "bonus": 10
+  },
+  {
+   "id": "linker",
+   "bonus": 10
+  },
+  {
+   "id": "linking",
+   "bonus": 30
+  },
+  {
+   "id": "links",
+   "bonus": 0
+  },
+  {
+   "id": "lint",
+   "bonus": 0
+  },
+  {
+   "id": "lion",
+   "bonus": 0
+  },
+  {
+   "id": "lira",
+   "bonus": 0
+  },
+  {
+   "id": "list",
+   "bonus": 0
+  },
+  {
+   "id": "listed",
+   "bonus": 10
+  },
+  {
+   "id": "listen",
+   "bonus": 10
+  },
+  {
+   "id": "listener",
+   "bonus": 60
+  },
+  {
+   "id": "listing",
+   "bonus": 30
+  },
+  {
+   "id": "lit",
+   "bonus": 0
+  },
+  {
+   "id": "literal",
+   "bonus": 30
+  },
+  {
+   "id": "little",
+   "bonus": 10
+  },
+  {
+   "id": "live",
+   "bonus": 0
+  },
+  {
+   "id": "lived",
+   "bonus": 0
+  },
+  {
+   "id": "liveness",
+   "bonus": 60
+  },
+  {
+   "id": "living",
+   "bonus": 10
+  },
+  {
+   "id": "lizard",
+   "bonus": 10
+  },
+  {
+   "id": "load",
+   "bonus": 0
+  },
+  {
+   "id": "loaded",
+   "bonus": 10
+  },
+  {
+   "id": "loader",
+   "bonus": 10
+  },
+  {
+   "id": "loading",
+   "bonus": 30
+  },
+  {
+   "id": "lobby",
+   "bonus": 0
+  },
+  {
+   "id": "local",
+   "bonus": 0
+  },
+  {
+   "id": "locale",
+   "bonus": 10
+  },
+  {
+   "id": "locally",
+   "bonus": 30
+  },
+  {
+   "id": "location",
+   "bonus": 60
+  },
+  {
+   "id": "locator",
+   "bonus": 30
+  },
+  {
+   "id": "lock",
+   "bonus": 0
+  },
+  {
+   "id": "locked",
+   "bonus": 10
+  },
+  {
+   "id": "locking",
+   "bonus": 30
+  },
+  {
+   "id": "log",
+   "bonus": 0
+  },
+  {
+   "id": "logbook",
+   "bonus": 30
+  },
+  {
+   "id": "logger",
+   "bonus": 10
+  },
+  {
+   "id": "logging",
+   "bonus": 30
+  },
+  {
+   "id": "logic",
+   "bonus": 0
+  },
+  {
+   "id": "logical",
+   "bonus": 30
+  },
+  {
+   "id": "login",
+   "bonus": 0
+  },
+  {
+   "id": "logo",
+   "bonus": 0
+  },
+  {
+   "id": "logos",
+   "bonus": 0
+  },
+  {
+   "id": "long",
+   "bonus": 0
+  },
+  {
+   "id": "longer",
+   "bonus": 10
+  },
+  {
+   "id": "look",
+   "bonus": 0
+  },
+  {
+   "id": "looking",
+   "bonus": 30
+  },
+  {
+   "id": "lookup",
+   "bonus": 10
+  },
+  {
+   "id": "loom",
+   "bonus": 0
+  },
+  {
+   "id": "loop",
+   "bonus": 0
+  },
+  {
+   "id": "looping",
+   "bonus": 30
+  },
+  {
+   "id": "loose",
+   "bonus": 0
+  },
+  {
+   "id": "loosely",
+   "bonus": 30
+  },
+  {
+   "id": "looser",
+   "bonus": 10
+  },
+  {
+   "id": "lora",
+   "bonus": 0
+  },
+  {
+   "id": "lord",
+   "bonus": 0
+  },
+  {
+   "id": "lore",
+   "bonus": 0
+  },
+  {
+   "id": "loro",
+   "bonus": 0
+  },
+  {
+   "id": "lors",
+   "bonus": 0
+  },
+  {
+   "id": "lose",
+   "bonus": 0
+  },
+  {
+   "id": "loser",
+   "bonus": 0
+  },
+  {
+   "id": "losing",
+   "bonus": 10
+  },
+  {
+   "id": "loss",
+   "bonus": 0
+  },
+  {
+   "id": "lost",
+   "bonus": 0
+  },
+  {
+   "id": "lot",
+   "bonus": 0
+  },
+  {
+   "id": "lote",
+   "bonus": 0
+  },
+  {
+   "id": "loud",
+   "bonus": 0
+  },
+  {
+   "id": "loudly",
+   "bonus": 10
+  },
+  {
+   "id": "lovable",
+   "bonus": 30
+  },
+  {
+   "id": "love",
+   "bonus": 0
+  },
+  {
+   "id": "low",
+   "bonus": 0
+  },
+  {
+   "id": "lower",
+   "bonus": 0
+  },
+  {
+   "id": "lure",
+   "bonus": 0
+  },
+  {
+   "id": "lute",
+   "bonus": 0
+  },
+  {
+   "id": "mac",
+   "bonus": 0
+  },
+  {
+   "id": "machine",
+   "bonus": 30
+  },
+  {
+   "id": "macro",
+   "bonus": 0
+  },
+  {
+   "id": "madden",
+   "bonus": 10
+  },
+  {
+   "id": "made",
+   "bonus": 0
+  },
+  {
+   "id": "mage",
+   "bonus": 0
+  },
+  {
+   "id": "magic",
+   "bonus": 0
+  },
+  {
+   "id": "mail",
+   "bonus": 0
+  },
+  {
+   "id": "mailbox",
+   "bonus": 30
+  },
+  {
+   "id": "mailer",
+   "bonus": 10
+  },
+  {
+   "id": "main",
+   "bonus": 0
+  },
+  {
+   "id": "mainly",
+   "bonus": 10
+  },
+  {
+   "id": "maintain",
+   "bonus": 60
+  },
+  {
+   "id": "major",
+   "bonus": 0
+  },
+  {
+   "id": "make",
+   "bonus": 0
+  },
+  {
+   "id": "making",
+   "bonus": 10
+  },
+  {
+   "id": "mal",
+   "bonus": 0
+  },
+  {
+   "id": "male",
+   "bonus": 0
+  },
+  {
+   "id": "man",
+   "bonus": 0
+  },
+  {
+   "id": "manage",
+   "bonus": 10
+  },
+  {
+   "id": "manager",
+   "bonus": 30
+  },
+  {
+   "id": "mandrill",
+   "bonus": 60
+  },
+  {
+   "id": "mani",
+   "bonus": 0
+  },
+  {
+   "id": "manifest",
+   "bonus": 60
+  },
+  {
+   "id": "manner",
+   "bonus": 10
+  },
+  {
+   "id": "mano",
+   "bonus": 0
+  },
+  {
+   "id": "mant",
+   "bonus": 0
+  },
+  {
+   "id": "manter",
+   "bonus": 10
+  },
+  {
+   "id": "manual",
+   "bonus": 10
+  },
+  {
+   "id": "manually",
+   "bonus": 60
+  },
+  {
+   "id": "many",
+   "bonus": 0
+  },
+  {
+   "id": "map",
+   "bonus": 0
+  },
+  {
+   "id": "maple",
+   "bonus": 0
+  },
+  {
+   "id": "march",
+   "bonus": 0
+  },
+  {
+   "id": "mark",
+   "bonus": 0
+  },
+  {
+   "id": "markdown",
+   "bonus": 60
+  },
+  {
+   "id": "marked",
+   "bonus": 10
+  },
+  {
+   "id": "marker",
+   "bonus": 10
+  },
+  {
+   "id": "market",
+   "bonus": 10
+  },
+  {
+   "id": "marking",
+   "bonus": 30
+  },
+  {
+   "id": "markup",
+   "bonus": 10
+  },
+  {
+   "id": "marrow",
+   "bonus": 10
+  },
+  {
+   "id": "marsh",
+   "bonus": 0
+  },
+  {
+   "id": "mas",
+   "bonus": 0
+  },
+  {
+   "id": "mash",
+   "bonus": 0
+  },
+  {
+   "id": "mask",
+   "bonus": 0
+  },
+  {
+   "id": "masked",
+   "bonus": 10
+  },
+  {
+   "id": "massive",
+   "bonus": 30
+  },
+  {
+   "id": "mast",
+   "bonus": 0
+  },
+  {
+   "id": "master",
+   "bonus": 10
+  },
+  {
+   "id": "mat",
+   "bonus": 0
+  },
+  {
+   "id": "match",
+   "bonus": 0
+  },
+  {
+   "id": "matcher",
+   "bonus": 30
+  },
+  {
+   "id": "matching",
+   "bonus": 60
+  },
+  {
+   "id": "material",
+   "bonus": 60
+  },
+  {
+   "id": "math",
+   "bonus": 0
+  },
+  {
+   "id": "matrix",
+   "bonus": 10
+  },
+  {
+   "id": "matter",
+   "bonus": 10
+  },
+  {
+   "id": "maw",
+   "bonus": 0
+  },
+  {
+   "id": "maximal",
+   "bonus": 30
+  },
+  {
+   "id": "maximum",
+   "bonus": 30
+  },
+  {
+   "id": "may",
+   "bonus": 0
+  },
+  {
+   "id": "maybe",
+   "bonus": 0
+  },
+  {
+   "id": "mayor",
+   "bonus": 0
+  },
+  {
+   "id": "maze",
+   "bonus": 0
+  },
+  {
+   "id": "meadow",
+   "bonus": 10
+  },
+  {
+   "id": "mean",
+   "bonus": 0
+  },
+  {
+   "id": "meaning",
+   "bonus": 30
+  },
+  {
+   "id": "meant",
+   "bonus": 0
+  },
+  {
+   "id": "measure",
+   "bonus": 30
+  },
+  {
+   "id": "measured",
+   "bonus": 60
+  },
+  {
+   "id": "media",
+   "bonus": 0
+  },
+  {
+   "id": "median",
+   "bonus": 10
+  },
+  {
+   "id": "medium",
+   "bonus": 10
+  },
+  {
+   "id": "meet",
+   "bonus": 0
+  },
+  {
+   "id": "meeting",
+   "bonus": 30
+  },
+  {
+   "id": "meio",
+   "bonus": 0
+  },
+  {
+   "id": "melon",
+   "bonus": 0
+  },
+  {
+   "id": "member",
+   "bonus": 10
+  },
+  {
+   "id": "memoria",
+   "bonus": 30
+  },
+  {
+   "id": "memorial",
+   "bonus": 60
+  },
+  {
+   "id": "memory",
+   "bonus": 10
+  },
+  {
+   "id": "mend",
+   "bonus": 0
+  },
+  {
+   "id": "mentally",
+   "bonus": 60
+  },
+  {
+   "id": "mention",
+   "bonus": 30
+  },
+  {
+   "id": "mentor",
+   "bonus": 10
+  },
+  {
+   "id": "menu",
+   "bonus": 0
+  },
+  {
+   "id": "merely",
+   "bonus": 10
+  },
+  {
+   "id": "merge",
+   "bonus": 0
+  },
+  {
+   "id": "mero",
+   "bonus": 0
+  },
+  {
+   "id": "mesh",
+   "bonus": 0
+  },
+  {
+   "id": "meshy",
+   "bonus": 0
+  },
+  {
+   "id": "message",
+   "bonus": 30
+  },
+  {
+   "id": "messy",
+   "bonus": 0
+  },
+  {
+   "id": "met",
+   "bonus": 0
+  },
+  {
+   "id": "meta",
+   "bonus": 0
+  },
+  {
+   "id": "meter",
+   "bonus": 0
+  },
+  {
+   "id": "method",
+   "bonus": 10
+  },
+  {
+   "id": "metric",
+   "bonus": 10
+  },
+  {
+   "id": "metrics",
+   "bonus": 30
+  },
+  {
+   "id": "micro",
+   "bonus": 0
+  },
+  {
+   "id": "mid",
+   "bonus": 0
+  },
+  {
+   "id": "middle",
+   "bonus": 10
+  },
+  {
+   "id": "midnight",
+   "bonus": 60
+  },
+  {
+   "id": "might",
+   "bonus": 0
+  },
+  {
+   "id": "migrate",
+   "bonus": 30
+  },
+  {
+   "id": "migrator",
+   "bonus": 60
+  },
+  {
+   "id": "milk",
+   "bonus": 0
+  },
+  {
+   "id": "mill",
+   "bonus": 0
+  },
+  {
+   "id": "million",
+   "bonus": 30
+  },
+  {
+   "id": "millions",
+   "bonus": 60
+  },
+  {
+   "id": "mime",
+   "bonus": 0
+  },
+  {
+   "id": "min",
+   "bonus": 0
+  },
+  {
+   "id": "mind",
+   "bonus": 0
+  },
+  {
+   "id": "mine",
+   "bonus": 0
+  },
+  {
+   "id": "mines",
+   "bonus": 0
+  },
+  {
+   "id": "minimal",
+   "bonus": 30
+  },
+  {
+   "id": "minimize",
+   "bonus": 60
+  },
+  {
+   "id": "minimum",
+   "bonus": 30
+  },
+  {
+   "id": "mining",
+   "bonus": 10
+  },
+  {
+   "id": "minor",
+   "bonus": 0
+  },
+  {
+   "id": "mint",
+   "bonus": 0
+  },
+  {
+   "id": "minus",
+   "bonus": 0
+  },
+  {
+   "id": "minute",
+   "bonus": 10
+  },
+  {
+   "id": "mirror",
+   "bonus": 10
+  },
+  {
+   "id": "mise",
+   "bonus": 0
+  },
+  {
+   "id": "mismatch",
+   "bonus": 60
+  },
+  {
+   "id": "misread",
+   "bonus": 30
+  },
+  {
+   "id": "miss",
+   "bonus": 0
+  },
+  {
+   "id": "missile",
+   "bonus": 30
+  },
+  {
+   "id": "missing",
+   "bonus": 30
+  },
+  {
+   "id": "mission",
+   "bonus": 30
+  },
+  {
+   "id": "mist",
+   "bonus": 0
+  },
+  {
+   "id": "mistake",
+   "bonus": 30
+  },
+  {
+   "id": "mistaken",
+   "bonus": 60
+  },
+  {
+   "id": "misuse",
+   "bonus": 10
+  },
+  {
+   "id": "mite",
+   "bonus": 0
+  },
+  {
+   "id": "mix",
+   "bonus": 0
+  },
+  {
+   "id": "mixed",
+   "bonus": 0
+  },
+  {
+   "id": "moat",
+   "bonus": 0
+  },
+  {
+   "id": "mobile",
+   "bonus": 10
+  },
+  {
+   "id": "mock",
+   "bonus": 0
+  },
+  {
+   "id": "modal",
+   "bonus": 0
+  },
+  {
+   "id": "modality",
+   "bonus": 60
+  },
+  {
+   "id": "mode",
+   "bonus": 0
+  },
+  {
+   "id": "model",
+   "bonus": 0
+  },
+  {
+   "id": "modern",
+   "bonus": 10
+  },
+  {
+   "id": "modifier",
+   "bonus": 60
+  },
+  {
+   "id": "modify",
+   "bonus": 10
+  },
+  {
+   "id": "modular",
+   "bonus": 30
+  },
+  {
+   "id": "module",
+   "bonus": 10
+  },
+  {
+   "id": "modulo",
+   "bonus": 10
+  },
+  {
+   "id": "moment",
+   "bonus": 10
+  },
+  {
+   "id": "mon",
+   "bonus": 0
+  },
+  {
+   "id": "monetize",
+   "bonus": 60
+  },
+  {
+   "id": "money",
+   "bonus": 0
+  },
+  {
+   "id": "monitor",
+   "bonus": 30
+  },
+  {
+   "id": "monk",
+   "bonus": 0
+  },
+  {
+   "id": "monolith",
+   "bonus": 60
+  },
+  {
+   "id": "monster",
+   "bonus": 30
+  },
+  {
+   "id": "monte",
+   "bonus": 0
+  },
+  {
+   "id": "month",
+   "bonus": 0
+  },
+  {
+   "id": "monthly",
+   "bonus": 30
+  },
+  {
+   "id": "mood",
+   "bonus": 0
+  },
+  {
+   "id": "moon",
+   "bonus": 0
+  },
+  {
+   "id": "moor",
+   "bonus": 0
+  },
+  {
+   "id": "moot",
+   "bonus": 0
+  },
+  {
+   "id": "more",
+   "bonus": 0
+  },
+  {
+   "id": "morning",
+   "bonus": 30
+  },
+  {
+   "id": "morph",
+   "bonus": 0
+  },
+  {
+   "id": "morrow",
+   "bonus": 10
+  },
+  {
+   "id": "moss",
+   "bonus": 0
+  },
+  {
+   "id": "most",
+   "bonus": 0
+  },
+  {
+   "id": "mostly",
+   "bonus": 10
+  },
+  {
+   "id": "moth",
+   "bonus": 0
+  },
+  {
+   "id": "mother",
+   "bonus": 10
+  },
+  {
+   "id": "motion",
+   "bonus": 10
+  },
+  {
+   "id": "mount",
+   "bonus": 0
+  },
+  {
+   "id": "mountain",
+   "bonus": 60
+  },
+  {
+   "id": "mounted",
+   "bonus": 30
+  },
+  {
+   "id": "mouse",
+   "bonus": 0
+  },
+  {
+   "id": "mouth",
+   "bonus": 0
+  },
+  {
+   "id": "move",
+   "bonus": 0
+  },
+  {
+   "id": "movement",
+   "bonus": 60
+  },
+  {
+   "id": "moving",
+   "bonus": 10
+  },
+  {
+   "id": "much",
+   "bonus": 0
+  },
+  {
+   "id": "mudlark",
+   "bonus": 30
+  },
+  {
+   "id": "mug",
+   "bonus": 0
+  },
+  {
+   "id": "mule",
+   "bonus": 0
+  },
+  {
+   "id": "mult",
+   "bonus": 0
+  },
+  {
+   "id": "multiple",
+   "bonus": 60
+  },
+  {
+   "id": "multiply",
+   "bonus": 60
+  },
+  {
+   "id": "mural",
+   "bonus": 0
+  },
+  {
+   "id": "music",
+   "bonus": 0
+  },
+  {
+   "id": "must",
+   "bonus": 0
+  },
+  {
+   "id": "mutable",
+   "bonus": 30
+  },
+  {
+   "id": "mutate",
+   "bonus": 10
+  },
+  {
+   "id": "mute",
+   "bonus": 0
+  },
+  {
+   "id": "mutual",
+   "bonus": 10
+  },
+  {
+   "id": "mutually",
+   "bonus": 60
+  },
+  {
+   "id": "myself",
+   "bonus": 10
+  },
+  {
+   "id": "myth",
+   "bonus": 0
+  },
+  {
+   "id": "nach",
+   "bonus": 0
+  },
+  {
+   "id": "nag",
+   "bonus": 0
+  },
+  {
+   "id": "nagging",
+   "bonus": 30
+  },
+  {
+   "id": "nail",
+   "bonus": 0
+  },
+  {
+   "id": "naive",
+   "bonus": 0
+  },
+  {
+   "id": "name",
+   "bonus": 0
+  },
+  {
+   "id": "nameless",
+   "bonus": 60
+  },
+  {
+   "id": "naming",
+   "bonus": 10
+  },
+  {
+   "id": "nan",
+   "bonus": 0
+  },
+  {
+   "id": "narrator",
+   "bonus": 60
+  },
+  {
+   "id": "narrow",
+   "bonus": 10
+  },
+  {
+   "id": "narrower",
+   "bonus": 60
+  },
+  {
+   "id": "native",
+   "bonus": 10
+  },
+  {
+   "id": "natively",
+   "bonus": 60
+  },
+  {
+   "id": "natural",
+   "bonus": 30
+  },
+  {
+   "id": "nature",
+   "bonus": 10
+  },
+  {
+   "id": "navigate",
+   "bonus": 60
+  },
+  {
+   "id": "nea",
+   "bonus": 0
+  },
+  {
+   "id": "near",
+   "bonus": 0
+  },
+  {
+   "id": "nearest",
+   "bonus": 30
+  },
+  {
+   "id": "nearly",
+   "bonus": 10
+  },
+  {
+   "id": "need",
+   "bonus": 0
+  },
+  {
+   "id": "needing",
+   "bonus": 30
+  },
+  {
+   "id": "needs",
+   "bonus": 0
+  },
+  {
+   "id": "negation",
+   "bonus": 60
+  },
+  {
+   "id": "negative",
+   "bonus": 60
+  },
+  {
+   "id": "negro",
+   "bonus": 0
+  },
+  {
+   "id": "nei",
+   "bonus": 0
+  },
+  {
+   "id": "neither",
+   "bonus": 30
+  },
+  {
+   "id": "neon",
+   "bonus": 0
+  },
+  {
+   "id": "nest",
+   "bonus": 0
+  },
+  {
+   "id": "net",
+   "bonus": 0
+  },
+  {
+   "id": "network",
+   "bonus": 30
+  },
+  {
+   "id": "neutral",
+   "bonus": 30
+  },
+  {
+   "id": "never",
+   "bonus": 0
+  },
+  {
+   "id": "new",
+   "bonus": 0
+  },
+  {
+   "id": "newly",
+   "bonus": 0
+  },
+  {
+   "id": "news",
+   "bonus": 0
+  },
+  {
+   "id": "newt",
+   "bonus": 0
+  },
+  {
+   "id": "next",
+   "bonus": 0
+  },
+  {
+   "id": "nice",
+   "bonus": 0
+  },
+  {
+   "id": "nicely",
+   "bonus": 10
+  },
+  {
+   "id": "night",
+   "bonus": 0
+  },
+  {
+   "id": "nightly",
+   "bonus": 30
+  },
+  {
+   "id": "nights",
+   "bonus": 10
+  },
+  {
+   "id": "nil",
+   "bonus": 0
+  },
+  {
+   "id": "nim",
+   "bonus": 0
+  },
+  {
+   "id": "nine",
+   "bonus": 0
+  },
+  {
+   "id": "noble",
+   "bonus": 0
+  },
+  {
+   "id": "nobody",
+   "bonus": 10
+  },
+  {
+   "id": "node",
+   "bonus": 0
+  },
+  {
+   "id": "nodi",
+   "bonus": 0
+  },
+  {
+   "id": "noir",
+   "bonus": 0
+  },
+  {
+   "id": "noise",
+   "bonus": 0
+  },
+  {
+   "id": "noisy",
+   "bonus": 0
+  },
+  {
+   "id": "nokta",
+   "bonus": 0
+  },
+  {
+   "id": "nome",
+   "bonus": 0
+  },
+  {
+   "id": "nominal",
+   "bonus": 30
+  },
+  {
+   "id": "non",
+   "bonus": 0
+  },
+  {
+   "id": "none",
+   "bonus": 0
+  },
+  {
+   "id": "noon",
+   "bonus": 0
+  },
+  {
+   "id": "noop",
+   "bonus": 0
+  },
+  {
+   "id": "nope",
+   "bonus": 0
+  },
+  {
+   "id": "nor",
+   "bonus": 0
+  },
+  {
+   "id": "norm",
+   "bonus": 0
+  },
+  {
+   "id": "normal",
+   "bonus": 10
+  },
+  {
+   "id": "normally",
+   "bonus": 60
+  },
+  {
+   "id": "north",
+   "bonus": 0
+  },
+  {
+   "id": "not",
+   "bonus": 0
+  },
+  {
+   "id": "notably",
+   "bonus": 30
+  },
+  {
+   "id": "notarize",
+   "bonus": 60
+  },
+  {
+   "id": "notary",
+   "bonus": 10
+  },
+  {
+   "id": "notation",
+   "bonus": 60
+  },
+  {
+   "id": "note",
+   "bonus": 0
+  },
+  {
+   "id": "noted",
+   "bonus": 0
+  },
+  {
+   "id": "nothing",
+   "bonus": 30
+  },
+  {
+   "id": "notice",
+   "bonus": 10
+  },
+  {
+   "id": "notifier",
+   "bonus": 60
+  },
+  {
+   "id": "notify",
+   "bonus": 10
+  },
+  {
+   "id": "notion",
+   "bonus": 10
+  },
+  {
+   "id": "nova",
+   "bonus": 0
+  },
+  {
+   "id": "novel",
+   "bonus": 0
+  },
+  {
+   "id": "now",
+   "bonus": 0
+  },
+  {
+   "id": "nowhere",
+   "bonus": 30
+  },
+  {
+   "id": "noyau",
+   "bonus": 0
+  },
+  {
+   "id": "nudge",
+   "bonus": 0
+  },
+  {
+   "id": "null",
+   "bonus": 0
+  },
+  {
+   "id": "nullable",
+   "bonus": 60
+  },
+  {
+   "id": "number",
+   "bonus": 10
+  },
+  {
+   "id": "numero",
+   "bonus": 10
+  },
+  {
+   "id": "nurture",
+   "bonus": 30
+  },
+  {
+   "id": "nut",
+   "bonus": 0
+  },
+  {
+   "id": "oak",
+   "bonus": 0
+  },
+  {
+   "id": "oar",
+   "bonus": 0
+  },
+  {
+   "id": "oat",
+   "bonus": 0
+  },
+  {
+   "id": "oath",
+   "bonus": 0
+  },
+  {
+   "id": "object",
+   "bonus": 10
+  },
+  {
+   "id": "observe",
+   "bonus": 30
+  },
+  {
+   "id": "obsolete",
+   "bonus": 60
+  },
+  {
+   "id": "obtain",
+   "bonus": 10
+  },
+  {
+   "id": "obvious",
+   "bonus": 30
+  },
+  {
+   "id": "occur",
+   "bonus": 0
+  },
+  {
+   "id": "odd",
+   "bonus": 0
+  },
+  {
+   "id": "off",
+   "bonus": 0
+  },
+  {
+   "id": "offer",
+   "bonus": 0
+  },
+  {
+   "id": "offering",
+   "bonus": 60
+  },
+  {
+   "id": "office",
+   "bonus": 10
+  },
+  {
+   "id": "officer",
+   "bonus": 30
+  },
+  {
+   "id": "official",
+   "bonus": 60
+  },
+  {
+   "id": "offset",
+   "bonus": 10
+  },
+  {
+   "id": "often",
+   "bonus": 0
+  },
+  {
+   "id": "oil",
+   "bonus": 0
+  },
+  {
+   "id": "old",
+   "bonus": 0
+  },
+  {
+   "id": "older",
+   "bonus": 0
+  },
+  {
+   "id": "omission",
+   "bonus": 60
+  },
+  {
+   "id": "omit",
+   "bonus": 0
+  },
+  {
+   "id": "once",
+   "bonus": 0
+  },
+  {
+   "id": "one",
+   "bonus": 0
+  },
+  {
+   "id": "ongoing",
+   "bonus": 30
+  },
+  {
+   "id": "onion",
+   "bonus": 0
+  },
+  {
+   "id": "only",
+   "bonus": 0
+  },
+  {
+   "id": "onto",
+   "bonus": 0
+  },
+  {
+   "id": "ontology",
+   "bonus": 60
+  },
+  {
+   "id": "opacity",
+   "bonus": 30
+  },
+  {
+   "id": "opaque",
+   "bonus": 10
+  },
+  {
+   "id": "open",
+   "bonus": 0
+  },
+  {
+   "id": "opener",
+   "bonus": 10
+  },
+  {
+   "id": "opening",
+   "bonus": 30
+  },
+  {
+   "id": "opera",
+   "bonus": 0
+  },
+  {
+   "id": "operand",
+   "bonus": 30
+  },
+  {
+   "id": "operator",
+   "bonus": 60
+  },
+  {
+   "id": "opposite",
+   "bonus": 60
+  },
+  {
+   "id": "optimize",
+   "bonus": 60
+  },
+  {
+   "id": "option",
+   "bonus": 10
+  },
+  {
+   "id": "optional",
+   "bonus": 60
+  },
+  {
+   "id": "opus",
+   "bonus": 0
+  },
+  {
+   "id": "orange",
+   "bonus": 10
+  },
+  {
+   "id": "orchard",
+   "bonus": 30
+  },
+  {
+   "id": "order",
+   "bonus": 0
+  },
+  {
+   "id": "ordered",
+   "bonus": 30
+  },
+  {
+   "id": "ordinary",
+   "bonus": 60
+  },
+  {
+   "id": "organ",
+   "bonus": 0
+  },
+  {
+   "id": "oriel",
+   "bonus": 0
+  },
+  {
+   "id": "orient",
+   "bonus": 10
+  },
+  {
+   "id": "origin",
+   "bonus": 10
+  },
+  {
+   "id": "original",
+   "bonus": 60
+  },
+  {
+   "id": "orphan",
+   "bonus": 10
+  },
+  {
+   "id": "ossuary",
+   "bonus": 30
+  },
+  {
+   "id": "other",
+   "bonus": 0
+  },
+  {
+   "id": "our",
+   "bonus": 0
+  },
+  {
+   "id": "ours",
+   "bonus": 0
+  },
+  {
+   "id": "out",
+   "bonus": 0
+  },
+  {
+   "id": "outage",
+   "bonus": 10
+  },
+  {
+   "id": "outbound",
+   "bonus": 60
+  },
+  {
+   "id": "outcome",
+   "bonus": 30
+  },
+  {
+   "id": "outer",
+   "bonus": 0
+  },
+  {
+   "id": "outline",
+   "bonus": 30
+  },
+  {
+   "id": "outlined",
+   "bonus": 60
+  },
+  {
+   "id": "output",
+   "bonus": 10
+  },
+  {
+   "id": "outreach",
+   "bonus": 60
+  },
+  {
+   "id": "outright",
+   "bonus": 60
+  },
+  {
+   "id": "outside",
+   "bonus": 30
+  },
+  {
+   "id": "over",
+   "bonus": 0
+  },
+  {
+   "id": "overall",
+   "bonus": 30
+  },
+  {
+   "id": "overdue",
+   "bonus": 30
+  },
+  {
+   "id": "overflow",
+   "bonus": 60
+  },
+  {
+   "id": "overhaul",
+   "bonus": 60
+  },
+  {
+   "id": "overhead",
+   "bonus": 60
+  },
+  {
+   "id": "overlap",
+   "bonus": 30
+  },
+  {
+   "id": "overlay",
+   "bonus": 30
+  },
+  {
+   "id": "overload",
+   "bonus": 60
+  },
+  {
+   "id": "overly",
+   "bonus": 10
+  },
+  {
+   "id": "override",
+   "bonus": 60
+  },
+  {
+   "id": "overview",
+   "bonus": 60
+  },
+  {
+   "id": "owe",
+   "bonus": 0
+  },
+  {
+   "id": "owl",
+   "bonus": 0
+  },
+  {
+   "id": "own",
+   "bonus": 0
+  },
+  {
+   "id": "owner",
+   "bonus": 0
+  },
+  {
+   "id": "pace",
+   "bonus": 0
+  },
+  {
+   "id": "pack",
+   "bonus": 0
+  },
+  {
+   "id": "package",
+   "bonus": 30
+  },
+  {
+   "id": "pad",
+   "bonus": 0
+  },
+  {
+   "id": "padding",
+   "bonus": 30
+  },
+  {
+   "id": "page",
+   "bonus": 0
+  },
+  {
+   "id": "pain",
+   "bonus": 0
+  },
+  {
+   "id": "painful",
+   "bonus": 30
+  },
+  {
+   "id": "paint",
+   "bonus": 0
+  },
+  {
+   "id": "painted",
+   "bonus": 30
+  },
+  {
+   "id": "pair",
+   "bonus": 0
+  },
+  {
+   "id": "paired",
+   "bonus": 10
+  },
+  {
+   "id": "palace",
+   "bonus": 10
+  },
+  {
+   "id": "pale",
+   "bonus": 0
+  },
+  {
+   "id": "palette",
+   "bonus": 30
+  },
+  {
+   "id": "pan",
+   "bonus": 0
+  },
+  {
+   "id": "pane",
+   "bonus": 0
+  },
+  {
+   "id": "panel",
+   "bonus": 0
+  },
+  {
+   "id": "panic",
+   "bonus": 0
+  },
+  {
+   "id": "paper",
+   "bonus": 0
+  },
+  {
+   "id": "par",
+   "bonus": 0
+  },
+  {
+   "id": "para",
+   "bonus": 0
+  },
+  {
+   "id": "parallax",
+   "bonus": 60
+  },
+  {
+   "id": "parallel",
+   "bonus": 60
+  },
+  {
+   "id": "param",
+   "bonus": 0
+  },
+  {
+   "id": "parent",
+   "bonus": 10
+  },
+  {
+   "id": "parity",
+   "bonus": 10
+  },
+  {
+   "id": "park",
+   "bonus": 0
+  },
+  {
+   "id": "parking",
+   "bonus": 30
+  },
+  {
+   "id": "parse",
+   "bonus": 0
+  },
+  {
+   "id": "parser",
+   "bonus": 10
+  },
+  {
+   "id": "part",
+   "bonus": 0
+  },
+  {
+   "id": "partial",
+   "bonus": 30
+  },
+  {
+   "id": "partly",
+   "bonus": 10
+  },
+  {
+   "id": "partner",
+   "bonus": 30
+  },
+  {
+   "id": "party",
+   "bonus": 0
+  },
+  {
+   "id": "pass",
+   "bonus": 0
+  },
+  {
+   "id": "passage",
+   "bonus": 30
+  },
+  {
+   "id": "passe",
+   "bonus": 0
+  },
+  {
+   "id": "passer",
+   "bonus": 10
+  },
+  {
+   "id": "passing",
+   "bonus": 30
+  },
+  {
+   "id": "passive",
+   "bonus": 30
+  },
+  {
+   "id": "passo",
+   "bonus": 0
+  },
+  {
+   "id": "password",
+   "bonus": 60
+  },
+  {
+   "id": "past",
+   "bonus": 0
+  },
+  {
+   "id": "paste",
+   "bonus": 0
+  },
+  {
+   "id": "pasted",
+   "bonus": 10
+  },
+  {
+   "id": "pastel",
+   "bonus": 10
+  },
+  {
+   "id": "patch",
+   "bonus": 0
+  },
+  {
+   "id": "path",
+   "bonus": 0
+  },
+  {
+   "id": "patrol",
+   "bonus": 10
+  },
+  {
+   "id": "pattern",
+   "bonus": 30
+  },
+  {
+   "id": "pause",
+   "bonus": 0
+  },
+  {
+   "id": "pay",
+   "bonus": 0
+  },
+  {
+   "id": "payable",
+   "bonus": 30
+  },
+  {
+   "id": "paying",
+   "bonus": 10
+  },
+  {
+   "id": "payment",
+   "bonus": 30
+  },
+  {
+   "id": "payoff",
+   "bonus": 10
+  },
+  {
+   "id": "pea",
+   "bonus": 0
+  },
+  {
+   "id": "peace",
+   "bonus": 0
+  },
+  {
+   "id": "peach",
+   "bonus": 0
+  },
+  {
+   "id": "peak",
+   "bonus": 0
+  },
+  {
+   "id": "pear",
+   "bonus": 0
+  },
+  {
+   "id": "pearl",
+   "bonus": 0
+  },
+  {
+   "id": "peek",
+   "bonus": 0
+  },
+  {
+   "id": "peer",
+   "bonus": 0
+  },
+  {
+   "id": "pell",
+   "bonus": 0
+  },
+  {
+   "id": "pen",
+   "bonus": 0
+  },
+  {
+   "id": "pendant",
+   "bonus": 30
+  },
+  {
+   "id": "pending",
+   "bonus": 30
+  },
+  {
+   "id": "penguin",
+   "bonus": 30
+  },
+  {
+   "id": "people",
+   "bonus": 10
+  },
+  {
+   "id": "pep",
+   "bonus": 0
+  },
+  {
+   "id": "pepper",
+   "bonus": 10
+  },
+  {
+   "id": "per",
+   "bonus": 0
+  },
+  {
+   "id": "percent",
+   "bonus": 30
+  },
+  {
+   "id": "perch",
+   "bonus": 0
+  },
+  {
+   "id": "perfect",
+   "bonus": 30
+  },
+  {
+   "id": "perform",
+   "bonus": 30
+  },
+  {
+   "id": "perhaps",
+   "bonus": 30
+  },
+  {
+   "id": "period",
+   "bonus": 10
+  },
+  {
+   "id": "periodic",
+   "bonus": 60
+  },
+  {
+   "id": "permit",
+   "bonus": 10
+  },
+  {
+   "id": "persist",
+   "bonus": 30
+  },
+  {
+   "id": "person",
+   "bonus": 10
+  },
+  {
+   "id": "persona",
+   "bonus": 30
+  },
+  {
+   "id": "personal",
+   "bonus": 60
+  },
+  {
+   "id": "petit",
+   "bonus": 0
+  },
+  {
+   "id": "phantom",
+   "bonus": 30
+  },
+  {
+   "id": "phase",
+   "bonus": 0
+  },
+  {
+   "id": "phases",
+   "bonus": 10
+  },
+  {
+   "id": "phoenix",
+   "bonus": 30
+  },
+  {
+   "id": "phone",
+   "bonus": 0
+  },
+  {
+   "id": "photo",
+   "bonus": 0
+  },
+  {
+   "id": "phrase",
+   "bonus": 10
+  },
+  {
+   "id": "phrasing",
+   "bonus": 60
+  },
+  {
+   "id": "physical",
+   "bonus": 60
+  },
+  {
+   "id": "physics",
+   "bonus": 30
+  },
+  {
+   "id": "piccolo",
+   "bonus": 30
+  },
+  {
+   "id": "pick",
+   "bonus": 0
+  },
+  {
+   "id": "picked",
+   "bonus": 10
+  },
+  {
+   "id": "picker",
+   "bonus": 10
+  },
+  {
+   "id": "pickup",
+   "bonus": 10
+  },
+  {
+   "id": "picture",
+   "bonus": 30
+  },
+  {
+   "id": "pie",
+   "bonus": 0
+  },
+  {
+   "id": "piece",
+   "bonus": 0
+  },
+  {
+   "id": "pig",
+   "bonus": 0
+  },
+  {
+   "id": "pile",
+   "bonus": 0
+  },
+  {
+   "id": "pill",
+   "bonus": 0
+  },
+  {
+   "id": "pillar",
+   "bonus": 10
+  },
+  {
+   "id": "pilot",
+   "bonus": 0
+  },
+  {
+   "id": "pin",
+   "bonus": 0
+  },
+  {
+   "id": "pine",
+   "bonus": 0
+  },
+  {
+   "id": "ping",
+   "bonus": 0
+  },
+  {
+   "id": "pink",
+   "bonus": 0
+  },
+  {
+   "id": "pinned",
+   "bonus": 10
+  },
+  {
+   "id": "pinning",
+   "bonus": 30
+  },
+  {
+   "id": "pip",
+   "bonus": 0
+  },
+  {
+   "id": "pipe",
+   "bonus": 0
+  },
+  {
+   "id": "pipeline",
+   "bonus": 60
+  },
+  {
+   "id": "pitch",
+   "bonus": 0
+  },
+  {
+   "id": "pitman",
+   "bonus": 10
+  },
+  {
+   "id": "pivot",
+   "bonus": 0
+  },
+  {
+   "id": "place",
+   "bonus": 0
+  },
+  {
+   "id": "plage",
+   "bonus": 0
+  },
+  {
+   "id": "plain",
+   "bonus": 0
+  },
+  {
+   "id": "plainly",
+   "bonus": 30
+  },
+  {
+   "id": "plan",
+   "bonus": 0
+  },
+  {
+   "id": "plane",
+   "bonus": 0
+  },
+  {
+   "id": "planner",
+   "bonus": 30
+  },
+  {
+   "id": "plant",
+   "bonus": 0
+  },
+  {
+   "id": "plasma",
+   "bonus": 10
+  },
+  {
+   "id": "plate",
+   "bonus": 0
+  },
+  {
+   "id": "platform",
+   "bonus": 60
+  },
+  {
+   "id": "play",
+   "bonus": 0
+  },
+  {
+   "id": "playable",
+   "bonus": 60
+  },
+  {
+   "id": "playback",
+   "bonus": 60
+  },
+  {
+   "id": "playbook",
+   "bonus": 60
+  },
+  {
+   "id": "player",
+   "bonus": 10
+  },
+  {
+   "id": "please",
+   "bonus": 10
+  },
+  {
+   "id": "pleasure",
+   "bonus": 60
+  },
+  {
+   "id": "plot",
+   "bonus": 0
+  },
+  {
+   "id": "plug",
+   "bonus": 0
+  },
+  {
+   "id": "plum",
+   "bonus": 0
+  },
+  {
+   "id": "plumbing",
+   "bonus": 60
+  },
+  {
+   "id": "plural",
+   "bonus": 10
+  },
+  {
+   "id": "plus",
+   "bonus": 0
+  },
+  {
+   "id": "pocket",
+   "bonus": 10
+  },
+  {
+   "id": "pod",
+   "bonus": 0
+  },
+  {
+   "id": "poem",
+   "bonus": 0
+  },
+  {
+   "id": "poi",
+   "bonus": 0
+  },
+  {
+   "id": "point",
+   "bonus": 0
+  },
+  {
+   "id": "pointed",
+   "bonus": 30
+  },
+  {
+   "id": "pointer",
+   "bonus": 30
+  },
+  {
+   "id": "pointing",
+   "bonus": 60
+  },
+  {
+   "id": "poison",
+   "bonus": 10
+  },
+  {
+   "id": "policy",
+   "bonus": 10
+  },
+  {
+   "id": "polish",
+   "bonus": 10
+  },
+  {
+   "id": "polite",
+   "bonus": 10
+  },
+  {
+   "id": "poll",
+   "bonus": 0
+  },
+  {
+   "id": "polled",
+   "bonus": 10
+  },
+  {
+   "id": "poller",
+   "bonus": 10
+  },
+  {
+   "id": "polling",
+   "bonus": 30
+  },
+  {
+   "id": "poly",
+   "bonus": 0
+  },
+  {
+   "id": "pond",
+   "bonus": 0
+  },
+  {
+   "id": "ponto",
+   "bonus": 0
+  },
+  {
+   "id": "pool",
+   "bonus": 0
+  },
+  {
+   "id": "poor",
+   "bonus": 0
+  },
+  {
+   "id": "pop",
+   "bonus": 0
+  },
+  {
+   "id": "popover",
+   "bonus": 30
+  },
+  {
+   "id": "popular",
+   "bonus": 30
+  },
+  {
+   "id": "populate",
+   "bonus": 60
+  },
+  {
+   "id": "port",
+   "bonus": 0
+  },
+  {
+   "id": "portable",
+   "bonus": 60
+  },
+  {
+   "id": "portal",
+   "bonus": 10
+  },
+  {
+   "id": "ported",
+   "bonus": 10
+  },
+  {
+   "id": "portion",
+   "bonus": 30
+  },
+  {
+   "id": "portrait",
+   "bonus": 60
+  },
+  {
+   "id": "pose",
+   "bonus": 0
+  },
+  {
+   "id": "position",
+   "bonus": 60
+  },
+  {
+   "id": "positive",
+   "bonus": 60
+  },
+  {
+   "id": "possible",
+   "bonus": 60
+  },
+  {
+   "id": "possibly",
+   "bonus": 60
+  },
+  {
+   "id": "post",
+   "bonus": 0
+  },
+  {
+   "id": "posted",
+   "bonus": 10
+  },
+  {
+   "id": "poster",
+   "bonus": 10
+  },
+  {
+   "id": "postfix",
+   "bonus": 30
+  },
+  {
+   "id": "posting",
+   "bonus": 30
+  },
+  {
+   "id": "postpone",
+   "bonus": 60
+  },
+  {
+   "id": "posture",
+   "bonus": 30
+  },
+  {
+   "id": "pot",
+   "bonus": 0
+  },
+  {
+   "id": "pour",
+   "bonus": 0
+  },
+  {
+   "id": "pow",
+   "bonus": 0
+  },
+  {
+   "id": "power",
+   "bonus": 0
+  },
+  {
+   "id": "powerful",
+   "bonus": 60
+  },
+  {
+   "id": "practice",
+   "bonus": 60
+  },
+  {
+   "id": "precede",
+   "bonus": 30
+  },
+  {
+   "id": "precise",
+   "bonus": 30
+  },
+  {
+   "id": "predate",
+   "bonus": 30
+  },
+  {
+   "id": "prefect",
+   "bonus": 30
+  },
+  {
+   "id": "prefer",
+   "bonus": 10
+  },
+  {
+   "id": "prefix",
+   "bonus": 10
+  },
+  {
+   "id": "prefixed",
+   "bonus": 60
+  },
+  {
+   "id": "prelude",
+   "bonus": 30
+  },
+  {
+   "id": "premise",
+   "bonus": 30
+  },
+  {
+   "id": "premium",
+   "bonus": 30
+  },
+  {
+   "id": "prep",
+   "bonus": 0
+  },
+  {
+   "id": "prepare",
+   "bonus": 30
+  },
+  {
+   "id": "prepared",
+   "bonus": 60
+  },
+  {
+   "id": "presence",
+   "bonus": 60
+  },
+  {
+   "id": "present",
+   "bonus": 30
+  },
+  {
+   "id": "preserve",
+   "bonus": 60
+  },
+  {
+   "id": "preset",
+   "bonus": 10
+  },
+  {
+   "id": "press",
+   "bonus": 0
+  },
+  {
+   "id": "pressure",
+   "bonus": 60
+  },
+  {
+   "id": "pretend",
+   "bonus": 30
+  },
+  {
+   "id": "pretty",
+   "bonus": 10
+  },
+  {
+   "id": "prevent",
+   "bonus": 30
+  },
+  {
+   "id": "preview",
+   "bonus": 30
+  },
+  {
+   "id": "previous",
+   "bonus": 60
+  },
+  {
+   "id": "price",
+   "bonus": 0
+  },
+  {
+   "id": "priced",
+   "bonus": 10
+  },
+  {
+   "id": "priest",
+   "bonus": 10
+  },
+  {
+   "id": "prima",
+   "bonus": 0
+  },
+  {
+   "id": "primary",
+   "bonus": 30
+  },
+  {
+   "id": "prime",
+   "bonus": 0
+  },
+  {
+   "id": "primer",
+   "bonus": 10
+  },
+  {
+   "id": "primero",
+   "bonus": 30
+  },
+  {
+   "id": "prince",
+   "bonus": 10
+  },
+  {
+   "id": "print",
+   "bonus": 0
+  },
+  {
+   "id": "printed",
+   "bonus": 30
+  },
+  {
+   "id": "printing",
+   "bonus": 60
+  },
+  {
+   "id": "prior",
+   "bonus": 0
+  },
+  {
+   "id": "priority",
+   "bonus": 60
+  },
+  {
+   "id": "prison",
+   "bonus": 10
+  },
+  {
+   "id": "privacy",
+   "bonus": 30
+  },
+  {
+   "id": "private",
+   "bonus": 30
+  },
+  {
+   "id": "prize",
+   "bonus": 0
+  },
+  {
+   "id": "pro",
+   "bonus": 0
+  },
+  {
+   "id": "probably",
+   "bonus": 60
+  },
+  {
+   "id": "probe",
+   "bonus": 0
+  },
+  {
+   "id": "problem",
+   "bonus": 30
+  },
+  {
+   "id": "proceed",
+   "bonus": 30
+  },
+  {
+   "id": "proceeds",
+   "bonus": 60
+  },
+  {
+   "id": "process",
+   "bonus": 30
+  },
+  {
+   "id": "prod",
+   "bonus": 0
+  },
+  {
+   "id": "produce",
+   "bonus": 30
+  },
+  {
+   "id": "produced",
+   "bonus": 60
+  },
+  {
+   "id": "producer",
+   "bonus": 60
+  },
+  {
+   "id": "product",
+   "bonus": 30
+  },
+  {
+   "id": "profile",
+   "bonus": 30
+  },
+  {
+   "id": "program",
+   "bonus": 30
+  },
+  {
+   "id": "progress",
+   "bonus": 60
+  },
+  {
+   "id": "project",
+   "bonus": 30
+  },
+  {
+   "id": "prologue",
+   "bonus": 60
+  },
+  {
+   "id": "promise",
+   "bonus": 30
+  },
+  {
+   "id": "promote",
+   "bonus": 30
+  },
+  {
+   "id": "promptly",
+   "bonus": 60
+  },
+  {
+   "id": "prone",
+   "bonus": 0
+  },
+  {
+   "id": "pronto",
+   "bonus": 10
+  },
+  {
+   "id": "proof",
+   "bonus": 0
+  },
+  {
+   "id": "prop",
+   "bonus": 0
+  },
+  {
+   "id": "proper",
+   "bonus": 10
+  },
+  {
+   "id": "properly",
+   "bonus": 60
+  },
+  {
+   "id": "property",
+   "bonus": 60
+  },
+  {
+   "id": "proposal",
+   "bonus": 60
+  },
+  {
+   "id": "propose",
+   "bonus": 30
+  },
+  {
+   "id": "props",
+   "bonus": 0
+  },
+  {
+   "id": "prose",
+   "bonus": 0
+  },
+  {
+   "id": "prospect",
+   "bonus": 60
+  },
+  {
+   "id": "protect",
+   "bonus": 30
+  },
+  {
+   "id": "proto",
+   "bonus": 0
+  },
+  {
+   "id": "protocol",
+   "bonus": 60
+  },
+  {
+   "id": "provably",
+   "bonus": 60
+  },
+  {
+   "id": "prove",
+   "bonus": 0
+  },
+  {
+   "id": "proved",
+   "bonus": 10
+  },
+  {
+   "id": "proven",
+   "bonus": 10
+  },
+  {
+   "id": "provide",
+   "bonus": 30
+  },
+  {
+   "id": "provided",
+   "bonus": 60
+  },
+  {
+   "id": "provider",
+   "bonus": 60
+  },
+  {
+   "id": "proving",
+   "bonus": 30
+  },
+  {
+   "id": "proxy",
+   "bonus": 0
+  },
+  {
+   "id": "prune",
+   "bonus": 0
+  },
+  {
+   "id": "pruning",
+   "bonus": 30
+  },
+  {
+   "id": "pseudo",
+   "bonus": 10
+  },
+  {
+   "id": "pub",
+   "bonus": 0
+  },
+  {
+   "id": "public",
+   "bonus": 10
+  },
+  {
+   "id": "publicly",
+   "bonus": 60
+  },
+  {
+   "id": "publish",
+   "bonus": 30
+  },
+  {
+   "id": "pull",
+   "bonus": 0
+  },
+  {
+   "id": "pulldown",
+   "bonus": 60
+  },
+  {
+   "id": "pump",
+   "bonus": 0
+  },
+  {
+   "id": "punch",
+   "bonus": 0
+  },
+  {
+   "id": "punt",
+   "bonus": 0
+  },
+  {
+   "id": "punti",
+   "bonus": 0
+  },
+  {
+   "id": "punto",
+   "bonus": 0
+  },
+  {
+   "id": "pure",
+   "bonus": 0
+  },
+  {
+   "id": "purely",
+   "bonus": 10
+  },
+  {
+   "id": "purging",
+   "bonus": 30
+  },
+  {
+   "id": "purity",
+   "bonus": 10
+  },
+  {
+   "id": "purple",
+   "bonus": 10
+  },
+  {
+   "id": "purpose",
+   "bonus": 30
+  },
+  {
+   "id": "pursuit",
+   "bonus": 30
+  },
+  {
+   "id": "push",
+   "bonus": 0
+  },
+  {
+   "id": "pushing",
+   "bonus": 30
+  },
+  {
+   "id": "put",
+   "bonus": 0
+  },
+  {
+   "id": "puzzle",
+   "bonus": 10
+  },
+  {
+   "id": "pyramid",
+   "bonus": 30
+  },
+  {
+   "id": "python",
+   "bonus": 10
+  },
+  {
+   "id": "qualify",
+   "bonus": 30
+  },
+  {
+   "id": "quality",
+   "bonus": 30
+  },
+  {
+   "id": "quant",
+   "bonus": 0
+  },
+  {
+   "id": "quantity",
+   "bonus": 60
+  },
+  {
+   "id": "quarry",
+   "bonus": 10
+  },
+  {
+   "id": "quarter",
+   "bonus": 30
+  },
+  {
+   "id": "quarters",
+   "bonus": 60
+  },
+  {
+   "id": "quay",
+   "bonus": 0
+  },
+  {
+   "id": "queen",
+   "bonus": 0
+  },
+  {
+   "id": "query",
+   "bonus": 0
+  },
+  {
+   "id": "querying",
+   "bonus": 60
+  },
+  {
+   "id": "quest",
+   "bonus": 0
+  },
+  {
+   "id": "question",
+   "bonus": 60
+  },
+  {
+   "id": "queue",
+   "bonus": 0
+  },
+  {
+   "id": "quick",
+   "bonus": 0
+  },
+  {
+   "id": "quickly",
+   "bonus": 30
+  },
+  {
+   "id": "quiet",
+   "bonus": 0
+  },
+  {
+   "id": "quieting",
+   "bonus": 60
+  },
+  {
+   "id": "quietly",
+   "bonus": 30
+  },
+  {
+   "id": "quill",
+   "bonus": 0
+  },
+  {
+   "id": "quit",
+   "bonus": 0
+  },
+  {
+   "id": "quite",
+   "bonus": 0
+  },
+  {
+   "id": "quote",
+   "bonus": 0
+  },
+  {
+   "id": "rabbit",
+   "bonus": 10
+  },
+  {
+   "id": "race",
+   "bonus": 0
+  },
+  {
+   "id": "radar",
+   "bonus": 0
+  },
+  {
+   "id": "radio",
+   "bonus": 0
+  },
+  {
+   "id": "radius",
+   "bonus": 10
+  },
+  {
+   "id": "rag",
+   "bonus": 0
+  },
+  {
+   "id": "rage",
+   "bonus": 0
+  },
+  {
+   "id": "raid",
+   "bonus": 0
+  },
+  {
+   "id": "rail",
+   "bonus": 0
+  },
+  {
+   "id": "rain",
+   "bonus": 0
+  },
+  {
+   "id": "rainbow",
+   "bonus": 30
+  },
+  {
+   "id": "raise",
+   "bonus": 0
+  },
+  {
+   "id": "raised",
+   "bonus": 10
+  },
+  {
+   "id": "raising",
+   "bonus": 30
+  },
+  {
+   "id": "ram",
+   "bonus": 0
+  },
+  {
+   "id": "ramp",
+   "bonus": 0
+  },
+  {
+   "id": "ran",
+   "bonus": 0
+  },
+  {
+   "id": "rand",
+   "bonus": 0
+  },
+  {
+   "id": "random",
+   "bonus": 10
+  },
+  {
+   "id": "randomly",
+   "bonus": 60
+  },
+  {
+   "id": "range",
+   "bonus": 0
+  },
+  {
+   "id": "rank",
+   "bonus": 0
+  },
+  {
+   "id": "ranked",
+   "bonus": 10
+  },
+  {
+   "id": "rapid",
+   "bonus": 0
+  },
+  {
+   "id": "rapport",
+   "bonus": 30
+  },
+  {
+   "id": "rare",
+   "bonus": 0
+  },
+  {
+   "id": "rarely",
+   "bonus": 10
+  },
+  {
+   "id": "ras",
+   "bonus": 0
+  },
+  {
+   "id": "rat",
+   "bonus": 0
+  },
+  {
+   "id": "rate",
+   "bonus": 0
+  },
+  {
+   "id": "rather",
+   "bonus": 10
+  },
+  {
+   "id": "rating",
+   "bonus": 10
+  },
+  {
+   "id": "ratio",
+   "bonus": 0
+  },
+  {
+   "id": "ration",
+   "bonus": 10
+  },
+  {
+   "id": "raven",
+   "bonus": 0
+  },
+  {
+   "id": "raw",
+   "bonus": 0
+  },
+  {
+   "id": "ray",
+   "bonus": 0
+  },
+  {
+   "id": "rayon",
+   "bonus": 0
+  },
+  {
+   "id": "rea",
+   "bonus": 0
+  },
+  {
+   "id": "reach",
+   "bonus": 0
+  },
+  {
+   "id": "reaching",
+   "bonus": 60
+  },
+  {
+   "id": "react",
+   "bonus": 0
+  },
+  {
+   "id": "reaction",
+   "bonus": 60
+  },
+  {
+   "id": "reactor",
+   "bonus": 30
+  },
+  {
+   "id": "read",
+   "bonus": 0
+  },
+  {
+   "id": "readable",
+   "bonus": 60
+  },
+  {
+   "id": "reader",
+   "bonus": 10
+  },
+  {
+   "id": "reading",
+   "bonus": 30
+  },
+  {
+   "id": "ready",
+   "bonus": 0
+  },
+  {
+   "id": "real",
+   "bonus": 0
+  },
+  {
+   "id": "realism",
+   "bonus": 30
+  },
+  {
+   "id": "reality",
+   "bonus": 30
+  },
+  {
+   "id": "really",
+   "bonus": 10
+  },
+  {
+   "id": "realm",
+   "bonus": 0
+  },
+  {
+   "id": "reason",
+   "bonus": 10
+  },
+  {
+   "id": "reasoned",
+   "bonus": 60
+  },
+  {
+   "id": "rebar",
+   "bonus": 0
+  },
+  {
+   "id": "reborn",
+   "bonus": 10
+  },
+  {
+   "id": "rebound",
+   "bonus": 30
+  },
+  {
+   "id": "rebuild",
+   "bonus": 30
+  },
+  {
+   "id": "rebuilt",
+   "bonus": 30
+  },
+  {
+   "id": "recall",
+   "bonus": 10
+  },
+  {
+   "id": "recap",
+   "bonus": 0
+  },
+  {
+   "id": "recast",
+   "bonus": 10
+  },
+  {
+   "id": "receipt",
+   "bonus": 30
+  },
+  {
+   "id": "receipts",
+   "bonus": 60
+  },
+  {
+   "id": "receive",
+   "bonus": 30
+  },
+  {
+   "id": "received",
+   "bonus": 60
+  },
+  {
+   "id": "receiver",
+   "bonus": 60
+  },
+  {
+   "id": "recency",
+   "bonus": 30
+  },
+  {
+   "id": "recent",
+   "bonus": 10
+  },
+  {
+   "id": "recently",
+   "bonus": 60
+  },
+  {
+   "id": "recipe",
+   "bonus": 10
+  },
+  {
+   "id": "record",
+   "bonus": 10
+  },
+  {
+   "id": "recorder",
+   "bonus": 60
+  },
+  {
+   "id": "recover",
+   "bonus": 30
+  },
+  {
+   "id": "recovery",
+   "bonus": 60
+  },
+  {
+   "id": "recreate",
+   "bonus": 60
+  },
+  {
+   "id": "rect",
+   "bonus": 0
+  },
+  {
+   "id": "recur",
+   "bonus": 0
+  },
+  {
+   "id": "recurse",
+   "bonus": 30
+  },
+  {
+   "id": "red",
+   "bonus": 0
+  },
+  {
+   "id": "reddy",
+   "bonus": 0
+  },
+  {
+   "id": "rede",
+   "bonus": 0
+  },
+  {
+   "id": "redeploy",
+   "bonus": 60
+  },
+  {
+   "id": "redesign",
+   "bonus": 60
+  },
+  {
+   "id": "redirect",
+   "bonus": 60
+  },
+  {
+   "id": "redo",
+   "bonus": 0
+  },
+  {
+   "id": "redraft",
+   "bonus": 30
+  },
+  {
+   "id": "reduce",
+   "bonus": 10
+  },
+  {
+   "id": "reduced",
+   "bonus": 30
+  },
+  {
+   "id": "reed",
+   "bonus": 0
+  },
+  {
+   "id": "reef",
+   "bonus": 0
+  },
+  {
+   "id": "ref",
+   "bonus": 0
+  },
+  {
+   "id": "refer",
+   "bonus": 0
+  },
+  {
+   "id": "referral",
+   "bonus": 60
+  },
+  {
+   "id": "referrer",
+   "bonus": 60
+  },
+  {
+   "id": "refetch",
+   "bonus": 30
+  },
+  {
+   "id": "refine",
+   "bonus": 10
+  },
+  {
+   "id": "reflect",
+   "bonus": 30
+  },
+  {
+   "id": "reframe",
+   "bonus": 30
+  },
+  {
+   "id": "refresh",
+   "bonus": 30
+  },
+  {
+   "id": "refund",
+   "bonus": 10
+  },
+  {
+   "id": "refuse",
+   "bonus": 10
+  },
+  {
+   "id": "refute",
+   "bonus": 10
+  },
+  {
+   "id": "regent",
+   "bonus": 10
+  },
+  {
+   "id": "region",
+   "bonus": 10
+  },
+  {
+   "id": "register",
+   "bonus": 60
+  },
+  {
+   "id": "registry",
+   "bonus": 60
+  },
+  {
+   "id": "regular",
+   "bonus": 30
+  },
+  {
+   "id": "rehearse",
+   "bonus": 60
+  },
+  {
+   "id": "reject",
+   "bonus": 10
+  },
+  {
+   "id": "rel",
+   "bonus": 0
+  },
+  {
+   "id": "relate",
+   "bonus": 10
+  },
+  {
+   "id": "related",
+   "bonus": 30
+  },
+  {
+   "id": "relation",
+   "bonus": 60
+  },
+  {
+   "id": "relative",
+   "bonus": 60
+  },
+  {
+   "id": "relax",
+   "bonus": 0
+  },
+  {
+   "id": "relaxed",
+   "bonus": 30
+  },
+  {
+   "id": "relay",
+   "bonus": 0
+  },
+  {
+   "id": "release",
+   "bonus": 30
+  },
+  {
+   "id": "relevant",
+   "bonus": 60
+  },
+  {
+   "id": "reliable",
+   "bonus": 60
+  },
+  {
+   "id": "reliably",
+   "bonus": 60
+  },
+  {
+   "id": "relight",
+   "bonus": 30
+  },
+  {
+   "id": "reload",
+   "bonus": 10
+  },
+  {
+   "id": "rely",
+   "bonus": 0
+  },
+  {
+   "id": "remain",
+   "bonus": 10
+  },
+  {
+   "id": "remains",
+   "bonus": 30
+  },
+  {
+   "id": "remarque",
+   "bonus": 60
+  },
+  {
+   "id": "remember",
+   "bonus": 60
+  },
+  {
+   "id": "remind",
+   "bonus": 10
+  },
+  {
+   "id": "reminder",
+   "bonus": 60
+  },
+  {
+   "id": "remote",
+   "bonus": 10
+  },
+  {
+   "id": "removal",
+   "bonus": 30
+  },
+  {
+   "id": "remove",
+   "bonus": 10
+  },
+  {
+   "id": "removed",
+   "bonus": 30
+  },
+  {
+   "id": "remover",
+   "bonus": 30
+  },
+  {
+   "id": "removing",
+   "bonus": 60
+  },
+  {
+   "id": "rename",
+   "bonus": 10
+  },
+  {
+   "id": "rend",
+   "bonus": 0
+  },
+  {
+   "id": "render",
+   "bonus": 10
+  },
+  {
+   "id": "renderer",
+   "bonus": 60
+  },
+  {
+   "id": "renew",
+   "bonus": 0
+  },
+  {
+   "id": "renk",
+   "bonus": 0
+  },
+  {
+   "id": "rent",
+   "bonus": 0
+  },
+  {
+   "id": "renvoy",
+   "bonus": 10
+  },
+  {
+   "id": "reopen",
+   "bonus": 10
+  },
+  {
+   "id": "reorder",
+   "bonus": 30
+  },
+  {
+   "id": "repair",
+   "bonus": 10
+  },
+  {
+   "id": "repeat",
+   "bonus": 10
+  },
+  {
+   "id": "repeated",
+   "bonus": 60
+  },
+  {
+   "id": "replace",
+   "bonus": 30
+  },
+  {
+   "id": "replay",
+   "bonus": 10
+  },
+  {
+   "id": "reply",
+   "bonus": 0
+  },
+  {
+   "id": "report",
+   "bonus": 10
+  },
+  {
+   "id": "reporter",
+   "bonus": 60
+  },
+  {
+   "id": "repost",
+   "bonus": 10
+  },
+  {
+   "id": "request",
+   "bonus": 30
+  },
+  {
+   "id": "require",
+   "bonus": 30
+  },
+  {
+   "id": "reraise",
+   "bonus": 30
+  },
+  {
+   "id": "rerun",
+   "bonus": 0
+  },
+  {
+   "id": "rescan",
+   "bonus": 10
+  },
+  {
+   "id": "rescore",
+   "bonus": 30
+  },
+  {
+   "id": "rescue",
+   "bonus": 10
+  },
+  {
+   "id": "research",
+   "bonus": 60
+  },
+  {
+   "id": "resend",
+   "bonus": 10
+  },
+  {
+   "id": "reserve",
+   "bonus": 30
+  },
+  {
+   "id": "reserved",
+   "bonus": 60
+  },
+  {
+   "id": "reset",
+   "bonus": 0
+  },
+  {
+   "id": "residual",
+   "bonus": 60
+  },
+  {
+   "id": "residue",
+   "bonus": 30
+  },
+  {
+   "id": "resist",
+   "bonus": 10
+  },
+  {
+   "id": "resize",
+   "bonus": 10
+  },
+  {
+   "id": "resolve",
+   "bonus": 30
+  },
+  {
+   "id": "resolved",
+   "bonus": 60
+  },
+  {
+   "id": "resolver",
+   "bonus": 60
+  },
+  {
+   "id": "resort",
+   "bonus": 10
+  },
+  {
+   "id": "resource",
+   "bonus": 60
+  },
+  {
+   "id": "resp",
+   "bonus": 0
+  },
+  {
+   "id": "respect",
+   "bonus": 30
+  },
+  {
+   "id": "respond",
+   "bonus": 30
+  },
+  {
+   "id": "response",
+   "bonus": 60
+  },
+  {
+   "id": "rest",
+   "bonus": 0
+  },
+  {
+   "id": "restart",
+   "bonus": 30
+  },
+  {
+   "id": "restate",
+   "bonus": 30
+  },
+  {
+   "id": "restore",
+   "bonus": 30
+  },
+  {
+   "id": "restrict",
+   "bonus": 60
+  },
+  {
+   "id": "restyle",
+   "bonus": 30
+  },
+  {
+   "id": "result",
+   "bonus": 10
+  },
+  {
+   "id": "resume",
+   "bonus": 10
+  },
+  {
+   "id": "resweep",
+   "bonus": 30
+  },
+  {
+   "id": "retain",
+   "bonus": 10
+  },
+  {
+   "id": "retire",
+   "bonus": 10
+  },
+  {
+   "id": "retired",
+   "bonus": 30
+  },
+  {
+   "id": "retiring",
+   "bonus": 60
+  },
+  {
+   "id": "retrieve",
+   "bonus": 60
+  },
+  {
+   "id": "retry",
+   "bonus": 0
+  },
+  {
+   "id": "retune",
+   "bonus": 10
+  },
+  {
+   "id": "return",
+   "bonus": 10
+  },
+  {
+   "id": "returned",
+   "bonus": 60
+  },
+  {
+   "id": "reunion",
+   "bonus": 30
+  },
+  {
+   "id": "reuse",
+   "bonus": 0
+  },
+  {
+   "id": "rev",
+   "bonus": 0
+  },
+  {
+   "id": "reveal",
+   "bonus": 10
+  },
+  {
+   "id": "revenant",
+   "bonus": 60
+  },
+  {
+   "id": "revenue",
+   "bonus": 30
+  },
+  {
+   "id": "reversal",
+   "bonus": 60
+  },
+  {
+   "id": "reverse",
+   "bonus": 30
+  },
+  {
+   "id": "reversed",
+   "bonus": 60
+  },
+  {
+   "id": "revert",
+   "bonus": 10
+  },
+  {
+   "id": "review",
+   "bonus": 10
+  },
+  {
+   "id": "revise",
+   "bonus": 10
+  },
+  {
+   "id": "reviser",
+   "bonus": 30
+  },
+  {
+   "id": "revision",
+   "bonus": 60
+  },
+  {
+   "id": "revisit",
+   "bonus": 30
+  },
+  {
+   "id": "revive",
+   "bonus": 10
+  },
+  {
+   "id": "revoke",
+   "bonus": 10
+  },
+  {
+   "id": "reward",
+   "bonus": 10
+  },
+  {
+   "id": "rework",
+   "bonus": 10
+  },
+  {
+   "id": "reworked",
+   "bonus": 60
+  },
+  {
+   "id": "rewrite",
+   "bonus": 30
+  },
+  {
+   "id": "rhythm",
+   "bonus": 10
+  },
+  {
+   "id": "ria",
+   "bonus": 0
+  },
+  {
+   "id": "rice",
+   "bonus": 0
+  },
+  {
+   "id": "rich",
+   "bonus": 0
+  },
+  {
+   "id": "rid",
+   "bonus": 0
+  },
+  {
+   "id": "riddle",
+   "bonus": 10
+  },
+  {
+   "id": "ride",
+   "bonus": 0
+  },
+  {
+   "id": "ridge",
+   "bonus": 0
+  },
+  {
+   "id": "riding",
+   "bonus": 10
+  },
+  {
+   "id": "riff",
+   "bonus": 0
+  },
+  {
+   "id": "rig",
+   "bonus": 0
+  },
+  {
+   "id": "rigging",
+   "bonus": 30
+  },
+  {
+   "id": "right",
+   "bonus": 0
+  },
+  {
+   "id": "ring",
+   "bonus": 0
+  },
+  {
+   "id": "rio",
+   "bonus": 0
+  },
+  {
+   "id": "rip",
+   "bonus": 0
+  },
+  {
+   "id": "ripe",
+   "bonus": 0
+  },
+  {
+   "id": "rise",
+   "bonus": 0
+  },
+  {
+   "id": "rising",
+   "bonus": 10
+  },
+  {
+   "id": "risk",
+   "bonus": 0
+  },
+  {
+   "id": "ritual",
+   "bonus": 10
+  },
+  {
+   "id": "river",
+   "bonus": 0
+  },
+  {
+   "id": "road",
+   "bonus": 0
+  },
+  {
+   "id": "roar",
+   "bonus": 0
+  },
+  {
+   "id": "roast",
+   "bonus": 0
+  },
+  {
+   "id": "robe",
+   "bonus": 0
+  },
+  {
+   "id": "robin",
+   "bonus": 0
+  },
+  {
+   "id": "robot",
+   "bonus": 0
+  },
+  {
+   "id": "rock",
+   "bonus": 0
+  },
+  {
+   "id": "rode",
+   "bonus": 0
+  },
+  {
+   "id": "roe",
+   "bonus": 0
+  },
+  {
+   "id": "role",
+   "bonus": 0
+  },
+  {
+   "id": "roll",
+   "bonus": 0
+  },
+  {
+   "id": "rollback",
+   "bonus": 60
+  },
+  {
+   "id": "rolled",
+   "bonus": 10
+  },
+  {
+   "id": "rolling",
+   "bonus": 30
+  },
+  {
+   "id": "room",
+   "bonus": 0
+  },
+  {
+   "id": "root",
+   "bonus": 0
+  },
+  {
+   "id": "rootling",
+   "bonus": 60
+  },
+  {
+   "id": "rope",
+   "bonus": 0
+  },
+  {
+   "id": "rose",
+   "bonus": 0
+  },
+  {
+   "id": "ross",
+   "bonus": 0
+  },
+  {
+   "id": "roster",
+   "bonus": 10
+  },
+  {
+   "id": "rot",
+   "bonus": 0
+  },
+  {
+   "id": "rota",
+   "bonus": 0
+  },
+  {
+   "id": "rotate",
+   "bonus": 10
+  },
+  {
+   "id": "rotated",
+   "bonus": 30
+  },
+  {
+   "id": "rotating",
+   "bonus": 60
+  },
+  {
+   "id": "rotation",
+   "bonus": 60
+  },
+  {
+   "id": "rotting",
+   "bonus": 30
+  },
+  {
+   "id": "rough",
+   "bonus": 0
+  },
+  {
+   "id": "roughly",
+   "bonus": 30
+  },
+  {
+   "id": "round",
+   "bonus": 0
+  },
+  {
+   "id": "rounded",
+   "bonus": 30
+  },
+  {
+   "id": "rounding",
+   "bonus": 60
+  },
+  {
+   "id": "route",
+   "bonus": 0
+  },
+  {
+   "id": "router",
+   "bonus": 10
+  },
+  {
+   "id": "routine",
+   "bonus": 30
+  },
+  {
+   "id": "routing",
+   "bonus": 30
+  },
+  {
+   "id": "row",
+   "bonus": 0
+  },
+  {
+   "id": "rubber",
+   "bonus": 10
+  },
+  {
+   "id": "ruby",
+   "bonus": 0
+  },
+  {
+   "id": "ruined",
+   "bonus": 10
+  },
+  {
+   "id": "rule",
+   "bonus": 0
+  },
+  {
+   "id": "ruling",
+   "bonus": 10
+  },
+  {
+   "id": "run",
+   "bonus": 0
+  },
+  {
+   "id": "rune",
+   "bonus": 0
+  },
+  {
+   "id": "rung",
+   "bonus": 0
+  },
+  {
+   "id": "runner",
+   "bonus": 10
+  },
+  {
+   "id": "running",
+   "bonus": 30
+  },
+  {
+   "id": "runoff",
+   "bonus": 10
+  },
+  {
+   "id": "runway",
+   "bonus": 10
+  },
+  {
+   "id": "rusk",
+   "bonus": 0
+  },
+  {
+   "id": "rust",
+   "bonus": 0
+  },
+  {
+   "id": "rye",
+   "bonus": 0
+  },
+  {
+   "id": "sack",
+   "bonus": 0
+  },
+  {
+   "id": "safe",
+   "bonus": 0
+  },
+  {
+   "id": "safely",
+   "bonus": 10
+  },
+  {
+   "id": "safety",
+   "bonus": 10
+  },
+  {
+   "id": "saga",
+   "bonus": 0
+  },
+  {
+   "id": "sage",
+   "bonus": 0
+  },
+  {
+   "id": "said",
+   "bonus": 0
+  },
+  {
+   "id": "sail",
+   "bonus": 0
+  },
+  {
+   "id": "sailed",
+   "bonus": 10
+  },
+  {
+   "id": "sake",
+   "bonus": 0
+  },
+  {
+   "id": "sale",
+   "bonus": 0
+  },
+  {
+   "id": "salt",
+   "bonus": 0
+  },
+  {
+   "id": "salvo",
+   "bonus": 0
+  },
+  {
+   "id": "sam",
+   "bonus": 0
+  },
+  {
+   "id": "same",
+   "bonus": 0
+  },
+  {
+   "id": "sample",
+   "bonus": 10
+  },
+  {
+   "id": "sampler",
+   "bonus": 30
+  },
+  {
+   "id": "sampling",
+   "bonus": 60
+  },
+  {
+   "id": "sand",
+   "bonus": 0
+  },
+  {
+   "id": "sandbox",
+   "bonus": 30
+  },
+  {
+   "id": "sane",
+   "bonus": 0
+  },
+  {
+   "id": "sanitize",
+   "bonus": 60
+  },
+  {
+   "id": "sanity",
+   "bonus": 10
+  },
+  {
+   "id": "sans",
+   "bonus": 0
+  },
+  {
+   "id": "sat",
+   "bonus": 0
+  },
+  {
+   "id": "satisfy",
+   "bonus": 30
+  },
+  {
+   "id": "sausage",
+   "bonus": 30
+  },
+  {
+   "id": "save",
+   "bonus": 0
+  },
+  {
+   "id": "saved",
+   "bonus": 0
+  },
+  {
+   "id": "saving",
+   "bonus": 10
+  },
+  {
+   "id": "saw",
+   "bonus": 0
+  },
+  {
+   "id": "say",
+   "bonus": 0
+  },
+  {
+   "id": "saying",
+   "bonus": 10
+  },
+  {
+   "id": "scala",
+   "bonus": 0
+  },
+  {
+   "id": "scalar",
+   "bonus": 10
+  },
+  {
+   "id": "scale",
+   "bonus": 0
+  },
+  {
+   "id": "scaled",
+   "bonus": 10
+  },
+  {
+   "id": "scales",
+   "bonus": 10
+  },
+  {
+   "id": "scaling",
+   "bonus": 30
+  },
+  {
+   "id": "scalpel",
+   "bonus": 30
+  },
+  {
+   "id": "scan",
+   "bonus": 0
+  },
+  {
+   "id": "scanner",
+   "bonus": 30
+  },
+  {
+   "id": "scanning",
+   "bonus": 60
+  },
+  {
+   "id": "scarce",
+   "bonus": 10
+  },
+  {
+   "id": "scarcity",
+   "bonus": 60
+  },
+  {
+   "id": "scarf",
+   "bonus": 0
+  },
+  {
+   "id": "scarlet",
+   "bonus": 30
+  },
+  {
+   "id": "scena",
+   "bonus": 0
+  },
+  {
+   "id": "scene",
+   "bonus": 0
+  },
+  {
+   "id": "schedule",
+   "bonus": 60
+  },
+  {
+   "id": "schema",
+   "bonus": 10
+  },
+  {
+   "id": "scheme",
+   "bonus": 10
+  },
+  {
+   "id": "scope",
+   "bonus": 0
+  },
+  {
+   "id": "score",
+   "bonus": 0
+  },
+  {
+   "id": "scored",
+   "bonus": 10
+  },
+  {
+   "id": "scoring",
+   "bonus": 30
+  },
+  {
+   "id": "scram",
+   "bonus": 0
+  },
+  {
+   "id": "scrape",
+   "bonus": 10
+  },
+  {
+   "id": "scraped",
+   "bonus": 30
+  },
+  {
+   "id": "scraper",
+   "bonus": 30
+  },
+  {
+   "id": "scraping",
+   "bonus": 60
+  },
+  {
+   "id": "scratch",
+   "bonus": 30
+  },
+  {
+   "id": "screen",
+   "bonus": 10
+  },
+  {
+   "id": "script",
+   "bonus": 10
+  },
+  {
+   "id": "scroll",
+   "bonus": 10
+  },
+  {
+   "id": "scrolled",
+   "bonus": 60
+  },
+  {
+   "id": "sea",
+   "bonus": 0
+  },
+  {
+   "id": "seal",
+   "bonus": 0
+  },
+  {
+   "id": "sealed",
+   "bonus": 10
+  },
+  {
+   "id": "seam",
+   "bonus": 0
+  },
+  {
+   "id": "search",
+   "bonus": 10
+  },
+  {
+   "id": "seat",
+   "bonus": 0
+  },
+  {
+   "id": "sec",
+   "bonus": 0
+  },
+  {
+   "id": "second",
+   "bonus": 10
+  },
+  {
+   "id": "seconde",
+   "bonus": 30
+  },
+  {
+   "id": "secret",
+   "bonus": 10
+  },
+  {
+   "id": "section",
+   "bonus": 30
+  },
+  {
+   "id": "secure",
+   "bonus": 10
+  },
+  {
+   "id": "securely",
+   "bonus": 60
+  },
+  {
+   "id": "security",
+   "bonus": 60
+  },
+  {
+   "id": "see",
+   "bonus": 0
+  },
+  {
+   "id": "seed",
+   "bonus": 0
+  },
+  {
+   "id": "seeded",
+   "bonus": 10
+  },
+  {
+   "id": "seeing",
+   "bonus": 10
+  },
+  {
+   "id": "seen",
+   "bonus": 0
+  },
+  {
+   "id": "seg",
+   "bonus": 0
+  },
+  {
+   "id": "segment",
+   "bonus": 30
+  },
+  {
+   "id": "seine",
+   "bonus": 0
+  },
+  {
+   "id": "select",
+   "bonus": 10
+  },
+  {
+   "id": "selected",
+   "bonus": 60
+  },
+  {
+   "id": "selector",
+   "bonus": 60
+  },
+  {
+   "id": "self",
+   "bonus": 0
+  },
+  {
+   "id": "sell",
+   "bonus": 0
+  },
+  {
+   "id": "selling",
+   "bonus": 30
+  },
+  {
+   "id": "semantic",
+   "bonus": 60
+  },
+  {
+   "id": "seme",
+   "bonus": 0
+  },
+  {
+   "id": "send",
+   "bonus": 0
+  },
+  {
+   "id": "sendable",
+   "bonus": 60
+  },
+  {
+   "id": "sender",
+   "bonus": 10
+  },
+  {
+   "id": "sending",
+   "bonus": 30
+  },
+  {
+   "id": "senior",
+   "bonus": 10
+  },
+  {
+   "id": "sense",
+   "bonus": 0
+  },
+  {
+   "id": "sent",
+   "bonus": 0
+  },
+  {
+   "id": "sentence",
+   "bonus": 60
+  },
+  {
+   "id": "sentinel",
+   "bonus": 60
+  },
+  {
+   "id": "separate",
+   "bonus": 60
+  },
+  {
+   "id": "sequence",
+   "bonus": 60
+  },
+  {
+   "id": "ser",
+   "bonus": 0
+  },
+  {
+   "id": "serial",
+   "bonus": 10
+  },
+  {
+   "id": "series",
+   "bonus": 10
+  },
+  {
+   "id": "serious",
+   "bonus": 30
+  },
+  {
+   "id": "servant",
+   "bonus": 30
+  },
+  {
+   "id": "serve",
+   "bonus": 0
+  },
+  {
+   "id": "server",
+   "bonus": 10
+  },
+  {
+   "id": "service",
+   "bonus": 30
+  },
+  {
+   "id": "serving",
+   "bonus": 30
+  },
+  {
+   "id": "session",
+   "bonus": 30
+  },
+  {
+   "id": "sessions",
+   "bonus": 60
+  },
+  {
+   "id": "set",
+   "bonus": 0
+  },
+  {
+   "id": "settable",
+   "bonus": 60
+  },
+  {
+   "id": "setting",
+   "bonus": 30
+  },
+  {
+   "id": "settled",
+   "bonus": 30
+  },
+  {
+   "id": "setup",
+   "bonus": 0
+  },
+  {
+   "id": "seven",
+   "bonus": 0
+  },
+  {
+   "id": "seventh",
+   "bonus": 30
+  },
+  {
+   "id": "several",
+   "bonus": 30
+  },
+  {
+   "id": "severely",
+   "bonus": 60
+  },
+  {
+   "id": "sexual",
+   "bonus": 10
+  },
+  {
+   "id": "sha",
+   "bonus": 0
+  },
+  {
+   "id": "shade",
+   "bonus": 0
+  },
+  {
+   "id": "shaded",
+   "bonus": 10
+  },
+  {
+   "id": "shader",
+   "bonus": 10
+  },
+  {
+   "id": "shadow",
+   "bonus": 10
+  },
+  {
+   "id": "shah",
+   "bonus": 0
+  },
+  {
+   "id": "shake",
+   "bonus": 0
+  },
+  {
+   "id": "shakeout",
+   "bonus": 60
+  },
+  {
+   "id": "shall",
+   "bonus": 0
+  },
+  {
+   "id": "shallow",
+   "bonus": 30
+  },
+  {
+   "id": "shape",
+   "bonus": 0
+  },
+  {
+   "id": "shaped",
+   "bonus": 10
+  },
+  {
+   "id": "share",
+   "bonus": 0
+  },
+  {
+   "id": "sharp",
+   "bonus": 0
+  },
+  {
+   "id": "sharper",
+   "bonus": 30
+  },
+  {
+   "id": "she",
+   "bonus": 0
+  },
+  {
+   "id": "sheep",
+   "bonus": 0
+  },
+  {
+   "id": "sheet",
+   "bonus": 0
+  },
+  {
+   "id": "shelf",
+   "bonus": 0
+  },
+  {
+   "id": "shell",
+   "bonus": 0
+  },
+  {
+   "id": "shield",
+   "bonus": 10
+  },
+  {
+   "id": "shift",
+   "bonus": 0
+  },
+  {
+   "id": "shifting",
+   "bonus": 60
+  },
+  {
+   "id": "shim",
+   "bonus": 0
+  },
+  {
+   "id": "shine",
+   "bonus": 0
+  },
+  {
+   "id": "ship",
+   "bonus": 0
+  },
+  {
+   "id": "shipped",
+   "bonus": 30
+  },
+  {
+   "id": "shipping",
+   "bonus": 60
+  },
+  {
+   "id": "shirt",
+   "bonus": 0
+  },
+  {
+   "id": "shoe",
+   "bonus": 0
+  },
+  {
+   "id": "shoot",
+   "bonus": 0
+  },
+  {
+   "id": "shop",
+   "bonus": 0
+  },
+  {
+   "id": "shore",
+   "bonus": 0
+  },
+  {
+   "id": "short",
+   "bonus": 0
+  },
+  {
+   "id": "shorter",
+   "bonus": 30
+  },
+  {
+   "id": "shot",
+   "bonus": 0
+  },
+  {
+   "id": "should",
+   "bonus": 10
+  },
+  {
+   "id": "shoulder",
+   "bonus": 60
+  },
+  {
+   "id": "shout",
+   "bonus": 0
+  },
+  {
+   "id": "show",
+   "bonus": 0
+  },
+  {
+   "id": "showing",
+   "bonus": 30
+  },
+  {
+   "id": "shown",
+   "bonus": 0
+  },
+  {
+   "id": "shrine",
+   "bonus": 10
+  },
+  {
+   "id": "shrink",
+   "bonus": 10
+  },
+  {
+   "id": "shut",
+   "bonus": 0
+  },
+  {
+   "id": "shutdown",
+   "bonus": 60
+  },
+  {
+   "id": "sibling",
+   "bonus": 30
+  },
+  {
+   "id": "sick",
+   "bonus": 0
+  },
+  {
+   "id": "side",
+   "bonus": 0
+  },
+  {
+   "id": "sided",
+   "bonus": 0
+  },
+  {
+   "id": "sides",
+   "bonus": 0
+  },
+  {
+   "id": "sie",
+   "bonus": 0
+  },
+  {
+   "id": "sig",
+   "bonus": 0
+  },
+  {
+   "id": "sight",
+   "bonus": 0
+  },
+  {
+   "id": "sigil",
+   "bonus": 0
+  },
+  {
+   "id": "sign",
+   "bonus": 0
+  },
+  {
+   "id": "signal",
+   "bonus": 10
+  },
+  {
+   "id": "signer",
+   "bonus": 10
+  },
+  {
+   "id": "silence",
+   "bonus": 30
+  },
+  {
+   "id": "silent",
+   "bonus": 10
+  },
+  {
+   "id": "silently",
+   "bonus": 60
+  },
+  {
+   "id": "silicon",
+   "bonus": 30
+  },
+  {
+   "id": "silver",
+   "bonus": 10
+  },
+  {
+   "id": "similar",
+   "bonus": 30
+  },
+  {
+   "id": "simple",
+   "bonus": 10
+  },
+  {
+   "id": "simpler",
+   "bonus": 30
+  },
+  {
+   "id": "simplify",
+   "bonus": 60
+  },
+  {
+   "id": "simply",
+   "bonus": 10
+  },
+  {
+   "id": "sin",
+   "bonus": 0
+  },
+  {
+   "id": "since",
+   "bonus": 0
+  },
+  {
+   "id": "sind",
+   "bonus": 0
+  },
+  {
+   "id": "sing",
+   "bonus": 0
+  },
+  {
+   "id": "singing",
+   "bonus": 30
+  },
+  {
+   "id": "single",
+   "bonus": 10
+  },
+  {
+   "id": "sister",
+   "bonus": 10
+  },
+  {
+   "id": "sit",
+   "bonus": 0
+  },
+  {
+   "id": "site",
+   "bonus": 0
+  },
+  {
+   "id": "sitting",
+   "bonus": 30
+  },
+  {
+   "id": "six",
+   "bonus": 0
+  },
+  {
+   "id": "sixteen",
+   "bonus": 30
+  },
+  {
+   "id": "size",
+   "bonus": 0
+  },
+  {
+   "id": "sized",
+   "bonus": 0
+  },
+  {
+   "id": "sizes",
+   "bonus": 0
+  },
+  {
+   "id": "sizing",
+   "bonus": 10
+  },
+  {
+   "id": "skeleton",
+   "bonus": 60
+  },
+  {
+   "id": "sketch",
+   "bonus": 10
+  },
+  {
+   "id": "skiff",
+   "bonus": 0
+  },
+  {
+   "id": "skill",
+   "bonus": 0
+  },
+  {
+   "id": "skin",
+   "bonus": 0
+  },
+  {
+   "id": "skip",
+   "bonus": 0
+  },
+  {
+   "id": "skipping",
+   "bonus": 60
+  },
+  {
+   "id": "sky",
+   "bonus": 0
+  },
+  {
+   "id": "slack",
+   "bonus": 0
+  },
+  {
+   "id": "slash",
+   "bonus": 0
+  },
+  {
+   "id": "slate",
+   "bonus": 0
+  },
+  {
+   "id": "sleep",
+   "bonus": 0
+  },
+  {
+   "id": "slice",
+   "bonus": 0
+  },
+  {
+   "id": "sliced",
+   "bonus": 10
+  },
+  {
+   "id": "slicing",
+   "bonus": 30
+  },
+  {
+   "id": "slide",
+   "bonus": 0
+  },
+  {
+   "id": "slightly",
+   "bonus": 60
+  },
+  {
+   "id": "slime",
+   "bonus": 0
+  },
+  {
+   "id": "slip",
+   "bonus": 0
+  },
+  {
+   "id": "slot",
+   "bonus": 0
+  },
+  {
+   "id": "slotted",
+   "bonus": 30
+  },
+  {
+   "id": "slow",
+   "bonus": 0
+  },
+  {
+   "id": "sludge",
+   "bonus": 10
+  },
+  {
+   "id": "slug",
+   "bonus": 0
+  },
+  {
+   "id": "sluice",
+   "bonus": 10
+  },
+  {
+   "id": "small",
+   "bonus": 0
+  },
+  {
+   "id": "smaller",
+   "bonus": 30
+  },
+  {
+   "id": "smart",
+   "bonus": 0
+  },
+  {
+   "id": "smith",
+   "bonus": 0
+  },
+  {
+   "id": "smoke",
+   "bonus": 0
+  },
+  {
+   "id": "snake",
+   "bonus": 0
+  },
+  {
+   "id": "snapshot",
+   "bonus": 60
+  },
+  {
+   "id": "snippet",
+   "bonus": 30
+  },
+  {
+   "id": "snooze",
+   "bonus": 10
+  },
+  {
+   "id": "snow",
+   "bonus": 0
+  },
+  {
+   "id": "soak",
+   "bonus": 0
+  },
+  {
+   "id": "social",
+   "bonus": 10
+  },
+  {
+   "id": "society",
+   "bonus": 30
+  },
+  {
+   "id": "sock",
+   "bonus": 0
+  },
+  {
+   "id": "socket",
+   "bonus": 10
+  },
+  {
+   "id": "soft",
+   "bonus": 0
+  },
+  {
+   "id": "software",
+   "bonus": 60
+  },
+  {
+   "id": "sol",
+   "bonus": 0
+  },
+  {
+   "id": "sola",
+   "bonus": 0
+  },
+  {
+   "id": "sole",
+   "bonus": 0
+  },
+  {
+   "id": "solely",
+   "bonus": 10
+  },
+  {
+   "id": "solid",
+   "bonus": 0
+  },
+  {
+   "id": "solo",
+   "bonus": 0
+  },
+  {
+   "id": "solution",
+   "bonus": 60
+  },
+  {
+   "id": "solve",
+   "bonus": 0
+  },
+  {
+   "id": "some",
+   "bonus": 0
+  },
+  {
+   "id": "somebody",
+   "bonus": 60
+  },
+  {
+   "id": "someday",
+   "bonus": 30
+  },
+  {
+   "id": "someone",
+   "bonus": 30
+  },
+  {
+   "id": "son",
+   "bonus": 0
+  },
+  {
+   "id": "song",
+   "bonus": 0
+  },
+  {
+   "id": "sonnet",
+   "bonus": 10
+  },
+  {
+   "id": "soon",
+   "bonus": 0
+  },
+  {
+   "id": "sooner",
+   "bonus": 10
+  },
+  {
+   "id": "sorry",
+   "bonus": 0
+  },
+  {
+   "id": "sort",
+   "bonus": 0
+  },
+  {
+   "id": "sortable",
+   "bonus": 60
+  },
+  {
+   "id": "sorted",
+   "bonus": 10
+  },
+  {
+   "id": "sortie",
+   "bonus": 10
+  },
+  {
+   "id": "sound",
+   "bonus": 0
+  },
+  {
+   "id": "sounding",
+   "bonus": 60
+  },
+  {
+   "id": "soup",
+   "bonus": 0
+  },
+  {
+   "id": "source",
+   "bonus": 10
+  },
+  {
+   "id": "south",
+   "bonus": 0
+  },
+  {
+   "id": "space",
+   "bonus": 0
+  },
+  {
+   "id": "spacing",
+   "bonus": 30
+  },
+  {
+   "id": "spacious",
+   "bonus": 60
+  },
+  {
+   "id": "spam",
+   "bonus": 0
+  },
+  {
+   "id": "span",
+   "bonus": 0
+  },
+  {
+   "id": "spare",
+   "bonus": 0
+  },
+  {
+   "id": "spark",
+   "bonus": 0
+  },
+  {
+   "id": "sparkle",
+   "bonus": 30
+  },
+  {
+   "id": "sparrow",
+   "bonus": 30
+  },
+  {
+   "id": "sparse",
+   "bonus": 10
+  },
+  {
+   "id": "spawn",
+   "bonus": 0
+  },
+  {
+   "id": "speak",
+   "bonus": 0
+  },
+  {
+   "id": "speaker",
+   "bonus": 30
+  },
+  {
+   "id": "speaking",
+   "bonus": 60
+  },
+  {
+   "id": "spear",
+   "bonus": 0
+  },
+  {
+   "id": "spec",
+   "bonus": 0
+  },
+  {
+   "id": "special",
+   "bonus": 30
+  },
+  {
+   "id": "specific",
+   "bonus": 60
+  },
+  {
+   "id": "specify",
+   "bonus": 30
+  },
+  {
+   "id": "specs",
+   "bonus": 0
+  },
+  {
+   "id": "speech",
+   "bonus": 10
+  },
+  {
+   "id": "speed",
+   "bonus": 0
+  },
+  {
+   "id": "spell",
+   "bonus": 0
+  },
+  {
+   "id": "spelling",
+   "bonus": 60
+  },
+  {
+   "id": "spend",
+   "bonus": 0
+  },
+  {
+   "id": "spending",
+   "bonus": 60
+  },
+  {
+   "id": "spent",
+   "bonus": 0
+  },
+  {
+   "id": "spice",
+   "bonus": 0
+  },
+  {
+   "id": "spider",
+   "bonus": 10
+  },
+  {
+   "id": "spike",
+   "bonus": 0
+  },
+  {
+   "id": "spiky",
+   "bonus": 0
+  },
+  {
+   "id": "spin",
+   "bonus": 0
+  },
+  {
+   "id": "spine",
+   "bonus": 0
+  },
+  {
+   "id": "spinner",
+   "bonus": 30
+  },
+  {
+   "id": "spinning",
+   "bonus": 60
+  },
+  {
+   "id": "spirit",
+   "bonus": 10
+  },
+  {
+   "id": "splice",
+   "bonus": 10
+  },
+  {
+   "id": "split",
+   "bonus": 0
+  },
+  {
+   "id": "spoke",
+   "bonus": 0
+  },
+  {
+   "id": "spoken",
+   "bonus": 10
+  },
+  {
+   "id": "sponsor",
+   "bonus": 30
+  },
+  {
+   "id": "spoon",
+   "bonus": 0
+  },
+  {
+   "id": "spot",
+   "bonus": 0
+  },
+  {
+   "id": "spray",
+   "bonus": 0
+  },
+  {
+   "id": "spread",
+   "bonus": 10
+  },
+  {
+   "id": "spring",
+   "bonus": 10
+  },
+  {
+   "id": "sprint",
+   "bonus": 10
+  },
+  {
+   "id": "sprite",
+   "bonus": 10
+  },
+  {
+   "id": "square",
+   "bonus": 10
+  },
+  {
+   "id": "squire",
+   "bonus": 10
+  },
+  {
+   "id": "stable",
+   "bonus": 10
+  },
+  {
+   "id": "stack",
+   "bonus": 0
+  },
+  {
+   "id": "staff",
+   "bonus": 0
+  },
+  {
+   "id": "stage",
+   "bonus": 0
+  },
+  {
+   "id": "staged",
+   "bonus": 10
+  },
+  {
+   "id": "stagger",
+   "bonus": 30
+  },
+  {
+   "id": "staging",
+   "bonus": 30
+  },
+  {
+   "id": "stair",
+   "bonus": 0
+  },
+  {
+   "id": "stale",
+   "bonus": 0
+  },
+  {
+   "id": "stall",
+   "bonus": 0
+  },
+  {
+   "id": "stamp",
+   "bonus": 0
+  },
+  {
+   "id": "stamping",
+   "bonus": 60
+  },
+  {
+   "id": "stance",
+   "bonus": 10
+  },
+  {
+   "id": "stand",
+   "bonus": 0
+  },
+  {
+   "id": "standard",
+   "bonus": 60
+  },
+  {
+   "id": "standing",
+   "bonus": 60
+  },
+  {
+   "id": "star",
+   "bonus": 0
+  },
+  {
+   "id": "stark",
+   "bonus": 0
+  },
+  {
+   "id": "starred",
+   "bonus": 30
+  },
+  {
+   "id": "start",
+   "bonus": 0
+  },
+  {
+   "id": "starting",
+   "bonus": 60
+  },
+  {
+   "id": "starved",
+   "bonus": 30
+  },
+  {
+   "id": "stash",
+   "bonus": 0
+  },
+  {
+   "id": "state",
+   "bonus": 0
+  },
+  {
+   "id": "stated",
+   "bonus": 10
+  },
+  {
+   "id": "static",
+   "bonus": 10
+  },
+  {
+   "id": "station",
+   "bonus": 30
+  },
+  {
+   "id": "status",
+   "bonus": 10
+  },
+  {
+   "id": "stay",
+   "bonus": 0
+  },
+  {
+   "id": "stayed",
+   "bonus": 10
+  },
+  {
+   "id": "stays",
+   "bonus": 0
+  },
+  {
+   "id": "steady",
+   "bonus": 10
+  },
+  {
+   "id": "stealth",
+   "bonus": 30
+  },
+  {
+   "id": "steel",
+   "bonus": 0
+  },
+  {
+   "id": "steer",
+   "bonus": 0
+  },
+  {
+   "id": "stem",
+   "bonus": 0
+  },
+  {
+   "id": "step",
+   "bonus": 0
+  },
+  {
+   "id": "stepped",
+   "bonus": 30
+  },
+  {
+   "id": "stepper",
+   "bonus": 30
+  },
+  {
+   "id": "stepping",
+   "bonus": 60
+  },
+  {
+   "id": "stew",
+   "bonus": 0
+  },
+  {
+   "id": "stick",
+   "bonus": 0
+  },
+  {
+   "id": "sticker",
+   "bonus": 30
+  },
+  {
+   "id": "sticks",
+   "bonus": 10
+  },
+  {
+   "id": "sticky",
+   "bonus": 10
+  },
+  {
+   "id": "stile",
+   "bonus": 0
+  },
+  {
+   "id": "still",
+   "bonus": 0
+  },
+  {
+   "id": "stint",
+   "bonus": 0
+  },
+  {
+   "id": "stock",
+   "bonus": 0
+  },
+  {
+   "id": "stone",
+   "bonus": 0
+  },
+  {
+   "id": "stood",
+   "bonus": 0
+  },
+  {
+   "id": "stop",
+   "bonus": 0
+  },
+  {
+   "id": "stopped",
+   "bonus": 30
+  },
+  {
+   "id": "storage",
+   "bonus": 30
+  },
+  {
+   "id": "store",
+   "bonus": 0
+  },
+  {
+   "id": "storm",
+   "bonus": 0
+  },
+  {
+   "id": "story",
+   "bonus": 0
+  },
+  {
+   "id": "stra",
+   "bonus": 0
+  },
+  {
+   "id": "straight",
+   "bonus": 60
+  },
+  {
+   "id": "stranger",
+   "bonus": 60
+  },
+  {
+   "id": "strategy",
+   "bonus": 60
+  },
+  {
+   "id": "stray",
+   "bonus": 0
+  },
+  {
+   "id": "streak",
+   "bonus": 10
+  },
+  {
+   "id": "stream",
+   "bonus": 10
+  },
+  {
+   "id": "street",
+   "bonus": 10
+  },
+  {
+   "id": "strength",
+   "bonus": 60
+  },
+  {
+   "id": "stretch",
+   "bonus": 30
+  },
+  {
+   "id": "strict",
+   "bonus": 10
+  },
+  {
+   "id": "strictly",
+   "bonus": 60
+  },
+  {
+   "id": "stride",
+   "bonus": 10
+  },
+  {
+   "id": "strike",
+   "bonus": 10
+  },
+  {
+   "id": "string",
+   "bonus": 10
+  },
+  {
+   "id": "strip",
+   "bonus": 0
+  },
+  {
+   "id": "stripe",
+   "bonus": 10
+  },
+  {
+   "id": "stripped",
+   "bonus": 60
+  },
+  {
+   "id": "strong",
+   "bonus": 10
+  },
+  {
+   "id": "strongly",
+   "bonus": 60
+  },
+  {
+   "id": "struggle",
+   "bonus": 60
+  },
+  {
+   "id": "stub",
+   "bonus": 0
+  },
+  {
+   "id": "stubbed",
+   "bonus": 30
+  },
+  {
+   "id": "stuck",
+   "bonus": 0
+  },
+  {
+   "id": "studio",
+   "bonus": 10
+  },
+  {
+   "id": "study",
+   "bonus": 0
+  },
+  {
+   "id": "stuff",
+   "bonus": 0
+  },
+  {
+   "id": "style",
+   "bonus": 0
+  },
+  {
+   "id": "styling",
+   "bonus": 30
+  },
+  {
+   "id": "sub",
+   "bonus": 0
+  },
+  {
+   "id": "subclass",
+   "bonus": 60
+  },
+  {
+   "id": "subgroup",
+   "bonus": 60
+  },
+  {
+   "id": "subject",
+   "bonus": 30
+  },
+  {
+   "id": "submit",
+   "bonus": 10
+  },
+  {
+   "id": "subset",
+   "bonus": 10
+  },
+  {
+   "id": "subtle",
+   "bonus": 10
+  },
+  {
+   "id": "subtract",
+   "bonus": 60
+  },
+  {
+   "id": "subtype",
+   "bonus": 30
+  },
+  {
+   "id": "succeed",
+   "bonus": 30
+  },
+  {
+   "id": "success",
+   "bonus": 30
+  },
+  {
+   "id": "such",
+   "bonus": 0
+  },
+  {
+   "id": "suck",
+   "bonus": 0
+  },
+  {
+   "id": "suffix",
+   "bonus": 10
+  },
+  {
+   "id": "sugar",
+   "bonus": 0
+  },
+  {
+   "id": "suggest",
+   "bonus": 30
+  },
+  {
+   "id": "suitable",
+   "bonus": 60
+  },
+  {
+   "id": "suite",
+   "bonus": 0
+  },
+  {
+   "id": "sull",
+   "bonus": 0
+  },
+  {
+   "id": "sum",
+   "bonus": 0
+  },
+  {
+   "id": "summary",
+   "bonus": 30
+  },
+  {
+   "id": "summed",
+   "bonus": 10
+  },
+  {
+   "id": "sun",
+   "bonus": 0
+  },
+  {
+   "id": "sung",
+   "bonus": 0
+  },
+  {
+   "id": "sup",
+   "bonus": 0
+  },
+  {
+   "id": "super",
+   "bonus": 0
+  },
+  {
+   "id": "superior",
+   "bonus": 60
+  },
+  {
+   "id": "supply",
+   "bonus": 10
+  },
+  {
+   "id": "support",
+   "bonus": 30
+  },
+  {
+   "id": "supposed",
+   "bonus": 60
+  },
+  {
+   "id": "suppress",
+   "bonus": 60
+  },
+  {
+   "id": "sur",
+   "bonus": 0
+  },
+  {
+   "id": "sure",
+   "bonus": 0
+  },
+  {
+   "id": "surface",
+   "bonus": 30
+  },
+  {
+   "id": "surfaced",
+   "bonus": 60
+  },
+  {
+   "id": "surprise",
+   "bonus": 60
+  },
+  {
+   "id": "survey",
+   "bonus": 10
+  },
+  {
+   "id": "survive",
+   "bonus": 30
+  },
+  {
+   "id": "survivor",
+   "bonus": 60
+  },
+  {
+   "id": "suspend",
+   "bonus": 30
+  },
+  {
+   "id": "swallow",
+   "bonus": 30
+  },
+  {
+   "id": "swamp",
+   "bonus": 0
+  },
+  {
+   "id": "swan",
+   "bonus": 0
+  },
+  {
+   "id": "swap",
+   "bonus": 0
+  },
+  {
+   "id": "swapping",
+   "bonus": 60
+  },
+  {
+   "id": "sweep",
+   "bonus": 0
+  },
+  {
+   "id": "sweeping",
+   "bonus": 60
+  },
+  {
+   "id": "sweet",
+   "bonus": 0
+  },
+  {
+   "id": "swept",
+   "bonus": 0
+  },
+  {
+   "id": "swift",
+   "bonus": 0
+  },
+  {
+   "id": "swim",
+   "bonus": 0
+  },
+  {
+   "id": "swing",
+   "bonus": 0
+  },
+  {
+   "id": "swipe",
+   "bonus": 0
+  },
+  {
+   "id": "switch",
+   "bonus": 10
+  },
+  {
+   "id": "switched",
+   "bonus": 60
+  },
+  {
+   "id": "sword",
+   "bonus": 0
+  },
+  {
+   "id": "symbol",
+   "bonus": 10
+  },
+  {
+   "id": "sync",
+   "bonus": 0
+  },
+  {
+   "id": "syntax",
+   "bonus": 10
+  },
+  {
+   "id": "system",
+   "bonus": 10
+  },
+  {
+   "id": "tab",
+   "bonus": 0
+  },
+  {
+   "id": "table",
+   "bonus": 0
+  },
+  {
+   "id": "tables",
+   "bonus": 10
+  },
+  {
+   "id": "tackle",
+   "bonus": 10
+  },
+  {
+   "id": "tactical",
+   "bonus": 60
+  },
+  {
+   "id": "tag",
+   "bonus": 0
+  },
+  {
+   "id": "tagged",
+   "bonus": 10
+  },
+  {
+   "id": "tail",
+   "bonus": 0
+  },
+  {
+   "id": "taille",
+   "bonus": 10
+  },
+  {
+   "id": "take",
+   "bonus": 0
+  },
+  {
+   "id": "taken",
+   "bonus": 0
+  },
+  {
+   "id": "taking",
+   "bonus": 10
+  },
+  {
+   "id": "tal",
+   "bonus": 0
+  },
+  {
+   "id": "talbot",
+   "bonus": 10
+  },
+  {
+   "id": "tale",
+   "bonus": 0
+  },
+  {
+   "id": "talk",
+   "bonus": 0
+  },
+  {
+   "id": "talking",
+   "bonus": 30
+  },
+  {
+   "id": "tall",
+   "bonus": 0
+  },
+  {
+   "id": "tam",
+   "bonus": 0
+  },
+  {
+   "id": "tame",
+   "bonus": 0
+  },
+  {
+   "id": "tan",
+   "bonus": 0
+  },
+  {
+   "id": "tane",
+   "bonus": 0
+  },
+  {
+   "id": "tank",
+   "bonus": 0
+  },
+  {
+   "id": "tap",
+   "bonus": 0
+  },
+  {
+   "id": "tar",
+   "bonus": 0
+  },
+  {
+   "id": "taraf",
+   "bonus": 0
+  },
+  {
+   "id": "tarea",
+   "bonus": 0
+  },
+  {
+   "id": "tarefa",
+   "bonus": 10
+  },
+  {
+   "id": "target",
+   "bonus": 10
+  },
+  {
+   "id": "targeted",
+   "bonus": 60
+  },
+  {
+   "id": "task",
+   "bonus": 0
+  },
+  {
+   "id": "taste",
+   "bonus": 0
+  },
+  {
+   "id": "taught",
+   "bonus": 10
+  },
+  {
+   "id": "tavern",
+   "bonus": 10
+  },
+  {
+   "id": "tax",
+   "bonus": 0
+  },
+  {
+   "id": "taxonomy",
+   "bonus": 60
+  },
+  {
+   "id": "team",
+   "bonus": 0
+  },
+  {
+   "id": "tear",
+   "bonus": 0
+  },
+  {
+   "id": "teardown",
+   "bonus": 60
+  },
+  {
+   "id": "tech",
+   "bonus": 0
+  },
+  {
+   "id": "teeth",
+   "bonus": 0
+  },
+  {
+   "id": "telegram",
+   "bonus": 60
+  },
+  {
+   "id": "tell",
+   "bonus": 0
+  },
+  {
+   "id": "telling",
+   "bonus": 30
+  },
+  {
+   "id": "temp",
+   "bonus": 0
+  },
+  {
+   "id": "template",
+   "bonus": 60
+  },
+  {
+   "id": "tempo",
+   "bonus": 0
+  },
+  {
+   "id": "ten",
+   "bonus": 0
+  },
+  {
+   "id": "tenancy",
+   "bonus": 30
+  },
+  {
+   "id": "tenant",
+   "bonus": 10
+  },
+  {
+   "id": "tensor",
+   "bonus": 10
+  },
+  {
+   "id": "tent",
+   "bonus": 0
+  },
+  {
+   "id": "tenure",
+   "bonus": 10
+  },
+  {
+   "id": "term",
+   "bonus": 0
+  },
+  {
+   "id": "termin",
+   "bonus": 10
+  },
+  {
+   "id": "terminal",
+   "bonus": 60
+  },
+  {
+   "id": "termine",
+   "bonus": 30
+  },
+  {
+   "id": "terrain",
+   "bonus": 30
+  },
+  {
+   "id": "terrible",
+   "bonus": 60
+  },
+  {
+   "id": "test",
+   "bonus": 0
+  },
+  {
+   "id": "tested",
+   "bonus": 10
+  },
+  {
+   "id": "tester",
+   "bonus": 10
+  },
+  {
+   "id": "testing",
+   "bonus": 30
+  },
+  {
+   "id": "text",
+   "bonus": 0
+  },
+  {
+   "id": "textual",
+   "bonus": 30
+  },
+  {
+   "id": "texture",
+   "bonus": 30
+  },
+  {
+   "id": "than",
+   "bonus": 0
+  },
+  {
+   "id": "thank",
+   "bonus": 0
+  },
+  {
+   "id": "thankful",
+   "bonus": 60
+  },
+  {
+   "id": "thanks",
+   "bonus": 10
+  },
+  {
+   "id": "that",
+   "bonus": 0
+  },
+  {
+   "id": "the",
+   "bonus": 0
+  },
+  {
+   "id": "their",
+   "bonus": 0
+  },
+  {
+   "id": "theirs",
+   "bonus": 10
+  },
+  {
+   "id": "them",
+   "bonus": 0
+  },
+  {
+   "id": "theme",
+   "bonus": 0
+  },
+  {
+   "id": "then",
+   "bonus": 0
+  },
+  {
+   "id": "theory",
+   "bonus": 10
+  },
+  {
+   "id": "there",
+   "bonus": 0
+  },
+  {
+   "id": "these",
+   "bonus": 0
+  },
+  {
+   "id": "thesis",
+   "bonus": 10
+  },
+  {
+   "id": "they",
+   "bonus": 0
+  },
+  {
+   "id": "thin",
+   "bonus": 0
+  },
+  {
+   "id": "thing",
+   "bonus": 0
+  },
+  {
+   "id": "think",
+   "bonus": 0
+  },
+  {
+   "id": "thinking",
+   "bonus": 60
+  },
+  {
+   "id": "third",
+   "bonus": 0
+  },
+  {
+   "id": "this",
+   "bonus": 0
+  },
+  {
+   "id": "those",
+   "bonus": 0
+  },
+  {
+   "id": "though",
+   "bonus": 10
+  },
+  {
+   "id": "thought",
+   "bonus": 30
+  },
+  {
+   "id": "thousand",
+   "bonus": 60
+  },
+  {
+   "id": "thread",
+   "bonus": 10
+  },
+  {
+   "id": "threaded",
+   "bonus": 60
+  },
+  {
+   "id": "threat",
+   "bonus": 10
+  },
+  {
+   "id": "three",
+   "bonus": 0
+  },
+  {
+   "id": "threw",
+   "bonus": 0
+  },
+  {
+   "id": "thriving",
+   "bonus": 60
+  },
+  {
+   "id": "throne",
+   "bonus": 10
+  },
+  {
+   "id": "through",
+   "bonus": 30
+  },
+  {
+   "id": "throw",
+   "bonus": 0
+  },
+  {
+   "id": "throwing",
+   "bonus": 60
+  },
+  {
+   "id": "thrown",
+   "bonus": 10
+  },
+  {
+   "id": "thus",
+   "bonus": 0
+  },
+  {
+   "id": "tick",
+   "bonus": 0
+  },
+  {
+   "id": "ticket",
+   "bonus": 10
+  },
+  {
+   "id": "ticking",
+   "bonus": 30
+  },
+  {
+   "id": "tide",
+   "bonus": 0
+  },
+  {
+   "id": "tidy",
+   "bonus": 0
+  },
+  {
+   "id": "tie",
+   "bonus": 0
+  },
+  {
+   "id": "tied",
+   "bonus": 0
+  },
+  {
+   "id": "tier",
+   "bonus": 0
+  },
+  {
+   "id": "tiff",
+   "bonus": 0
+  },
+  {
+   "id": "tiger",
+   "bonus": 0
+  },
+  {
+   "id": "tight",
+   "bonus": 0
+  },
+  {
+   "id": "tighten",
+   "bonus": 30
+  },
+  {
+   "id": "tightly",
+   "bonus": 30
+  },
+  {
+   "id": "til",
+   "bonus": 0
+  },
+  {
+   "id": "tile",
+   "bonus": 0
+  },
+  {
+   "id": "tilt",
+   "bonus": 0
+  },
+  {
+   "id": "timbre",
+   "bonus": 10
+  },
+  {
+   "id": "time",
+   "bonus": 0
+  },
+  {
+   "id": "timed",
+   "bonus": 0
+  },
+  {
+   "id": "timer",
+   "bonus": 0
+  },
+  {
+   "id": "times",
+   "bonus": 0
+  },
+  {
+   "id": "timing",
+   "bonus": 10
+  },
+  {
+   "id": "tin",
+   "bonus": 0
+  },
+  {
+   "id": "tint",
+   "bonus": 0
+  },
+  {
+   "id": "tiny",
+   "bonus": 0
+  },
+  {
+   "id": "tip",
+   "bonus": 0
+  },
+  {
+   "id": "tithe",
+   "bonus": 0
+  },
+  {
+   "id": "title",
+   "bonus": 0
+  },
+  {
+   "id": "titled",
+   "bonus": 10
+  },
+  {
+   "id": "tiver",
+   "bonus": 0
+  },
+  {
+   "id": "toad",
+   "bonus": 0
+  },
+  {
+   "id": "toast",
+   "bonus": 0
+  },
+  {
+   "id": "today",
+   "bonus": 0
+  },
+  {
+   "id": "together",
+   "bonus": 60
+  },
+  {
+   "id": "toggle",
+   "bonus": 10
+  },
+  {
+   "id": "token",
+   "bonus": 0
+  },
+  {
+   "id": "tol",
+   "bonus": 0
+  },
+  {
+   "id": "told",
+   "bonus": 0
+  },
+  {
+   "id": "toll",
+   "bonus": 0
+  },
+  {
+   "id": "tom",
+   "bonus": 0
+  },
+  {
+   "id": "ton",
+   "bonus": 0
+  },
+  {
+   "id": "tone",
+   "bonus": 0
+  },
+  {
+   "id": "tonic",
+   "bonus": 0
+  },
+  {
+   "id": "tonight",
+   "bonus": 30
+  },
+  {
+   "id": "too",
+   "bonus": 0
+  },
+  {
+   "id": "took",
+   "bonus": 0
+  },
+  {
+   "id": "tool",
+   "bonus": 0
+  },
+  {
+   "id": "tooling",
+   "bonus": 30
+  },
+  {
+   "id": "top",
+   "bonus": 0
+  },
+  {
+   "id": "topic",
+   "bonus": 0
+  },
+  {
+   "id": "torch",
+   "bonus": 0
+  },
+  {
+   "id": "torn",
+   "bonus": 0
+  },
+  {
+   "id": "tort",
+   "bonus": 0
+  },
+  {
+   "id": "total",
+   "bonus": 0
+  },
+  {
+   "id": "totally",
+   "bonus": 30
+  },
+  {
+   "id": "touch",
+   "bonus": 0
+  },
+  {
+   "id": "touched",
+   "bonus": 30
+  },
+  {
+   "id": "touching",
+   "bonus": 60
+  },
+  {
+   "id": "tout",
+   "bonus": 0
+  },
+  {
+   "id": "toward",
+   "bonus": 10
+  },
+  {
+   "id": "towards",
+   "bonus": 30
+  },
+  {
+   "id": "tower",
+   "bonus": 0
+  },
+  {
+   "id": "town",
+   "bonus": 0
+  },
+  {
+   "id": "toy",
+   "bonus": 0
+  },
+  {
+   "id": "tra",
+   "bonus": 0
+  },
+  {
+   "id": "trace",
+   "bonus": 0
+  },
+  {
+   "id": "tracing",
+   "bonus": 30
+  },
+  {
+   "id": "track",
+   "bonus": 0
+  },
+  {
+   "id": "tracked",
+   "bonus": 30
+  },
+  {
+   "id": "tracker",
+   "bonus": 30
+  },
+  {
+   "id": "trade",
+   "bonus": 0
+  },
+  {
+   "id": "trader",
+   "bonus": 10
+  },
+  {
+   "id": "trading",
+   "bonus": 30
+  },
+  {
+   "id": "traffic",
+   "bonus": 30
+  },
+  {
+   "id": "trail",
+   "bonus": 0
+  },
+  {
+   "id": "trailing",
+   "bonus": 60
+  },
+  {
+   "id": "train",
+   "bonus": 0
+  },
+  {
+   "id": "training",
+   "bonus": 60
+  },
+  {
+   "id": "trait",
+   "bonus": 0
+  },
+  {
+   "id": "transfer",
+   "bonus": 60
+  },
+  {
+   "id": "transmit",
+   "bonus": 60
+  },
+  {
+   "id": "trap",
+   "bonus": 0
+  },
+  {
+   "id": "traps",
+   "bonus": 0
+  },
+  {
+   "id": "trauma",
+   "bonus": 10
+  },
+  {
+   "id": "travel",
+   "bonus": 10
+  },
+  {
+   "id": "traverse",
+   "bonus": 60
+  },
+  {
+   "id": "travis",
+   "bonus": 10
+  },
+  {
+   "id": "tray",
+   "bonus": 0
+  },
+  {
+   "id": "treasure",
+   "bonus": 60
+  },
+  {
+   "id": "treat",
+   "bonus": 0
+  },
+  {
+   "id": "treating",
+   "bonus": 60
+  },
+  {
+   "id": "tree",
+   "bonus": 0
+  },
+  {
+   "id": "triage",
+   "bonus": 10
+  },
+  {
+   "id": "trial",
+   "bonus": 0
+  },
+  {
+   "id": "triangle",
+   "bonus": 60
+  },
+  {
+   "id": "trick",
+   "bonus": 0
+  },
+  {
+   "id": "tried",
+   "bonus": 0
+  },
+  {
+   "id": "trig",
+   "bonus": 0
+  },
+  {
+   "id": "trigger",
+   "bonus": 30
+  },
+  {
+   "id": "trim",
+   "bonus": 0
+  },
+  {
+   "id": "trip",
+   "bonus": 0
+  },
+  {
+   "id": "triple",
+   "bonus": 10
+  },
+  {
+   "id": "trouble",
+   "bonus": 30
+  },
+  {
+   "id": "true",
+   "bonus": 0
+  },
+  {
+   "id": "truly",
+   "bonus": 0
+  },
+  {
+   "id": "truncate",
+   "bonus": 60
+  },
+  {
+   "id": "trunk",
+   "bonus": 0
+  },
+  {
+   "id": "trust",
+   "bonus": 0
+  },
+  {
+   "id": "trusting",
+   "bonus": 60
+  },
+  {
+   "id": "truth",
+   "bonus": 0
+  },
+  {
+   "id": "truthy",
+   "bonus": 10
+  },
+  {
+   "id": "try",
+   "bonus": 0
+  },
+  {
+   "id": "trying",
+   "bonus": 10
+  },
+  {
+   "id": "tube",
+   "bonus": 0
+  },
+  {
+   "id": "tue",
+   "bonus": 0
+  },
+  {
+   "id": "tulip",
+   "bonus": 0
+  },
+  {
+   "id": "tune",
+   "bonus": 0
+  },
+  {
+   "id": "tuned",
+   "bonus": 0
+  },
+  {
+   "id": "tuning",
+   "bonus": 10
+  },
+  {
+   "id": "tunnel",
+   "bonus": 10
+  },
+  {
+   "id": "tur",
+   "bonus": 0
+  },
+  {
+   "id": "turbo",
+   "bonus": 0
+  },
+  {
+   "id": "turma",
+   "bonus": 0
+  },
+  {
+   "id": "turn",
+   "bonus": 0
+  },
+  {
+   "id": "turned",
+   "bonus": 10
+  },
+  {
+   "id": "turning",
+   "bonus": 30
+  },
+  {
+   "id": "turns",
+   "bonus": 0
+  },
+  {
+   "id": "tutorial",
+   "bonus": 60
+  },
+  {
+   "id": "tutti",
+   "bonus": 0
+  },
+  {
+   "id": "tweak",
+   "bonus": 0
+  },
+  {
+   "id": "tween",
+   "bonus": 0
+  },
+  {
+   "id": "tweet",
+   "bonus": 0
+  },
+  {
+   "id": "twenty",
+   "bonus": 10
+  },
+  {
+   "id": "twice",
+   "bonus": 0
+  },
+  {
+   "id": "twig",
+   "bonus": 0
+  },
+  {
+   "id": "twin",
+   "bonus": 0
+  },
+  {
+   "id": "twitter",
+   "bonus": 30
+  },
+  {
+   "id": "two",
+   "bonus": 0
+  },
+  {
+   "id": "type",
+   "bonus": 0
+  },
+  {
+   "id": "typical",
+   "bonus": 30
+  },
+  {
+   "id": "typo",
+   "bonus": 0
+  },
+  {
+   "id": "ula",
+   "bonus": 0
+  },
+  {
+   "id": "ultimo",
+   "bonus": 10
+  },
+  {
+   "id": "umbral",
+   "bonus": 10
+  },
+  {
+   "id": "umbrella",
+   "bonus": 60
+  },
+  {
+   "id": "unable",
+   "bonus": 10
+  },
+  {
+   "id": "unacted",
+   "bonus": 30
+  },
+  {
+   "id": "unary",
+   "bonus": 0
+  },
+  {
+   "id": "unbound",
+   "bonus": 30
+  },
+  {
+   "id": "unbuilt",
+   "bonus": 30
+  },
+  {
+   "id": "uncapped",
+   "bonus": 60
+  },
+  {
+   "id": "undated",
+   "bonus": 30
+  },
+  {
+   "id": "under",
+   "bonus": 0
+  },
+  {
+   "id": "undo",
+   "bonus": 0
+  },
+  {
+   "id": "unequal",
+   "bonus": 30
+  },
+  {
+   "id": "unfilled",
+   "bonus": 60
+  },
+  {
+   "id": "unfold",
+   "bonus": 10
+  },
+  {
+   "id": "unhooked",
+   "bonus": 60
+  },
+  {
+   "id": "unified",
+   "bonus": 30
+  },
+  {
+   "id": "uniform",
+   "bonus": 30
+  },
+  {
+   "id": "union",
+   "bonus": 0
+  },
+  {
+   "id": "unique",
+   "bonus": 10
+  },
+  {
+   "id": "uniquely",
+   "bonus": 60
+  },
+  {
+   "id": "unit",
+   "bonus": 0
+  },
+  {
+   "id": "united",
+   "bonus": 10
+  },
+  {
+   "id": "unknown",
+   "bonus": 30
+  },
+  {
+   "id": "unless",
+   "bonus": 10
+  },
+  {
+   "id": "unlike",
+   "bonus": 10
+  },
+  {
+   "id": "unlinked",
+   "bonus": 60
+  },
+  {
+   "id": "unlisted",
+   "bonus": 60
+  },
+  {
+   "id": "unlock",
+   "bonus": 10
+  },
+  {
+   "id": "unlocked",
+   "bonus": 60
+  },
+  {
+   "id": "unmapped",
+   "bonus": 60
+  },
+  {
+   "id": "unnamed",
+   "bonus": 30
+  },
+  {
+   "id": "unpacked",
+   "bonus": 60
+  },
+  {
+   "id": "unpaid",
+   "bonus": 10
+  },
+  {
+   "id": "unpaired",
+   "bonus": 60
+  },
+  {
+   "id": "unproven",
+   "bonus": 60
+  },
+  {
+   "id": "unranked",
+   "bonus": 60
+  },
+  {
+   "id": "unread",
+   "bonus": 10
+  },
+  {
+   "id": "unsafe",
+   "bonus": 10
+  },
+  {
+   "id": "unsaved",
+   "bonus": 30
+  },
+  {
+   "id": "unseen",
+   "bonus": 10
+  },
+  {
+   "id": "unset",
+   "bonus": 0
+  },
+  {
+   "id": "unsigned",
+   "bonus": 60
+  },
+  {
+   "id": "unstable",
+   "bonus": 60
+  },
+  {
+   "id": "unsure",
+   "bonus": 10
+  },
+  {
+   "id": "untested",
+   "bonus": 60
+  },
+  {
+   "id": "until",
+   "bonus": 0
+  },
+  {
+   "id": "untold",
+   "bonus": 10
+  },
+  {
+   "id": "unused",
+   "bonus": 10
+  },
+  {
+   "id": "unusual",
+   "bonus": 30
+  },
+  {
+   "id": "unwrap",
+   "bonus": 10
+  },
+  {
+   "id": "upcoming",
+   "bonus": 60
+  },
+  {
+   "id": "update",
+   "bonus": 10
+  },
+  {
+   "id": "upgrade",
+   "bonus": 30
+  },
+  {
+   "id": "upload",
+   "bonus": 10
+  },
+  {
+   "id": "upon",
+   "bonus": 0
+  },
+  {
+   "id": "upper",
+   "bonus": 0
+  },
+  {
+   "id": "upstream",
+   "bonus": 60
+  },
+  {
+   "id": "upward",
+   "bonus": 10
+  },
+  {
+   "id": "urgent",
+   "bonus": 10
+  },
+  {
+   "id": "urn",
+   "bonus": 0
+  },
+  {
+   "id": "usable",
+   "bonus": 10
+  },
+  {
+   "id": "usage",
+   "bonus": 0
+  },
+  {
+   "id": "usar",
+   "bonus": 0
+  },
+  {
+   "id": "use",
+   "bonus": 0
+  },
+  {
+   "id": "used",
+   "bonus": 0
+  },
+  {
+   "id": "useful",
+   "bonus": 10
+  },
+  {
+   "id": "useless",
+   "bonus": 30
+  },
+  {
+   "id": "user",
+   "bonus": 0
+  },
+  {
+   "id": "usual",
+   "bonus": 0
+  },
+  {
+   "id": "usually",
+   "bonus": 30
+  },
+  {
+   "id": "utile",
+   "bonus": 0
+  },
+  {
+   "id": "utility",
+   "bonus": 30
+  },
+  {
+   "id": "vague",
+   "bonus": 0
+  },
+  {
+   "id": "vale",
+   "bonus": 0
+  },
+  {
+   "id": "valeur",
+   "bonus": 10
+  },
+  {
+   "id": "valid",
+   "bonus": 0
+  },
+  {
+   "id": "validate",
+   "bonus": 60
+  },
+  {
+   "id": "validity",
+   "bonus": 60
+  },
+  {
+   "id": "valley",
+   "bonus": 10
+  },
+  {
+   "id": "valor",
+   "bonus": 0
+  },
+  {
+   "id": "valuable",
+   "bonus": 60
+  },
+  {
+   "id": "value",
+   "bonus": 0
+  },
+  {
+   "id": "valve",
+   "bonus": 0
+  },
+  {
+   "id": "van",
+   "bonus": 0
+  },
+  {
+   "id": "vane",
+   "bonus": 0
+  },
+  {
+   "id": "vanish",
+   "bonus": 10
+  },
+  {
+   "id": "vanity",
+   "bonus": 10
+  },
+  {
+   "id": "vari",
+   "bonus": 0
+  },
+  {
+   "id": "variable",
+   "bonus": 60
+  },
+  {
+   "id": "variance",
+   "bonus": 60
+  },
+  {
+   "id": "variant",
+   "bonus": 30
+  },
+  {
+   "id": "varied",
+   "bonus": 10
+  },
+  {
+   "id": "variety",
+   "bonus": 30
+  },
+  {
+   "id": "various",
+   "bonus": 30
+  },
+  {
+   "id": "vary",
+   "bonus": 0
+  },
+  {
+   "id": "vector",
+   "bonus": 10
+  },
+  {
+   "id": "vein",
+   "bonus": 0
+  },
+  {
+   "id": "vendor",
+   "bonus": 10
+  },
+  {
+   "id": "venture",
+   "bonus": 30
+  },
+  {
+   "id": "verbal",
+   "bonus": 10
+  },
+  {
+   "id": "verbatim",
+   "bonus": 60
+  },
+  {
+   "id": "verbose",
+   "bonus": 30
+  },
+  {
+   "id": "verdict",
+   "bonus": 30
+  },
+  {
+   "id": "veri",
+   "bonus": 0
+  },
+  {
+   "id": "verifier",
+   "bonus": 60
+  },
+  {
+   "id": "verify",
+   "bonus": 10
+  },
+  {
+   "id": "verse",
+   "bonus": 0
+  },
+  {
+   "id": "version",
+   "bonus": 30
+  },
+  {
+   "id": "verso",
+   "bonus": 0
+  },
+  {
+   "id": "versus",
+   "bonus": 10
+  },
+  {
+   "id": "vert",
+   "bonus": 0
+  },
+  {
+   "id": "vertex",
+   "bonus": 10
+  },
+  {
+   "id": "vertical",
+   "bonus": 60
+  },
+  {
+   "id": "vertices",
+   "bonus": 60
+  },
+  {
+   "id": "very",
+   "bonus": 0
+  },
+  {
+   "id": "vest",
+   "bonus": 0
+  },
+  {
+   "id": "veto",
+   "bonus": 0
+  },
+  {
+   "id": "via",
+   "bonus": 0
+  },
+  {
+   "id": "viable",
+   "bonus": 10
+  },
+  {
+   "id": "vice",
+   "bonus": 0
+  },
+  {
+   "id": "video",
+   "bonus": 0
+  },
+  {
+   "id": "view",
+   "bonus": 0
+  },
+  {
+   "id": "viewer",
+   "bonus": 10
+  },
+  {
+   "id": "village",
+   "bonus": 30
+  },
+  {
+   "id": "vincent",
+   "bonus": 30
+  },
+  {
+   "id": "vine",
+   "bonus": 0
+  },
+  {
+   "id": "violet",
+   "bonus": 10
+  },
+  {
+   "id": "virtual",
+   "bonus": 30
+  },
+  {
+   "id": "vis",
+   "bonus": 0
+  },
+  {
+   "id": "visage",
+   "bonus": 10
+  },
+  {
+   "id": "visible",
+   "bonus": 30
+  },
+  {
+   "id": "visibly",
+   "bonus": 30
+  },
+  {
+   "id": "vision",
+   "bonus": 10
+  },
+  {
+   "id": "visit",
+   "bonus": 0
+  },
+  {
+   "id": "visitor",
+   "bonus": 30
+  },
+  {
+   "id": "visual",
+   "bonus": 10
+  },
+  {
+   "id": "vive",
+   "bonus": 0
+  },
+  {
+   "id": "vivid",
+   "bonus": 0
+  },
+  {
+   "id": "vocation",
+   "bonus": 60
+  },
+  {
+   "id": "voice",
+   "bonus": 0
+  },
+  {
+   "id": "void",
+   "bonus": 0
+  },
+  {
+   "id": "volume",
+   "bonus": 10
+  },
+  {
+   "id": "voyage",
+   "bonus": 10
+  },
+  {
+   "id": "voyager",
+   "bonus": 30
+  },
+  {
+   "id": "vulgar",
+   "bonus": 10
+  },
+  {
+   "id": "wait",
+   "bonus": 0
+  },
+  {
+   "id": "waiting",
+   "bonus": 30
+  },
+  {
+   "id": "wake",
+   "bonus": 0
+  },
+  {
+   "id": "wakes",
+   "bonus": 0
+  },
+  {
+   "id": "walk",
+   "bonus": 0
+  },
+  {
+   "id": "walking",
+   "bonus": 30
+  },
+  {
+   "id": "wall",
+   "bonus": 0
+  },
+  {
+   "id": "wallaby",
+   "bonus": 30
+  },
+  {
+   "id": "walled",
+   "bonus": 10
+  },
+  {
+   "id": "wan",
+   "bonus": 0
+  },
+  {
+   "id": "wand",
+   "bonus": 0
+  },
+  {
+   "id": "want",
+   "bonus": 0
+  },
+  {
+   "id": "wanting",
+   "bonus": 30
+  },
+  {
+   "id": "war",
+   "bonus": 0
+  },
+  {
+   "id": "warden",
+   "bonus": 10
+  },
+  {
+   "id": "warm",
+   "bonus": 0
+  },
+  {
+   "id": "warming",
+   "bonus": 30
+  },
+  {
+   "id": "warmth",
+   "bonus": 10
+  },
+  {
+   "id": "warn",
+   "bonus": 0
+  },
+  {
+   "id": "warning",
+   "bonus": 30
+  },
+  {
+   "id": "warp",
+   "bonus": 0
+  },
+  {
+   "id": "was",
+   "bonus": 0
+  },
+  {
+   "id": "washed",
+   "bonus": 10
+  },
+  {
+   "id": "wasp",
+   "bonus": 0
+  },
+  {
+   "id": "waste",
+   "bonus": 0
+  },
+  {
+   "id": "wasted",
+   "bonus": 10
+  },
+  {
+   "id": "watch",
+   "bonus": 0
+  },
+  {
+   "id": "watched",
+   "bonus": 30
+  },
+  {
+   "id": "watcher",
+   "bonus": 30
+  },
+  {
+   "id": "watching",
+   "bonus": 60
+  },
+  {
+   "id": "water",
+   "bonus": 0
+  },
+  {
+   "id": "wave",
+   "bonus": 0
+  },
+  {
+   "id": "wax",
+   "bonus": 0
+  },
+  {
+   "id": "way",
+   "bonus": 0
+  },
+  {
+   "id": "ways",
+   "bonus": 0
+  },
+  {
+   "id": "weak",
+   "bonus": 0
+  },
+  {
+   "id": "weakness",
+   "bonus": 60
+  },
+  {
+   "id": "weapon",
+   "bonus": 10
+  },
+  {
+   "id": "wearing",
+   "bonus": 30
+  },
+  {
+   "id": "weather",
+   "bonus": 30
+  },
+  {
+   "id": "web",
+   "bonus": 0
+  },
+  {
+   "id": "wedged",
+   "bonus": 10
+  },
+  {
+   "id": "weed",
+   "bonus": 0
+  },
+  {
+   "id": "week",
+   "bonus": 0
+  },
+  {
+   "id": "weekend",
+   "bonus": 30
+  },
+  {
+   "id": "weekly",
+   "bonus": 10
+  },
+  {
+   "id": "weight",
+   "bonus": 10
+  },
+  {
+   "id": "weighted",
+   "bonus": 60
+  },
+  {
+   "id": "weird",
+   "bonus": 0
+  },
+  {
+   "id": "welcome",
+   "bonus": 30
+  },
+  {
+   "id": "well",
+   "bonus": 0
+  },
+  {
+   "id": "went",
+   "bonus": 0
+  },
+  {
+   "id": "were",
+   "bonus": 0
+  },
+  {
+   "id": "west",
+   "bonus": 0
+  },
+  {
+   "id": "whale",
+   "bonus": 0
+  },
+  {
+   "id": "what",
+   "bonus": 0
+  },
+  {
+   "id": "whatever",
+   "bonus": 60
+  },
+  {
+   "id": "wheat",
+   "bonus": 0
+  },
+  {
+   "id": "wheel",
+   "bonus": 0
+  },
+  {
+   "id": "whelp",
+   "bonus": 0
+  },
+  {
+   "id": "when",
+   "bonus": 0
+  },
+  {
+   "id": "whenever",
+   "bonus": 60
+  },
+  {
+   "id": "where",
+   "bonus": 0
+  },
+  {
+   "id": "wherever",
+   "bonus": 60
+  },
+  {
+   "id": "whether",
+   "bonus": 30
+  },
+  {
+   "id": "which",
+   "bonus": 0
+  },
+  {
+   "id": "while",
+   "bonus": 0
+  },
+  {
+   "id": "whiplash",
+   "bonus": 60
+  },
+  {
+   "id": "whisper",
+   "bonus": 30
+  },
+  {
+   "id": "white",
+   "bonus": 0
+  },
+  {
+   "id": "who",
+   "bonus": 0
+  },
+  {
+   "id": "whoever",
+   "bonus": 30
+  },
+  {
+   "id": "whole",
+   "bonus": 0
+  },
+  {
+   "id": "whom",
+   "bonus": 0
+  },
+  {
+   "id": "whose",
+   "bonus": 0
+  },
+  {
+   "id": "why",
+   "bonus": 0
+  },
+  {
+   "id": "wick",
+   "bonus": 0
+  },
+  {
+   "id": "wide",
+   "bonus": 0
+  },
+  {
+   "id": "widen",
+   "bonus": 0
+  },
+  {
+   "id": "width",
+   "bonus": 0
+  },
+  {
+   "id": "wife",
+   "bonus": 0
+  },
+  {
+   "id": "wild",
+   "bonus": 0
+  },
+  {
+   "id": "will",
+   "bonus": 0
+  },
+  {
+   "id": "willow",
+   "bonus": 10
+  },
+  {
+   "id": "win",
+   "bonus": 0
+  },
+  {
+   "id": "wind",
+   "bonus": 0
+  },
+  {
+   "id": "window",
+   "bonus": 10
+  },
+  {
+   "id": "wine",
+   "bonus": 0
+  },
+  {
+   "id": "wing",
+   "bonus": 0
+  },
+  {
+   "id": "winner",
+   "bonus": 10
+  },
+  {
+   "id": "winning",
+   "bonus": 30
+  },
+  {
+   "id": "wipe",
+   "bonus": 0
+  },
+  {
+   "id": "wird",
+   "bonus": 0
+  },
+  {
+   "id": "wire",
+   "bonus": 0
+  },
+  {
+   "id": "wired",
+   "bonus": 0
+  },
+  {
+   "id": "wiring",
+   "bonus": 10
+  },
+  {
+   "id": "wisdom",
+   "bonus": 10
+  },
+  {
+   "id": "wise",
+   "bonus": 0
+  },
+  {
+   "id": "wish",
+   "bonus": 0
+  },
+  {
+   "id": "witch",
+   "bonus": 0
+  },
+  {
+   "id": "with",
+   "bonus": 0
+  },
+  {
+   "id": "within",
+   "bonus": 10
+  },
+  {
+   "id": "without",
+   "bonus": 30
+  },
+  {
+   "id": "witness",
+   "bonus": 30
+  },
+  {
+   "id": "wizard",
+   "bonus": 10
+  },
+  {
+   "id": "wolf",
+   "bonus": 0
+  },
+  {
+   "id": "woman",
+   "bonus": 0
+  },
+  {
+   "id": "won",
+   "bonus": 0
+  },
+  {
+   "id": "woo",
+   "bonus": 0
+  },
+  {
+   "id": "wood",
+   "bonus": 0
+  },
+  {
+   "id": "word",
+   "bonus": 0
+  },
+  {
+   "id": "wording",
+   "bonus": 30
+  },
+  {
+   "id": "work",
+   "bonus": 0
+  },
+  {
+   "id": "worked",
+   "bonus": 10
+  },
+  {
+   "id": "worker",
+   "bonus": 10
+  },
+  {
+   "id": "working",
+   "bonus": 30
+  },
+  {
+   "id": "works",
+   "bonus": 0
+  },
+  {
+   "id": "workshop",
+   "bonus": 60
+  },
+  {
+   "id": "world",
+   "bonus": 0
+  },
+  {
+   "id": "worm",
+   "bonus": 0
+  },
+  {
+   "id": "worn",
+   "bonus": 0
+  },
+  {
+   "id": "worry",
+   "bonus": 0
+  },
+  {
+   "id": "worse",
+   "bonus": 0
+  },
+  {
+   "id": "worst",
+   "bonus": 0
+  },
+  {
+   "id": "worth",
+   "bonus": 0
+  },
+  {
+   "id": "worthy",
+   "bonus": 10
+  },
+  {
+   "id": "would",
+   "bonus": 0
+  },
+  {
+   "id": "wrap",
+   "bonus": 0
+  },
+  {
+   "id": "wrapped",
+   "bonus": 30
+  },
+  {
+   "id": "wrapper",
+   "bonus": 30
+  },
+  {
+   "id": "wrapping",
+   "bonus": 60
+  },
+  {
+   "id": "wreck",
+   "bonus": 0
+  },
+  {
+   "id": "wren",
+   "bonus": 0
+  },
+  {
+   "id": "wright",
+   "bonus": 10
+  },
+  {
+   "id": "writable",
+   "bonus": 60
+  },
+  {
+   "id": "write",
+   "bonus": 0
+  },
+  {
+   "id": "writer",
+   "bonus": 10
+  },
+  {
+   "id": "writing",
+   "bonus": 30
+  },
+  {
+   "id": "written",
+   "bonus": 30
+  },
+  {
+   "id": "wrong",
+   "bonus": 0
+  },
+  {
+   "id": "wrongly",
+   "bonus": 30
+  },
+  {
+   "id": "wrote",
+   "bonus": 0
+  },
+  {
+   "id": "yan",
+   "bonus": 0
+  },
+  {
+   "id": "yap",
+   "bonus": 0
+  },
+  {
+   "id": "yar",
+   "bonus": 0
+  },
+  {
+   "id": "yava",
+   "bonus": 0
+  },
+  {
+   "id": "yeah",
+   "bonus": 0
+  },
+  {
+   "id": "year",
+   "bonus": 0
+  },
+  {
+   "id": "yellow",
+   "bonus": 10
+  },
+  {
+   "id": "yeni",
+   "bonus": 0
+  },
+  {
+   "id": "yer",
+   "bonus": 0
+  },
+  {
+   "id": "yes",
+   "bonus": 0
+  },
+  {
+   "id": "yet",
+   "bonus": 0
+  },
+  {
+   "id": "yield",
+   "bonus": 0
+  },
+  {
+   "id": "yok",
+   "bonus": 0
+  },
+  {
+   "id": "york",
+   "bonus": 0
+  },
+  {
+   "id": "you",
+   "bonus": 0
+  },
+  {
+   "id": "your",
+   "bonus": 0
+  },
+  {
+   "id": "yours",
+   "bonus": 0
+  },
+  {
+   "id": "yourself",
+   "bonus": 60
+  },
+  {
+   "id": "zaman",
+   "bonus": 0
+  },
+  {
+   "id": "zel",
+   "bonus": 0
+  },
+  {
+   "id": "zero",
+   "bonus": 0
+  },
+  {
+   "id": "zip",
+   "bonus": 0
+  },
+  {
+   "id": "zone",
+   "bonus": 0
+  },
+  {
+   "id": "zoom",
+   "bonus": 0
+  }
+ ]
+}
