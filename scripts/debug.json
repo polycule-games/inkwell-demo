@@ -161,6 +161,50 @@
      3
     ]
    }
+  ],
+  "scr_dbg_cmd": [
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "hook": {
+     "name": "puzzle_round",
+     "args": [
+      "warm_ink"
+     ]
+    }
+   },
+   {
+    "if": {
+     "result": ">=",
+     "value": 1
+    },
+    "then": [
+     {
+      "set_var": [
+       "cmd_result",
+       1
+      ]
+     }
+    ],
+    "else": [
+     {
+      "set_var": [
+       "cmd_result",
+       0
+      ]
+     }
+    ]
+   }
   ]
  }
 }

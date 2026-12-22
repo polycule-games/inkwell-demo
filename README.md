@@ -34,7 +34,7 @@ One-time setup (Python deps for the engine, in a venv the launcher picks up; the
 Then:
 
     ./spritemare/spritemare run -p .                         # desktop preview (SDL2)
-    ./spritemare/spritemare test -p . -t dreamcast -q       # 12 scripted tests, including a full autoplayed run
+    ./spritemare/spritemare test -p . -t dreamcast -q       # 13 scripted tests, including a full autoplayed run
     ./spritemare/spritemare test -p . -t ps3 -q
 
 Controls (desktop): arrows or WASD move the cursor, **Z** or Space adds the tile under it (press **Z** on the last tile again to cast the word), **X** un-traces a tile,
@@ -46,3 +46,10 @@ Controls (desktop): arrows or WASD move the cursor, **Z** or Space adds the tile
 * `tools/wordlist.txt`: the dictionary. `tools/make_assets.py` regenerates the sounds and music (needs numpy, which the engine venv has).
 
 See `spritemare/docs/KITS.md` (the `puzzle` section) for the full kit reference.
+
+## Use it inside another game
+
+The kit can also run a round as a script command from any game, of any genre: `puzzle_round ROW` takes over the screen, the calling
+script waits, and `result` says how it went (see the engine's docs/KITS.md, "A kit's game as a script command"). Here `scn_cmd` is a
+bare scene with none of the kit's props, `scr_dbg_cmd` in `scripts/debug.json` calls the command, and the test
+`row_as_script_command` checks that it plays through and hands control back.

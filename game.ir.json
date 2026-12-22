@@ -65,7 +65,9 @@
  },
  "state": {
   "flags": [],
-  "vars": {}
+  "vars": {
+   "cmd_result": -9
+  }
  },
  "targets": {
   "dreamcast": {

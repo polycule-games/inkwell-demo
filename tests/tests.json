@@ -149,6 +149,18 @@
      "vars.puzzle_available": 1
     }
    }
+  },
+  {
+   "name": "row_as_script_command",
+   "scene": "scn_cmd",
+   "script": "scr_dbg_cmd",
+   "frames": 3000,
+   "expect": {
+    "vars": {
+     "cmd_result": 1
+    },
+    "mode": ""
+   }
   }
  ]
 }
