@@ -64,7 +64,10 @@
   }
  },
  "state": {
-  "flags": [],
+  "flags": [
+   "apprentice",
+   "struck_gold"
+  ],
   "vars": {
    "cmd_result": -9
   }

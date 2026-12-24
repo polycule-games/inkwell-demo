@@ -21,7 +21,9 @@
   "hints": "int",
   "r": "int",
   "g": "int",
-  "b": "int"
+  "b": "int",
+  "requires": "flag",
+  "on_clear": "str"
  },
  "rows": [
   {
@@ -46,7 +48,8 @@
    "r": 18,
    "g": 40,
    "b": 56,
-   "id": "warm_ink"
+   "id": "warm_ink",
+   "on_clear": "scr_warm_ink_clear"
   },
   {
    "scene": "scn_play",
@@ -190,7 +193,8 @@
    "r": 40,
    "g": 18,
    "b": 54,
-   "id": "tides_turn"
+   "id": "tides_turn",
+   "requires": "apprentice"
   }
  ]
 }

@@ -161,6 +161,37 @@
     },
     "mode": ""
    }
+  },
+  {
+   "name": "finale_locked_without_warm_ink",
+   "scene": "scn_play",
+   "script": "scr_dbg_r6",
+   "frames": 6000,
+   "expect": {
+    "vars": {
+     "puzzle_state": 7,
+     "puzzle_round": 5
+    },
+    "flags_exclude": [
+     "apprentice"
+    ]
+   }
+  },
+  {
+   "name": "finale_unlocked_by_warm_ink",
+   "scene": "scn_play",
+   "script": "scr_dbg_play",
+   "frames": 24000,
+   "expect": {
+    "vars": {
+     "puzzle_state": 7,
+     "puzzle_round": 6
+    },
+    "flags_include": [
+     "apprentice",
+     "struck_gold"
+    ]
+   }
   }
  ]
 }

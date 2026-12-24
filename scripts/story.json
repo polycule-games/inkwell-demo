@@ -1,0 +1,9 @@
+{
+ "scripts": {
+  "scr_warm_ink_clear": [
+   {
+    "set_flag": "apprentice"
+   }
+  ]
+ }
+}
