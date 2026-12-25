@@ -1,0 +1,4 @@
+# a controller is plugged in and a button on it is pressed: prompts name its buttons
+5 pad unplug
++10 pad plug
++5 tap lb

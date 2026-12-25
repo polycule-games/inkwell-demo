@@ -192,6 +192,40 @@
      "struck_gold"
     ]
    }
+  },
+  {
+   "name": "prompts_name_keyboard_keys_without_a_controller",
+   "scene": "scn_title",
+   "input": "hint_keyboard.input",
+   "frames": 80,
+   "expect": {
+    "device": "keyboard",
+    "text_includes": [
+     "PRESS ENTER",
+     "ARROWS MOVE  Z TRACE / CAST  X BACK"
+    ],
+    "text_excludes": [
+     "PRESS START",
+     "D-PAD MOVE  A TRACE / CAST  B BACK"
+    ]
+   }
+  },
+  {
+   "name": "prompts_name_pad_buttons_after_a_pad_press",
+   "scene": "scn_title",
+   "input": "hint_pad.input",
+   "frames": 80,
+   "expect": {
+    "device": "pad",
+    "text_includes": [
+     "PRESS START",
+     "D-PAD MOVE  A TRACE / CAST  B BACK"
+    ],
+    "text_excludes": [
+     "PRESS ENTER",
+     "ARROWS MOVE  Z TRACE / CAST  X BACK"
+    ]
+   }
   }
  ]
 }
