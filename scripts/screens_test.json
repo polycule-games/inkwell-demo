@@ -1,0 +1,52 @@
+{
+ "scripts": {
+  "scr_test_title_intro": [
+   {
+    "camera": {
+     "to": [
+      180,
+      130
+     ],
+     "frames": 40
+    }
+   },
+   {
+    "zoom": {
+     "to": 2,
+     "frames": 40
+    }
+   },
+   {
+    "wait": 60
+   },
+   {
+    "hook": {
+     "name": "puzzle_title",
+     "args": [
+      "show",
+      20
+     ]
+    }
+   },
+   {
+    "wait": 40
+   }
+  ],
+  "scr_test_title_event": [
+   {
+    "set_var": [
+     "puzzle_god",
+     11
+    ]
+   }
+  ],
+  "scr_test_ending_event": [
+   {
+    "set_var": [
+     "puzzle_god",
+     12
+    ]
+   }
+  ]
+ }
+}

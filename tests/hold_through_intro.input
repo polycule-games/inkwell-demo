@@ -1,0 +1,3 @@
+# the press that skips is held: it starts nothing
+30 hold confirm
++90 release confirm

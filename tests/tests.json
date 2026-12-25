@@ -226,6 +226,102 @@
      "ARROWS MOVE  Z TRACE / CAST  X BACK"
     ]
    }
+  },
+  {
+   "name": "title_intro_runs_with_the_title_hidden",
+   "scene": "scn_test_title_intro",
+   "frames": 60,
+   "expect": {
+    "vars": {
+     "puzzle_intro": 1,
+     "puzzle_title": 0
+    },
+    "text_excludes": [
+     "PRESS"
+    ]
+   }
+  },
+  {
+   "name": "title_shown_by_script_after_the_intro",
+   "scene": "scn_test_title_intro",
+   "frames": 220,
+   "expect": {
+    "vars": {
+     "puzzle_intro": 0,
+     "puzzle_title": 100
+    },
+    "text_includes": [
+     "PRESS"
+    ]
+   }
+  },
+  {
+   "name": "confirm_skips_the_title_intro",
+   "scene": "scn_test_title_intro",
+   "input": "skip_intro.input",
+   "frames": 80,
+   "expect": {
+    "scene": "scn_test_title_intro",
+    "vars": {
+     "puzzle_intro": 0,
+     "puzzle_title": 100,
+     "puzzle_state": 1
+    }
+   }
+  },
+  {
+   "name": "the_press_that_skips_starts_nothing",
+   "scene": "scn_test_title_intro",
+   "input": "hold_through_intro.input",
+   "frames": 150,
+   "expect": {
+    "scene": "scn_test_title_intro",
+    "vars": {
+     "puzzle_intro": 0,
+     "puzzle_state": 1
+    }
+   }
+  },
+  {
+   "name": "one_press_skips_one_starts",
+   "scene": "scn_test_title_intro",
+   "input": "skip_then_start.input",
+   "frames": 200,
+   "expect": {
+    "scene": "scn_play"
+   }
+  },
+  {
+   "name": "title_event_script_runs",
+   "scene": "scn_test_title_events",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_god": 11
+    }
+   }
+  },
+  {
+   "name": "ending_event_script_runs",
+   "scene": "scn_test_ending_events",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_god": 12
+    }
+   }
+  },
+  {
+   "name": "no_events_on_the_authored_title",
+   "scene": "scn_title",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_god": 0,
+     "puzzle_title": 100,
+     "puzzle_intro": 0
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "id": "scn_test_title_intro",
+ "kind": "2d",
+ "bgm_asset": "bgm_title",
+ "clear_rgb": [
+  0.04,
+  0.05,
+  0.16
+ ],
+ "bounds": {
+  "min": [
+   0,
+   0
+  ],
+  "max": [
+   320,
+   240
+  ]
+ },
+ "props": {
+  "puzzle_title": 1,
+  "title_start": 0,
+  "title_auto": 0
+ },
+ "entities": [],
+ "on_enter": "scr_test_title_intro"
+}

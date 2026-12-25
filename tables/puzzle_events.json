@@ -1,0 +1,25 @@
+{
+ "name": "puzzle_events",
+ "columns": {
+  "name": "str",
+  "scene": "str",
+  "on_title": "str",
+  "on_ending": "str"
+ },
+ "rows": [
+  {
+   "id": "test_title",
+   "name": "test: title event",
+   "scene": "scn_test_title_events",
+   "on_title": "scr_test_title_event",
+   "on_ending": ""
+  },
+  {
+   "id": "test_ending",
+   "name": "test: ending event",
+   "scene": "scn_test_ending_events",
+   "on_title": "",
+   "on_ending": "scr_test_ending_event"
+  }
+ ]
+}
