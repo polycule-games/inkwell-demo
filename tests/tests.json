@@ -325,7 +325,7 @@
   },
   {
    "name": "round_card_is_up_by_default",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "frames": 30,
    "expect": {
     "vars": {
@@ -339,7 +339,7 @@
   },
   {
    "name": "a_script_hides_the_round_card",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "frames": 30,
    "expect": {
     "vars": {
@@ -351,7 +351,7 @@
   },
   {
    "name": "a_script_dismisses_the_round_card",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "frames": 30,
    "expect": {
     "vars": {
@@ -366,8 +366,8 @@
   },
   {
    "name": "a_script_hides_the_clear_panel",
-   "scene": "scn_play",
-   "frames": 600,
+   "scene": "scn_test_panels",
+   "frames": 260,
    "expect": {
     "vars": {
      "puzzle_state": 4,
@@ -378,11 +378,11 @@
   },
   {
    "name": "a_script_dismisses_the_clear_panel",
-   "scene": "scn_play",
-   "frames": 620,
+   "scene": "scn_test_panels",
+   "frames": 260,
    "expect": {
-    "min": {
-     "vars.puzzle_round": 1
+    "vars": {
+     "puzzle_round": 1
     },
     "flags": {
      "dbg_clear_close": true
@@ -392,7 +392,7 @@
   },
   {
    "name": "a_script_hides_the_fail_menu",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "frames": 6000,
    "expect": {
     "vars": {
@@ -405,7 +405,7 @@
   },
   {
    "name": "a_script_dismisses_the_fail_menu",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "frames": 5900,
    "expect": {
     "flags": {
@@ -441,6 +441,19 @@
     }
    },
    "script": "scr_dbg_end_dismiss"
+  },
+  {
+   "name": "the_clear_panel_waits_without_a_dismiss",
+   "scene": "scn_test_panels",
+   "frames": 260,
+   "expect": {
+    "vars": {
+     "puzzle_round": 0,
+     "puzzle_state": 4,
+     "puzzle_panels": 2
+    }
+   },
+   "script": "scr_dbg_r1"
   }
  ]
 }

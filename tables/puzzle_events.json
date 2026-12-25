@@ -36,7 +36,7 @@
   {
    "id": "test_board",
    "name": "test: panel close events",
-   "scene": "scn_play",
+   "scene": "scn_test_panels",
    "on_card_close": "scr_dbg_card_closed",
    "on_clear_close": "scr_dbg_clear_closed",
    "on_fail_close": "scr_dbg_fail_closed",

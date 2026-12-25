@@ -172,7 +172,7 @@
   ],
   "scr_dbg_clear_dismiss_t": [
    {
-    "wait": 600
+    "wait": 240
    },
    {
     "hook": {
