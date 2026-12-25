@@ -47,6 +47,186 @@
      12
     ]
    }
+  ],
+  "scr_dbg_hide_card": [
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "card",
+      "hide"
+     ]
+    }
+   }
+  ],
+  "scr_dbg_skip_card": [
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "card",
+      "dismiss"
+     ]
+    }
+   }
+  ],
+  "scr_dbg_clear_hidden": [
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "clear",
+      "hide"
+     ]
+    }
+   },
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     0
+    ]
+   }
+  ],
+  "scr_dbg_fail_hidden": [
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "fail",
+      "hide"
+     ]
+    }
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     3
+    ]
+   }
+  ],
+  "scr_dbg_end_hidden": [
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "ending",
+      "hide"
+     ]
+    }
+   }
+  ],
+  "scr_dbg_card_closed": [
+   {
+    "set_flag": "dbg_card_close"
+   }
+  ],
+  "scr_dbg_clear_closed": [
+   {
+    "set_flag": "dbg_clear_close"
+   }
+  ],
+  "scr_dbg_fail_closed": [
+   {
+    "set_flag": "dbg_fail_close"
+   }
+  ],
+  "scr_dbg_end_closed": [
+   {
+    "set_flag": "dbg_end_close"
+   }
+  ],
+  "scr_dbg_clear_dismiss": [
+   {
+    "run": "scr_dbg_clear_dismiss_t"
+   },
+   {
+    "set_var": [
+     "puzzle_god",
+     1
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_autoplay",
+     12
+    ]
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     0
+    ]
+   }
+  ],
+  "scr_dbg_clear_dismiss_t": [
+   {
+    "wait": 600
+   },
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "clear",
+      "dismiss"
+     ]
+    }
+   }
+  ],
+  "scr_dbg_fail_dismiss": [
+   {
+    "run": "scr_dbg_fail_dismiss_t"
+   },
+   {
+    "set_var": [
+     "puzzle_start_round",
+     3
+    ]
+   }
+  ],
+  "scr_dbg_fail_dismiss_t": [
+   {
+    "wait": 5800
+   },
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "fail",
+      "dismiss"
+     ]
+    }
+   }
+  ],
+  "scr_dbg_end_dismiss": [
+   {
+    "run": "scr_dbg_end_dismiss_t"
+   }
+  ],
+  "scr_dbg_end_dismiss_t": [
+   {
+    "wait": 30
+   },
+   {
+    "hook": {
+     "name": "puzzle_screen",
+     "args": [
+      "ending",
+      "dismiss"
+     ]
+    }
+   }
   ]
  }
 }

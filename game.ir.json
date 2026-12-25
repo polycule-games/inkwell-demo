@@ -66,7 +66,11 @@
  "state": {
   "flags": [
    "apprentice",
-   "struck_gold"
+   "struck_gold",
+   "dbg_card_close",
+   "dbg_clear_close",
+   "dbg_fail_close",
+   "dbg_end_close"
   ],
   "vars": {
    "cmd_result": -9

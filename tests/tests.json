@@ -322,6 +322,125 @@
      "puzzle_intro": 0
     }
    }
+  },
+  {
+   "name": "round_card_is_up_by_default",
+   "scene": "scn_play",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_state": 2,
+     "puzzle_panels": 1
+    },
+    "flags": {
+     "dbg_card_close": false
+    }
+   }
+  },
+  {
+   "name": "a_script_hides_the_round_card",
+   "scene": "scn_play",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_state": 2,
+     "puzzle_panels": 0
+    }
+   },
+   "script": "scr_dbg_hide_card"
+  },
+  {
+   "name": "a_script_dismisses_the_round_card",
+   "scene": "scn_play",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_state": 3,
+     "puzzle_panels": 0
+    },
+    "flags": {
+     "dbg_card_close": true
+    }
+   },
+   "script": "scr_dbg_skip_card"
+  },
+  {
+   "name": "a_script_hides_the_clear_panel",
+   "scene": "scn_play",
+   "frames": 600,
+   "expect": {
+    "vars": {
+     "puzzle_state": 4,
+     "puzzle_panels": 0
+    }
+   },
+   "script": "scr_dbg_clear_hidden"
+  },
+  {
+   "name": "a_script_dismisses_the_clear_panel",
+   "scene": "scn_play",
+   "frames": 620,
+   "expect": {
+    "min": {
+     "vars.puzzle_round": 1
+    },
+    "flags": {
+     "dbg_clear_close": true
+    }
+   },
+   "script": "scr_dbg_clear_dismiss"
+  },
+  {
+   "name": "a_script_hides_the_fail_menu",
+   "scene": "scn_play",
+   "frames": 6000,
+   "expect": {
+    "vars": {
+     "puzzle_state": 5,
+     "puzzle_panels": 0
+    }
+   },
+   "script": "scr_dbg_fail_hidden",
+   "input": "idle.input"
+  },
+  {
+   "name": "a_script_dismisses_the_fail_menu",
+   "scene": "scn_play",
+   "frames": 5900,
+   "expect": {
+    "flags": {
+     "dbg_fail_close": true
+    },
+    "vars": {
+     "puzzle_panels": 1
+    }
+   },
+   "script": "scr_dbg_fail_dismiss",
+   "input": "idle.input"
+  },
+  {
+   "name": "a_script_hides_the_ending",
+   "scene": "scn_test_ending_events",
+   "frames": 30,
+   "expect": {
+    "vars": {
+     "puzzle_state": 7,
+     "puzzle_panels": 0
+    }
+   },
+   "script": "scr_dbg_end_hidden"
+  },
+  {
+   "name": "a_script_dismisses_the_ending",
+   "scene": "scn_test_ending_events",
+   "frames": 90,
+   "expect": {
+    "scene": "scn_title",
+    "flags": {
+     "dbg_end_close": true
+    }
+   },
+   "script": "scr_dbg_end_dismiss"
   }
  ]
 }

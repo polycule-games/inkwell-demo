@@ -4,7 +4,11 @@
   "name": "str",
   "scene": "str",
   "on_title": "str",
-  "on_ending": "str"
+  "on_ending": "str",
+  "on_card_close": "str",
+  "on_clear_close": "str",
+  "on_fail_close": "str",
+  "on_ending_close": "str"
  },
  "rows": [
   {
@@ -12,14 +16,33 @@
    "name": "test: title event",
    "scene": "scn_test_title_events",
    "on_title": "scr_test_title_event",
-   "on_ending": ""
+   "on_ending": "",
+   "on_card_close": "",
+   "on_clear_close": "",
+   "on_fail_close": "",
+   "on_ending_close": ""
   },
   {
    "id": "test_ending",
    "name": "test: ending event",
    "scene": "scn_test_ending_events",
    "on_title": "",
-   "on_ending": "scr_test_ending_event"
+   "on_ending": "scr_test_ending_event",
+   "on_ending_close": "scr_dbg_end_closed",
+   "on_card_close": "",
+   "on_clear_close": "",
+   "on_fail_close": ""
+  },
+  {
+   "id": "test_board",
+   "name": "test: panel close events",
+   "scene": "scn_play",
+   "on_card_close": "scr_dbg_card_closed",
+   "on_clear_close": "scr_dbg_clear_closed",
+   "on_fail_close": "scr_dbg_fail_closed",
+   "on_title": "",
+   "on_ending": "",
+   "on_ending_close": ""
   }
  ]
 }
