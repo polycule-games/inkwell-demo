@@ -34,7 +34,7 @@ One-time setup (Python deps for the engine, in a venv the launcher picks up; the
 Then:
 
     ./spritemare/spritemare run -p .                         # desktop preview (SDL2)
-    ./spritemare/spritemare test -p . -t dreamcast -q       # 13 scripted tests, including a full autoplayed run
+    ./spritemare/spritemare test -p . -t dreamcast -q       # 15 scripted tests, including a full autoplayed run
     ./spritemare/spritemare test -p . -t ps3 -q
 
 Controls (desktop): arrows or WASD move the cursor, **Z** or Space adds the tile under it (press **Z** on the last tile again to cast the word), **X** un-traces a tile,
@@ -44,6 +44,23 @@ Controls (desktop): arrows or WASD move the cursor, **Z** or Space adds the tile
 
 * `tools/make_game.py`: the rounds (rule, goal, limits, ink, board size, tint), letter weights and points, special tiles, tests. Rerun it after editing.
 * `tools/wordlist.txt`: the dictionary. `tools/make_assets.py` regenerates the sounds and music (needs numpy, which the engine venv has).
+
+* Game flow: a `rounds` row takes `requires` (a flag; a locked round is skipped) and `on_clear` (a script), and a `specials`
+  row takes `flag` (set the first time that tile is used). Here clearing WARM INK runs `scr_warm_ink_clear` (`scripts/story.json`),
+  which sets `apprentice`; the finale THE TIDE TURNS `requires` it; the gold tile sets `struck_gold`.
+
+## In the editor
+
+The kit has no maps: the IDE shows a round's board as a grid picture and the tables with typed columns (flag and script
+pickers, ranges, colors). The kit's `editor` block (in the engine, `kits/puzzle/kit.json`) tells the Spritemare IDE how to show and edit all of this,
+and the engine draws the picture: `spritemare sim -p . --scene scn_play --editor --frames 2 --screenshot out.png` (add
+`--editor-handles out.json` to list what can be dragged). See the engine's `docs/EDITOR.md`.
+
+## Which engine this needs
+
+The flags, scripts and editor previews below need a newer engine than the one the `spritemare/` submodule points at
+(`21beb6c`). With the pinned engine `validate` passes but the progression tests fail. Until the submodule is bumped, run the
+commands from a current engine checkout: `/path/to/spritemare/spritemare test -p /path/to/this/repo -t dreamcast -q`.
 
 See `spritemare/docs/KITS.md` (the `puzzle` section) for the full kit reference.
 
